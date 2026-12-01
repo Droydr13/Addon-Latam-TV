@@ -3866,6 +3866,9 @@ En Vivo</title>
 <programme start="20261202203000 -0600" stop="20261202204500 -0600" channel="Canal.Cartoonito.(México).mx">
     <title lang="es">Creciendo con la Gallina</title>
   </programme>
+<programme start="20261202204500 -0600" stop="20261202210000 -0600" channel="Canal.Cartoonito.(México).mx">
+    <title lang="es">Mundo Bita Imagine-se</title>
+  </programme>
 <programme start="20261130140500 -0600" stop="20261130153900 -0600" channel="Canal.History.2.(México).mx">
     <title lang="es">Escape de las torres</title>
   </programme>
@@ -4126,6 +4129,10 @@ En Vivo</title>
 <programme start="20261202195500 -0600" stop="20261202205500 -0600" channel="Canal.History.2.(México).mx">
     <title lang="es">Milagros decodificados</title>
     <episode-num system="onscreen">S2 E10</episode-num>
+  </programme>
+<programme start="20261202205500 -0600" stop="20261202215000 -0600" channel="Canal.History.2.(México).mx">
+    <title lang="es">Milagros decodificados</title>
+    <episode-num system="onscreen">S2 E11</episode-num>
   </programme>
 <programme start="20261130141000 -0600" stop="20261130150000 -0600" channel="Canal.Discovery.Channel.(México).mx">
     <title lang="es">Ed Stafford Rituales del mundo</title>
@@ -4419,9 +4426,9 @@ En Vivo</title>
     <title lang="es">Legado Salvaje</title>
     <episode-num system="onscreen">S1 E3</episode-num>
   </programme>
-<programme start="20261130140000 -0600" stop="20261130144800 -0600" channel="Canal.Animal.Planet.(México).mx">
-    <title lang="es">Guaridas con estilo</title>
-    <episode-num system="onscreen">S1 E5</episode-num>
+<programme start="20261202205000 -0600" stop="20261202214000 -0600" channel="Canal.Discovery.Channel.(México).mx">
+    <title lang="es">Dinastías</title>
+    <episode-num system="onscreen">S2 E2</episode-num>
   </programme>
 <programme start="20261130144800 -0600" stop="20261130153600 -0600" channel="Canal.Animal.Planet.(México).mx">
     <title lang="es">Veterinarios de Texas</title>
@@ -6365,9 +6372,6 @@ En Vivo</title>
 <programme start="20261202203000 -0600" stop="20261202234600 -0600" channel="Canal.Golden.(México).mx">
     <title lang="es">¿Conoces a Joe Black?</title>
   </programme>
-<programme start="20261130123600 -0600" stop="20261130144500 -0600" channel="Canal.Golden.Edge.mx">
-    <title lang="es">Indiana Jones y el templo de la perdición</title>
-  </programme>
 <programme start="20261130144500 -0600" stop="20261130164100 -0600" channel="Canal.Golden.Edge.mx">
     <title lang="es">La última oportunidad</title>
   </programme>
@@ -7241,6 +7245,9 @@ En Vivo</title>
   </programme>
 <programme start="20261202200000 -0600" stop="20261202204500 -0600" channel="Canal.Milenio.TV.mx">
     <title lang="es">Milenio Noticias Pedro Gamboa</title>
+  </programme>
+<programme start="20261202204500 -0600" stop="20261202210000 -0600" channel="Canal.Milenio.TV.mx">
+    <title lang="es">M2 con Susana Moscatel</title>
   </programme>
 <programme start="20261130143000 -0500" stop="20261130160000 -0500" channel="ESPN.2.mx">
     <title lang="en">Live: SportsCenter</title>
@@ -10273,32 +10280,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202173000 -0600" stop="20261202190000 -0600" channel="Canal.City.TV.sv">
     <title lang="es">Inocente de ti</title>
-  </programme>
-<programme start="20261130120500 -0600" stop="20261130145000 -0600" channel="Canal.DHE.sv">
-    <title lang="es">2012</title>
-    <desc lang="es">Un equipo de geólogos investigan los efectos que se presentan en la tierra debido a las tormentas solares provenientes del sol. Entre ellos el Dr. Adrian Hemsley (Chiwetel Ejiofor), descubre es que el centro de la tierra se está calentando y alerta al presidente de los Estados Unidos indicándole que la corteza de la tierra se está volviendo inestable y que no hay tiempo para salvar a tierra de la extinción. Mientras tanto el escritor Jackson Curtis (John Cusack) descubre por sus propios medios que la tierra está cambiando y que debe encontrar la manera de alertar y salvar a su familia de la catástrofe mundial que se aproxima.</desc>
-    <credits>
-      <director>Roland Emmerich</director>
-      <actor>John Cusack</actor>
-      <actor>Chiwetel Ejiofor</actor>
-      <actor>Amanda Peet</actor>
-      <actor>Oliver Platt</actor>
-      <actor>Thandie Newton</actor>
-      <actor>Danny Glover</actor>
-      <actor>Woody Harrelson</actor>
-      <producer>Harald Kloser</producer>
-      <producer>Mark Gordon</producer>
-      <composer>Harald Kloser</composer>
-      <composer>Thomas Wander</composer>
-    </credits>
-    <date>2009</date>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/2012.jpg" />
-    <rating system="MX">
-      <value>PG-13</value>
-    </rating>
-    <star-rating system="MX">
-      <value>6.0</value>
-    </star-rating>
   </programme>
 <programme start="20261130145000 -0600" stop="20261130162500 -0600" channel="Canal.DHE.sv">
     <title lang="es">Lo que la noche esconde</title>
@@ -14735,9 +14716,6 @@ En Vivo</title>
 <programme start="20261202170000 -0600" stop="20261202210000 -0600" channel="Canal.NickMusic.sv">
     <title lang="es">Canal no disponible</title>
   </programme>
-<programme start="20261130143000 -0600" stop="20261130145500 -0600" channel="Canal.Nickelodeon.(México).sv">
-    <title lang="es">El Show de Patricio Estrella</title>
-  </programme>
 <programme start="20261130145500 -0600" stop="20261130151500 -0600" channel="Canal.Nickelodeon.(México).sv">
     <title lang="es">Bob Esponja</title>
     <desc lang="es">Bob Esponja, la serie animada de televisión creada por el biólogo marino Stephen Hillenburg. Donde Bob vive en la ciudad submarina “Fondo de Bikini”.La serie animada de.</desc>
@@ -17162,9 +17140,6 @@ En Vivo</title>
 <programme start="20261202184300 -0600" stop="20261202220000 -0600" channel="Canal.TNT.(México).sv">
     <title lang="es">¿Conoces a Joe Black?</title>
   </programme>
-<programme start="20261130141000 -0600" stop="20261130144500 -0600" channel="Canal.Teleamazonas.sv">
-    <title lang="es">Doraemon</title>
-  </programme>
 <programme start="20261130144500 -0600" stop="20261130153000 -0600" channel="Canal.Teleamazonas.sv">
     <title lang="es">Los Simpson</title>
     <desc lang="es">Los Simpson son una familia de la clase media que viven en Sprinfield donde Homero, Bart, Lisa y Maggie viven sus aventuras recreando parodias de la cultura, sociedad y televisión americana.</desc>
@@ -18259,9 +18234,6 @@ En Vivo</title>
 <programme start="20261202150000 -0600" stop="20261202180000 -0600" channel="Canal.Telecaribe.sv">
     <title lang="es">Béisbol MLB</title>
   </programme>
-<programme start="20261130135000 -0600" stop="20261130144500 -0600" channel="Canal.Telehit.Música.sv">
-    <title lang="es">90s Pop Hits</title>
-  </programme>
 <programme start="20261130144500 -0600" stop="20261130154000 -0600" channel="Canal.Telehit.Música.sv">
     <title lang="es">Telehitazos</title>
   </programme>
@@ -18451,8 +18423,8 @@ En Vivo</title>
 <programme start="20261202195000 -0600" stop="20261202204500 -0600" channel="Canal.Telehit.Música.sv">
     <title lang="es">90s Pop Hits</title>
   </programme>
-<programme start="20261130141500 -0600" stop="20261130144500 -0600" channel="Canal.Telehit.sv">
-    <title lang="es">Mood perreo</title>
+<programme start="20261202204500 -0600" stop="20261202214000 -0600" channel="Canal.Telehit.Música.sv">
+    <title lang="es">Telehitazos</title>
   </programme>
 <programme start="20261130144500 -0600" stop="20261130154000 -0600" channel="Canal.Telehit.sv">
     <title lang="es">Rainbowlist</title>
@@ -18834,9 +18806,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="Canal.Telenostalgia.sv">
     <title lang="es">La cantina de Sergio Zapata</title>
-  </programme>
-<programme start="20261130144100 -0600" stop="20261130145300 -0600" channel="Canal.Tooncast.sv">
-    <title lang="es">Hermano de Jorel</title>
   </programme>
 <programme start="20261130145300 -0600" stop="20261130150500 -0600" channel="Canal.Tooncast.sv">
     <title lang="es">Hermano de Jorel</title>
@@ -20594,6 +20563,9 @@ En Vivo</title>
     <title lang="es">Los pequeños Looney Tunes</title>
   </programme>
 <programme start="20261202204000 -0600" stop="20261202205000 -0600" channel="Canal.Tooncast.sv">
+    <title lang="es">Los pequeños Looney Tunes</title>
+  </programme>
+<programme start="20261202205000 -0600" stop="20261202210000 -0600" channel="Canal.Tooncast.sv">
     <title lang="es">Los pequeños Looney Tunes</title>
   </programme>
 <programme start="20261130133000 -0600" stop="20261130160000 -0600" channel="Canal.Universo.sv">
