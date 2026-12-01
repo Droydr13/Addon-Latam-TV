@@ -31,6 +31,8 @@ jobs:
           node-version: '20'
 
       - name: Juntar y filtrar las guías
+        env:
+          EPG_LIST_URLS: ${{ secrets.EPG_LIST_URLS }}
         run: node epg.js
 
       - name: Subir epg/guia.xml
