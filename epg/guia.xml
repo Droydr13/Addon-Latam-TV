@@ -5542,35 +5542,6 @@ En Vivo</title>
       <value>6.0</value>
     </star-rating>
   </programme>
-<programme start="20261130120900 -0600" stop="20261130135800 -0600" channel="Canal.HBO.Family.Latinoamérica.mx">
-    <title lang="es">Sing: ¡Ven y Canta!</title>
-    <desc lang="es">Buster Moon (Matthew McConaughey) un empresario que para salvar el teatro decide crear un evento musical para recuperar la gloria de su teatro. Buster ama su teatro y hará cualquier cosa para preservarlo, ahora tiene una última oportunidad para restaurar su joya a su antigua plenitud al producir una competencia de canto que jamás haya visto el mundo.</desc>
-    <credits>
-      <director>Garth Jennings</director>
-      <actor>Scarlett Johansson</actor>
-      <actor>Taron Egerton</actor>
-      <actor>Matthew McConaughey</actor>
-      <actor>Reese Witherspoon</actor>
-      <actor>Nick Offerman</actor>
-      <actor>Nick Kroll</actor>
-      <actor>Peter Serafinowicz</actor>
-      <actor>Seth MacFarlane</actor>
-      <producer>Chris Meledandri</producer>
-      <producer>Janet Healy</producer>
-      <composer>Joby Talbot</composer>
-    </credits>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Musical</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/sing_ven_y_canta.jpg" />
-    <rating system="MX">
-      <value>PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
-  </programme>
 <programme start="20261130135800 -0600" stop="20261130153300 -0600" channel="Canal.HBO.Family.Latinoamérica.mx">
     <title lang="es">Hotel Transylvania</title>
   </programme>
@@ -11612,10 +11583,6 @@ En Vivo</title>
 <programme start="20261201174800 -0600" stop="20261201181200 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
     <title lang="es">Mi casa en la montaña</title>
     <sub-title lang="es">Mansión en la montaña</sub-title>
-  </programme>
-<programme start="20261130132800 -0600" stop="20261130135800 -0600" channel="Canal.Disney.Channel.(Centro).sv">
-    <title lang="es">Star vs. Las fuerzas del mal</title>
-    <sub-title lang="es">Un chico y su DC-700XE; El monstruo y la reina</sub-title>
   </programme>
 <programme start="20261130135800 -0600" stop="20261130142400 -0600" channel="Canal.Disney.Channel.(Centro).sv">
     <title lang="es">Gravity Falls un verano de misterios</title>
