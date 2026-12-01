@@ -316,6 +316,12 @@
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/euronews-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
+<channel id="Canal.FX.(México).sv">
+    <display-name lang="es">Canal FX (México)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
 <channel id="Canal.Foro.TV.sv">
     <display-name lang="es">Canal Foro TV</display-name>
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/foro_tv-mediano.png" />
@@ -457,6 +463,24 @@
     <display-name lang="es">Canal Tooncast</display-name>
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/tooncast-mediano.png" />
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/tooncast-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+<channel id="Canal.Universal.Cinema.sv">
+    <display-name lang="es">Canal Universal Cinema</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/universal_cinema-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/universal_cinema-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+<channel id="Canal.Universal.Comedy.sv">
+    <display-name lang="es">Canal Universal Comedy</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/universal_comedy-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/universal_comedy-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+<channel id="Canal.Universal.TV.(México).sv">
+    <display-name lang="es">Canal Universal TV (México)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
 <channel id="Canal.Universo.sv">
@@ -4640,11 +4664,6 @@ En Vivo</title>
 <programme start="20261202211200 -0600" stop="20261202220000 -0600" channel="Canal.Animal.Planet.(México).mx">
     <title lang="es">Los Irwin</title>
     <episode-num system="onscreen">S2 E7</episode-num>
-  </programme>
-<programme start="20261130145900 -0600" stop="20261130155800 -0600" channel="Canal.National.Geographic.(México).mx">
-    <title lang="es">Air Crash Investigation</title>
-    <sub-title lang="es">Accidente costoso</sub-title>
-    <episode-num system="onscreen">S22 E3</episode-num>
   </programme>
 <programme start="20261130155800 -0600" stop="20261130170000 -0600" channel="Canal.National.Geographic.(México).mx">
     <title lang="es">Drain the Oceans</title>
@@ -11217,6 +11236,11 @@ En Vivo</title>
     <sub-title lang="es">Estacionados en las vacaciones</sub-title>
     <episode-num system="onscreen">S11 E1</episode-num>
   </programme>
+<programme start="20261202215700 -0600" stop="20261202224400 -0600" channel="Canal.Discovery.Turbo.(Latinoamérica).sv">
+    <title lang="es">Misfit Garage</title>
+    <sub-title lang="es">Reino Unido de parias</sub-title>
+    <episode-num system="onscreen">S6 E7</episode-num>
+  </programme>
 <programme start="20261130154800 -0600" stop="20261130161200 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
     <title lang="es">Pantano Se vende</title>
     <sub-title lang="es">Hogar antihuracán</sub-title>
@@ -12955,6 +12979,190 @@ En Vivo</title>
   </programme>
 <programme start="20261202214200 -0600" stop="20261202220000 -0600" channel="Canal.Euronews.sv">
     <title lang="es">News</title>
+  </programme>
+<programme start="20261130152400 -0600" stop="20261130172800 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Los expedientes secretos X</title>
+  </programme>
+<programme start="20261130172800 -0600" stop="20261130192300 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Plan de vuelo</title>
+  </programme>
+<programme start="20261130192300 -0600" stop="20261130220000 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Duro de matar</title>
+  </programme>
+<programme start="20261130220000 -0600" stop="20261201003000 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Duro de Matar 3 La Venganza</title>
+  </programme>
+<programme start="20261201003000 -0600" stop="20261201024700 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">El buen patrón</title>
+  </programme>
+<programme start="20261201024700 -0600" stop="20261201044000 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">El estrangulador de Boston</title>
+  </programme>
+<programme start="20261201044000 -0600" stop="20261201052300 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">The amazing race</title>
+    <episode-num system="onscreen">S4 E4</episode-num>
+  </programme>
+<programme start="20261201052300 -0600" stop="20261201070000 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">The amazing race</title>
+    <episode-num system="onscreen">S4 E5</episode-num>
+  </programme>
+<programme start="20261201070000 -0600" stop="20261201075400 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">The amazing race</title>
+    <episode-num system="onscreen">S4 E6</episode-num>
+  </programme>
+<programme start="20261201075400 -0600" stop="20261201094300 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">The amazing race</title>
+    <episode-num system="onscreen">S4 E7</episode-num>
+  </programme>
+<programme start="20261201094300 -0600" stop="20261201113400 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Al mejor postor</title>
+  </programme>
+<programme start="20261201113400 -0600" stop="20261201134800 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Quisiera Ser Grande</title>
+  </programme>
+<programme start="20261201134800 -0600" stop="20261201161500 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Need for Speed: La Película</title>
+    <desc lang="es">Un corredor de autos llamado Tobey Marshall (Aaron Paul) es liberado de prisión luego de cumplir una condena por un crimen que no cometió, ahora Marshall ingresa a una carrera que recorre el país con su mente puesta en vengar la muerte de su ex compañero.</desc>
+    <credits>
+      <director>Scott Waugh</director>
+      <actor>Aaron Paul</actor>
+      <actor>Dominic Cooper</actor>
+      <actor>Scott Mescudi</actor>
+      <actor>Michael Keaton</actor>
+      <producer>John Gatins</producer>
+      <producer>Patrick O'Brien</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/need_for_speed.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+  </programme>
+<programme start="20261201161500 -0600" stop="20261201180800 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Detrás de las líneas enemigas</title>
+  </programme>
+<programme start="20261201180800 -0600" stop="20261201202200 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Tolkien</title>
+    <desc lang="es">Tolkien explora los años de formación del autor huérfano mientras encuentra amistad, amor e inspiración artística entre un grupo de compañeros marginados en la escuela. Esto lo lleva al estallido de la Primera Guerra Mundial, que amenaza con destrozar la "comunidad". Todas estas experiencias inspirarían a Tolkien (Nicholas Hoult) a escribir sus famosas novelas de la Tierra Media.</desc>
+    <credits>
+      <director>Dome Karukoski</director>
+      <actor>Nicholas Hoult</actor>
+      <actor>Lily Collins</actor>
+      <actor>Colm Meaney</actor>
+      <actor>Derek Jacobi</actor>
+      <producer>Peter Chernin</producer>
+      <producer>Jenno Topping</producer>
+      <composer>Thomas Newman</composer>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Biografía</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Guerra</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/tolkien.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201202200 -0600" stop="20261201215900 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">El día llegará</title>
+  </programme>
+<programme start="20261201215900 -0600" stop="20261202000900 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">El estrangulador de Boston</title>
+  </programme>
+<programme start="20261202000900 -0600" stop="20261202020600 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">El Corte Final</title>
+  </programme>
+<programme start="20261202020600 -0600" stop="20261202040900 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">El buen patrón</title>
+  </programme>
+<programme start="20261202040900 -0600" stop="20261202045500 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">The amazing race</title>
+    <episode-num system="onscreen">S4 E6</episode-num>
+  </programme>
+<programme start="20261202045500 -0600" stop="20261202070000 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">The amazing race</title>
+    <episode-num system="onscreen">S4 E7</episode-num>
+  </programme>
+<programme start="20261202070000 -0600" stop="20261202075100 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">The amazing race</title>
+    <episode-num system="onscreen">S4 E8</episode-num>
+  </programme>
+<programme start="20261202075100 -0600" stop="20261202084200 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">The amazing race</title>
+    <episode-num system="onscreen">S4 E9</episode-num>
+  </programme>
+<programme start="20261202084200 -0600" stop="20261202105700 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">El buen patrón</title>
+  </programme>
+<programme start="20261202105700 -0600" stop="20261202132600 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Papá por siempre</title>
+  </programme>
+<programme start="20261202132600 -0600" stop="20261202153200 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Sexto sentido</title>
+  </programme>
+<programme start="20261202153200 -0600" stop="20261202172800 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Hitman: Agente 47</title>
+    <desc lang="es">El Agente 47 (Rupert Friend) es un asesino de élite que fue genéticamente diseñado desde la concepción para ser la máquina de matar perfecta, y es conocido sólo por los dos últimos dígitos del código de barras tatuado en la parte posterior de su cuello. Él es la culminación de décadas de investigación – y cuarenta y seis clones de agentes anteriores a él – dotándole con fuerza, velocidad, resistencia e inteligencia sin precedentes. Su último objetivo es una mega corporación que planea desbloquear el secreto del pasado del agente 47 para crear un ejército de asesinos cuyos poderes superan incluso a los suyos. Al unirse con una mujer joven que puede tener el secreto para superar a su enemigos poderosos y clandestinos, 47 se enfrenta a revelaciones impresionantes sobre sus propios orígenes y plazas en una batalla épica con su enemigo más mortífero.</desc>
+    <credits>
+      <director>Aleksander Bach</director>
+      <actor>Rupert Friend</actor>
+      <actor>Hannah Ware</actor>
+      <actor>Zachary Quinto</actor>
+      <actor>Ciarán Hinds</actor>
+      <actor>Thomas Kretschmann</actor>
+      <actor>Angelababy Yeung</actor>
+      <producer>Adrian Askarieh</producer>
+      <producer>Charles Gordon</producer>
+      <composer>Marco Beltrami</composer>
+    </credits>
+    <date>2015</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/hitman_agente_47.jpg" />
+    <country lang="es">Reino Unido</country>
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>6.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202172800 -0600" stop="20261202195100 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">Agua para Elefantes</title>
+    <desc lang="es">Un romance inesperado en un entorno único e irresistible. El estudiante de la escuela de veterinaria Jacob (Robert Pattinson) conoce y se enamora de Marlena (Reese Witherspoon), una artista estrella de un circo de una época pasada. Descubren la belleza en medio del mundo de la carpa, y se unen a través de su compasión por un elefante especial. Contra todos los pronósticos – incluyendo la ira del carismático pero peligroso marido de Marlena, August (Christoph Waltz) – Jacob y Marlena encuentran amor para toda la vida.</desc>
+    <credits>
+      <director>Francis Lawrence</director>
+      <actor>Robert Pattinson</actor>
+      <actor>Reese Witherspoon</actor>
+      <actor>Hal Holbrook</actor>
+      <actor>Richard Brake</actor>
+      <actor>Ken Foree</actor>
+      <producer>Gil Netter</producer>
+      <producer>Erwin Stoff</producer>
+      <composer>James Newton Howard</composer>
+    </credits>
+    <date>2011</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/agua_para_elefantes.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202195100 -0600" stop="20261202220000 -0600" channel="Canal.FX.(México).sv">
+    <title lang="es">El vuelo del Fénix</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.Foro.TV.sv">
     <title lang="es">A las 3En Vivo</title>
@@ -20627,6 +20835,2253 @@ En Vivo</title>
   </programme>
 <programme start="20261202213200 -0600" stop="20261202215700 -0600" channel="Canal.Tooncast.sv">
     <title lang="es">¿Scooby Doo, dónde estás?</title>
+  </programme>
+<programme start="20261202215700 -0600" stop="20261202222100 -0600" channel="Canal.Tooncast.sv">
+    <title lang="es">¿Scooby Doo, dónde estás?</title>
+  </programme>
+<programme start="20261130135000 -0600" stop="20261130161500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Hombre en llamas</title>
+  </programme>
+<programme start="20261130161500 -0600" stop="20261130174500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Transformanía</title>
+  </programme>
+<programme start="20261130174500 -0600" stop="20261130194500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Spider-Man: Un Nuevo Universo</title>
+    <desc lang="es">El adolescente de Brooklyn Miles Morales (Shameik Moore) y las posibilidades ilimitadas del universo araña, donde más de uno puede usar la máscara.</desc>
+    <credits>
+      <director>Bob Persichetti</director>
+      <director>Peter Ramsey</director>
+      <actor>Shameik Moore</actor>
+      <actor>Liev Schreiber</actor>
+      <actor>Mahershala Ali</actor>
+      <actor>Brian Tyree Henry</actor>
+      <producer>Phil Lord</producer>
+      <producer>Chris Miller</producer>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Animación</category>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/spider-man_un_nuevo_universo.jpg" />
+    <rating system="MX">
+      <value>PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130194500 -0600" stop="20261130220000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Spider-Man: Lejos de Casa</title>
+    <desc lang="es">Nuestro vecino amigable superhéroe decide unirse a sus mejores amigos Ned (Jacob Batalon), Michelle "MJ" Jones (Zendaya) y el resto de la pandilla en unas vacaciones europeas. Sin embargo, el plan de Peter (Tom Holland) para dejar atrás al súper heroico Spider-Man durante unas semanas se desecha rápidamente cuando acepta sin estar de acuerdo a Nick Fury (Samuel L. Jackson) para descubrir el misterio de varios ataques de criaturas elementales, ¡creando estragos en todo el continente!</desc>
+    <credits>
+      <director>Jon Watts</director>
+      <actor>Tom Holland</actor>
+      <actor>Samuel L. Jackson</actor>
+      <actor>Zendaya</actor>
+      <actor>Cobie Smulders</actor>
+      <actor>Jon Favreau</actor>
+      <actor>J. B. Smoove</actor>
+      <actor>Jacob Batalon</actor>
+      <actor>Martin Starr</actor>
+      <producer>Kevin Feige</producer>
+      <producer>Amy Pascal</producer>
+      <composer>Michael Giacchino</composer>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/spider-man_lejos_de_casa.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130220000 -0600" stop="20261201003000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Spider-Man: Sin Camino a Casa</title>
+    <desc lang="es">Por primera vez en la historia cinematográfica de Spider-Man, se revela la identidad de nuestro amigable héroe vecino, lo que pone sus responsabilidades de superhéroe en conflicto con su vida normal y pone en riesgo a quienes más le importan. Cuando solicita la ayuda del Doctor Strange (Benedict Cumberbatch) para restaurar su secreto, el hechizo abre un agujero en su mundo, liberando a los villanos más poderosos que jamás hayan luchado contra un Hombre Araña en cualquier universo. Ahora, Peter (Tom Holland) tendrá que superar su mayor desafío hasta el momento, que no solo alterará para siempre su propio futuro, si no el futuro del Multiverso.</desc>
+    <credits>
+      <director>Jon Watts</director>
+      <actor>Tom Holland</actor>
+      <actor>Zendaya</actor>
+      <actor>Benedict Cumberbatch</actor>
+      <actor>Jacob Batalon</actor>
+      <actor>Jon Favreau</actor>
+      <actor>Marisa Tomei</actor>
+      <actor>J. B. Smoove</actor>
+      <actor>Benedict Wong</actor>
+      <producer>Kevin Feige</producer>
+      <producer>Amy Pascal</producer>
+      <composer>Michael Giacchino</composer>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/spider-man_sin_camino_a_casa.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201003000 -0600" stop="20261201022500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">El Hombre de Toronto</title>
+    <desc lang="es">Un caso de identidad equivocada surge después de una metida de pata de un asesor de ventas y el asesino más mortífero del mundo – conocido solo como El Hombre de Toronto – se encuentran en un alquiler vacacional.</desc>
+    <credits>
+      <director>Patrick Hughes</director>
+      <actor>Kevin Hart</actor>
+      <actor>Woody Harrelson</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Jasmine Mathews</actor>
+      <actor>Lela Loren</actor>
+      <actor>Pierson Fodé</actor>
+      <actor>Jencarlos Canela</actor>
+      <actor>Ellen Barkin</actor>
+      <producer>Todd Black</producer>
+      <producer>Jason Blumenthal</producer>
+      <composer>Ramin Djawadi</composer>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_hombre_de_toronto.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>6.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201022500 -0600" stop="20261201034500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">El cadáver de la novia</title>
+  </programme>
+<programme start="20261201034500 -0600" stop="20261201053000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Assassin's Creed</title>
+    <desc lang="es">Callum Lynch (Michael Fassbender), un hombre condenado a muerte es sometido a una tecnología revolucionaria que desbloquea sus recuerdos genéticos. Cuando Callum despierta, Sophia Rikkin (Marion Cotillard) le explica que es lo que paso y lo que está sucediendo y porque está teniendo recuerdos de su antepasado, Aguilar – Un asesino de una sociedad secreta – en la España del siglo XV. Ahora Callum deberá utilizar este increíble conocimiento y destrezas para detener la opresiva y poderosa organización templaria del presente.</desc>
+    <credits>
+      <director>Justin Kurzel</director>
+      <actor>Michael Fassbender</actor>
+      <actor>Marion Cotillard</actor>
+      <actor>Michael K. Williams</actor>
+      <actor>Ariane Labed</actor>
+      <actor>Jeremy Irons</actor>
+      <actor>Brendan Gleeson</actor>
+      <producer>Jean-Julien Baronnet</producer>
+      <producer>Patrick Crowley</producer>
+      <composer>Jed Kurzel</composer>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/assassin_s_creed.jpg" />
+    <country lang="es">Estados Unidos</country>
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201053000 -0600" stop="20261201060000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+<programme start="20261201060000 -0600" stop="20261201075500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">¡Hombre al Agua!</title>
+    <desc lang="es">Leonardo (Eugenio Derbez), un playboy egoísta, mimado y de la familia más adinerada de México y Kate (Anna Faris), una madre soltera de clase trabajadora es contratada para limpiar el yate de lujo de Leonardo. Después de haber sido despedida injustamente y negarse a pagarle a ella, Leonardo hace una fiesta donde bebe demasiado y cae por la borda quedando inconsciente y despertando en la costa de Oregón con amnesia. Cuando Kate se entera de esto, ella se presenta en el hospital y decidida a recuperar su dinero, convence a Leonardo que él es su marido y hace que trabaje por primera vez en su vida. Al principio miserable e inepto, Leonardo se instala lentamente. Finalmente se gana el respeto de su nueva "familia" y sus compañeros de trabajo. Pero, con la familia de Leonardo multimillonaria en camino, y la posibilidad que su memoria pudiera regresar en cualquier momento, ¿Durará con su nueva familia o Leonardo finalmente recordara todo y la dejará para siempre?</desc>
+    <credits>
+      <director>Rob Greenberg</director>
+      <actor>Eugenio Derbez</actor>
+      <actor>Anna Faris</actor>
+      <actor>Eva Longoria</actor>
+      <producer>Eugenio Derbez</producer>
+      <producer>Ben Odell</producer>
+      <composer>Lyle Workman</composer>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/overboard_2018.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>5.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201075500 -0600" stop="20261201093000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">La Pantera Rosa</title>
+  </programme>
+<programme start="20261201093000 -0600" stop="20261201110000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">La Pantera Rosa 2</title>
+  </programme>
+<programme start="20261201110000 -0600" stop="20261201124000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Al borde del abismo</title>
+  </programme>
+<programme start="20261201124000 -0600" stop="20261201144000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Ad Astra: Hacia las Estrellas</title>
+    <desc lang="es">El astronauta Roy McBride (Brad Pitt) viaja a los bordes exteriores del sistema solar para encontrar a su padre desaparecido y descubrir un misterio que amenaza la supervivencia de nuestro planeta. Su viaje dejará al descubierto secretos que desafían la naturaleza de la existencia humana y nuestro lugar en el cosmos.</desc>
+    <credits>
+      <director>James Gray</director>
+      <actor>Brad Pitt</actor>
+      <actor>Tommy Lee Jones</actor>
+      <actor>Ruth Negga</actor>
+      <actor>Liv Tyler</actor>
+      <actor>Donald Sutherland</actor>
+      <actor>Jamie Kennedy</actor>
+      <actor>John Finn</actor>
+      <actor>Kimberly Elise</actor>
+      <producer>Brad Pitt</producer>
+      <producer>Dede Gardner</producer>
+      <composer>Max Richter</composer>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Aventura</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Misterio</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/ad_astra_hacia_las_estrellas.jpg" />
+    <country lang="es">Estados Unidos</country>
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201144000 -0600" stop="20261201164000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Stargate, La Puerta del Tiempo</title>
+  </programme>
+<programme start="20261201164000 -0600" stop="20261201181000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Un gato con suerte</title>
+  </programme>
+<programme start="20261201181000 -0600" stop="20261201200000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">El Precio del Mañana</title>
+    <desc lang="es">En un futuro donde el tiempo es literalmente dinero y la vejez se detiene a los 25, la única forma de mantenerse con vida es ganar, robar o heredar más tiempo. Pero cuando un pobre de clase obrera, Will Salas (Justin Timberlake) es acusado injustamente de asesinato, el junto con la ayuda de una bella chica (Amanda Seyfried) deberán encontrar la manera de acabar con el corrupto sistema antes que sus relojes se detengan.</desc>
+    <credits>
+      <director>Andrew Niccol</director>
+      <actor>Amanda Seyfried</actor>
+      <actor>Justin Timberlake</actor>
+      <actor>Alex Pettyfer</actor>
+      <actor>Cillian Murphy</actor>
+      <actor>Olivia Wilde</actor>
+      <producer>Andrew Niccol</producer>
+      <producer>Marc Abraham</producer>
+      <composer>Craig Armstrong</composer>
+    </credits>
+    <date>2011</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_precio_del_manana.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201200000 -0600" stop="20261201220000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">La Llegada (2016)</title>
+    <desc lang="es">Una nave extraña aterriza en el planeta, el Coronel Weber (Forest Whitaker), llega a la universidad donde trabaja la experta en lingüística Louise Banks (Amy Adams) para que le ayude a descifrar un mensaje que ha dejado esta nave. Louise junto con un equipo de élite comandados por Ian Donnelly (Jeremy Renner) deberán descifrar lo que ellos quieren y porque están allí, y evitar que se desate una guerra mundial. Tendrán que poner en peligro sus vidas y seguramente, las de toda la humanidad.</desc>
+    <credits>
+      <director>Denis Villeneuve</director>
+      <actor>Amy Adams</actor>
+      <actor>Jeremy Renner</actor>
+      <actor>Forest Whitaker</actor>
+      <producer>Dan Levine</producer>
+      <producer>Shawn Levy</producer>
+      <composer>Jóhann Jóhannsson</composer>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Misterio</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/la_llegada_2016.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201220000 -0600" stop="20261201234500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Infinito</title>
+  </programme>
+<programme start="20261201234500 -0600" stop="20261202015500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Seven, los siete pecados capit</title>
+  </programme>
+<programme start="20261202015500 -0600" stop="20261202034000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Las brujas</title>
+  </programme>
+<programme start="20261202034000 -0600" stop="20261202053000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Paddington 2</title>
+    <desc lang="es">Paddington (Ben Whishaw) se encuentra felizmente asentado con su familia Brown en Windsor Gardens, donde se ha convertido en un miembro popular de la comunidad, difundiendo alegría y mermelada donde quiera que va. Mientras busca el regalo perfecto para el cumpleaños número cien de su amada tía Lucy (Imelda Staunton), Paddington descubre un libro único que sale de la tienda de antigüedades del Sr. Gruber (Jim Broadbent), y se embarca en una serie de trabajos extraños para poder comprarlo. Pero cuando el libro es robado, le toca Paddington y a los Browns desenmascarar al ladrón….</desc>
+    <credits>
+      <director>Paul King</director>
+      <actor>Ben Whishaw</actor>
+      <actor>Hugh Grant</actor>
+      <actor>Brendan Gleeson</actor>
+      <actor>Hugh Bonneville</actor>
+      <actor>Sally Hawkins</actor>
+      <actor>Julie Walters</actor>
+      <actor>Jim Broadbent</actor>
+      <actor>Peter Capaldi</actor>
+      <producer>David Heyman</producer>
+      <composer>Dario Marianelli</composer>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Aventura</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/paddington_2.jpg" />
+    <country lang="es">Reino Unido</country>
+    <rating system="MX">
+      <value>PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202053000 -0600" stop="20261202060000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+<programme start="20261202060000 -0600" stop="20261202063000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+<programme start="20261202063000 -0600" stop="20261202070000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Hollywood on Set</title>
+  </programme>
+<programme start="20261202070000 -0600" stop="20261202083000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Trolls 2: Gira mundial</title>
+    <desc lang="es">Poppy (Anna Kendrick) y Branch (Justin Timberlake) descubren que son solo una de las seis tierras diferentes y dedicada a seis tipos diferentes de música: Funk, Country, Tecno, Clásica, Pop y Rock. Su mundo está a punto de hacerse mucho más grande y mucho más fuerte. La Reina Barb (Rachel Bloom), miembro de la realeza del hard rock, ayudada por su padre, el rey Thrash (Ozzy Osbourne), quiere destruir todos los demás tipos de música para que el rock pueda reinar. Con el destino del mundo en juego, Poppy y Branch, junto con sus amigos, se dispusieron a visitar todas las demás tierras para unificar a los Trolls en armonía.</desc>
+    <credits>
+      <director>Walt Dohrn</director>
+      <director>David P. Smith</director>
+      <actor>Anna Kendrick</actor>
+      <actor>Justin Timberlake</actor>
+      <actor>Rachel Bloom</actor>
+      <actor>James Corden</actor>
+      <actor>Jamie Dornan</actor>
+      <actor>Kelly Clarkson</actor>
+      <actor>Ozzy Osbourne</actor>
+      <actor>Sam Rockwell</actor>
+      <producer>Gina Shay</producer>
+      <composer>Theodore Shapiro</composer>
+    </credits>
+    <date>2020</date>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Música</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/trolls_word_tour.jpg" />
+    <rating system="MX">
+      <value>PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>6.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202083000 -0600" stop="20261202102500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Espejos siniestros</title>
+  </programme>
+<programme start="20261202102500 -0600" stop="20261202120500 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">M3gan</title>
+    <desc lang="es">M3gan (Amie Donald) es una maravilla de la inteligencia artificial, una muñeca realista programada para ser la mejor compañera de un niño y la mejor aliada de los padres. Diseñada por la brillante experta en robótica de la compañía de juguetes Gemma (Allison Williams), M3gan puede escuchar, mirar y aprender mientras se convierte en amiga y maestra, compañera de juguetes y protectora, para el niño al que está unida.Cuando Gemma de repente se convierte en la cuidadora de su sobrina huérfana de 8 años, Cady (Violet McGraw), Gemma no está segura ni preparada para ser madre. Bajo una intensa presión en el trabajo, Gemma decide emparejar su prototipo M3gan con Cady en un intento por resolver ambos problemas, una decisión que tendrá consecuencias inimaginables.</desc>
+    <credits>
+      <director>Gerard Johnstone</director>
+      <actor>Allison Williams</actor>
+      <actor>Violet McGraw</actor>
+      <actor>Ronny Chieng</actor>
+      <actor>Brian Jordan Álvarez</actor>
+      <actor>Jen Van Epps</actor>
+      <actor>Amie Donald</actor>
+      <actor>Jenna Davis</actor>
+      <actor>Stephane Garneau-Monten</actor>
+      <producer>Jason Blum</producer>
+      <producer>James Wan</producer>
+      <composer>John Murphy</composer>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Terror</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/m3gan.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>6.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202120500 -0600" stop="20261202135000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">El Insoportable peso</title>
+  </programme>
+<programme start="20261202135000 -0600" stop="20261202162000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Perdida (Gone Girl)</title>
+    <desc lang="es">Nick Dunne (Ben Affleck) es un hombre que justo el día de su quinto aniversario de bodas reporta la desaparición de su esposa. Habiéndose convertido en el centro de los medios, Nick empieza a crear dudas sobre si él el o no inocente de la desaparición de su esposa Amy (Rosamund Pike).</desc>
+    <credits>
+      <director>David Fincher</director>
+      <actor>Ben Affleck</actor>
+      <actor>Rosamund Pike</actor>
+      <actor>Neil Patrick Harris</actor>
+      <actor>Tyler Perry</actor>
+      <producer>Leslie Dixon</producer>
+      <producer>Bruna Papandrea</producer>
+      <composer>Trent Reznor</composer>
+      <composer>Atticus Ross</composer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Misterio</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/perdida_gone_girl.jpg" />
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202162000 -0600" stop="20261202175000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">8 minutos antes de morir</title>
+    <desc lang="es">Colter Stevens (Jake Gyllenhaal) es un piloto de helicópteros de la armada estadounidense que su ultimo recuerdo es haber volado en Afganistan. Luego de despertar del accidente de su helicóptero, su mente aparece en el cuerpo de alguien más donde luego de 8 minutos el tren vuela en pedazos tras la explosión de una bomba que se encuentra en el tren. Con la ayuda de alguien llamada Goodwin, Colter deberá encontrar la bomba y desactivarla antes de los 8 minutos para poder terminar la misión.</desc>
+    <credits>
+      <director>Duncan Jones</director>
+      <actor>Jake Gyllenhaal</actor>
+      <actor>Michelle Monaghan</actor>
+      <actor>Vera Farmiga</actor>
+      <actor>Jeffrey Wright</actor>
+      <producer>Mark Gordon</producer>
+      <producer>Jordan Wynn</producer>
+      <composer>Chris P. Bacon</composer>
+    </credits>
+    <date>2011</date>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/8_minutos_antes_de_morir.jpg" />
+    <country lang="es">Estados Unidos</country>
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202175000 -0600" stop="20261202201000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">El legado Bourne</title>
+  </programme>
+<programme start="20261202201000 -0600" stop="20261202220000 -0600" channel="Canal.Universal.Cinema.sv">
+    <title lang="es">Un espía y medio</title>
+  </programme>
+<programme start="20261130154000 -0600" stop="20261130160500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E3</episode-num>
+  </programme>
+<programme start="20261130160500 -0600" stop="20261130163000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E4</episode-num>
+  </programme>
+<programme start="20261130163000 -0600" stop="20261130165500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Superstore</title>
+    <episode-num system="onscreen">S3 E17</episode-num>
+  </programme>
+<programme start="20261130165500 -0600" stop="20261130172000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Superstore</title>
+    <episode-num system="onscreen">S3 E18</episode-num>
+  </programme>
+<programme start="20261130172000 -0600" stop="20261130174500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The Good Place</title>
+    <desc lang="es">Eleanor Shellstrop (Kristen Bell), una mujer común que ingresa a la otra vida, y gracias a algún tipo de error, es envidia a "Good Place" en lugar de "Bad Place" – que es definitivamente donde ella pertenece. Mientras se esconde a simple vista del arquitecto de Good Place, Michael (Ted Danson), está decidida a abandonar su antigua forma de vida y ganarse su lugar.</desc>
+    <credits>
+      <actor>Kristen Bell</actor>
+      <actor>William Jackson Harper</actor>
+      <actor>Jameela Jamil</actor>
+      <actor>D'Arcy Carden</actor>
+      <actor>Manny Jacinto</actor>
+      <actor>Ted Danson</actor>
+      <writer>Michael Schur</writer>
+      <producer>David Hyman</producer>
+      <producer>Joe Mande</producer>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_good_place.jpg" />
+    <episode-num system="onscreen">S3 E10</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130174500 -0600" stop="20261130181500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The Good Place</title>
+    <desc lang="es">Eleanor Shellstrop (Kristen Bell), una mujer común que ingresa a la otra vida, y gracias a algún tipo de error, es envidia a "Good Place" en lugar de "Bad Place" – que es definitivamente donde ella pertenece. Mientras se esconde a simple vista del arquitecto de Good Place, Michael (Ted Danson), está decidida a abandonar su antigua forma de vida y ganarse su lugar.</desc>
+    <credits>
+      <actor>Kristen Bell</actor>
+      <actor>William Jackson Harper</actor>
+      <actor>Jameela Jamil</actor>
+      <actor>D'Arcy Carden</actor>
+      <actor>Manny Jacinto</actor>
+      <actor>Ted Danson</actor>
+      <writer>Michael Schur</writer>
+      <producer>David Hyman</producer>
+      <producer>Joe Mande</producer>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_good_place.jpg" />
+    <episode-num system="onscreen">S3 E11</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130181500 -0600" stop="20261130184000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E11</episode-num>
+  </programme>
+<programme start="20261130184000 -0600" stop="20261130190500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E12</episode-num>
+  </programme>
+<programme start="20261130190500 -0600" stop="20261130193500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E13</episode-num>
+  </programme>
+<programme start="20261130193500 -0600" stop="20261130200000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+<programme start="20261130200000 -0600" stop="20261130203000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E5</episode-num>
+  </programme>
+<programme start="20261130203000 -0600" stop="20261130205500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E16</episode-num>
+  </programme>
+<programme start="20261130205500 -0600" stop="20261130212000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E7</episode-num>
+  </programme>
+<programme start="20261130212000 -0600" stop="20261130214500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E8</episode-num>
+  </programme>
+<programme start="20261130214500 -0600" stop="20261130221500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E9</episode-num>
+  </programme>
+<programme start="20261130221500 -0600" stop="20261130224000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E10</episode-num>
+  </programme>
+<programme start="20261130224000 -0600" stop="20261130230500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E11</episode-num>
+  </programme>
+<programme start="20261130230500 -0600" stop="20261130233000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E2</episode-num>
+  </programme>
+<programme start="20261130233000 -0600" stop="20261130235500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E3</episode-num>
+  </programme>
+<programme start="20261130235500 -0600" stop="20261201002000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E4</episode-num>
+  </programme>
+<programme start="20261201002000 -0600" stop="20261201004500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The Good Place</title>
+    <desc lang="es">Eleanor Shellstrop (Kristen Bell), una mujer común que ingresa a la otra vida, y gracias a algún tipo de error, es envidia a "Good Place" en lugar de "Bad Place" – que es definitivamente donde ella pertenece. Mientras se esconde a simple vista del arquitecto de Good Place, Michael (Ted Danson), está decidida a abandonar su antigua forma de vida y ganarse su lugar.</desc>
+    <credits>
+      <actor>Kristen Bell</actor>
+      <actor>William Jackson Harper</actor>
+      <actor>Jameela Jamil</actor>
+      <actor>D'Arcy Carden</actor>
+      <actor>Manny Jacinto</actor>
+      <actor>Ted Danson</actor>
+      <writer>Michael Schur</writer>
+      <producer>David Hyman</producer>
+      <producer>Joe Mande</producer>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_good_place.jpg" />
+    <episode-num system="onscreen">S3 E10</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201004500 -0600" stop="20261201011000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The Good Place</title>
+    <desc lang="es">Eleanor Shellstrop (Kristen Bell), una mujer común que ingresa a la otra vida, y gracias a algún tipo de error, es envidia a "Good Place" en lugar de "Bad Place" – que es definitivamente donde ella pertenece. Mientras se esconde a simple vista del arquitecto de Good Place, Michael (Ted Danson), está decidida a abandonar su antigua forma de vida y ganarse su lugar.</desc>
+    <credits>
+      <actor>Kristen Bell</actor>
+      <actor>William Jackson Harper</actor>
+      <actor>Jameela Jamil</actor>
+      <actor>D'Arcy Carden</actor>
+      <actor>Manny Jacinto</actor>
+      <actor>Ted Danson</actor>
+      <writer>Michael Schur</writer>
+      <producer>David Hyman</producer>
+      <producer>Joe Mande</producer>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_good_place.jpg" />
+    <episode-num system="onscreen">S3 E11</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201011000 -0600" stop="20261201013500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Superstore</title>
+    <episode-num system="onscreen">S3 E17</episode-num>
+  </programme>
+<programme start="20261201013500 -0600" stop="20261201020000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Superstore</title>
+    <episode-num system="onscreen">S3 E18</episode-num>
+  </programme>
+<programme start="20261201020000 -0600" stop="20261201024500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Girlfriends' Guide to Divorce</title>
+    <episode-num system="onscreen">E3</episode-num>
+  </programme>
+<programme start="20261201024500 -0600" stop="20261201033000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Girlfriends' Guide to Divorce</title>
+    <episode-num system="onscreen">E4</episode-num>
+  </programme>
+<programme start="20261201033000 -0600" stop="20261201042000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Girlfriends' Guide to Divorce</title>
+    <episode-num system="onscreen">E5</episode-num>
+  </programme>
+<programme start="20261201042000 -0600" stop="20261201051000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Girlfriends' Guide to Divorce</title>
+    <episode-num system="onscreen">E6</episode-num>
+  </programme>
+<programme start="20261201051000 -0600" stop="20261201053500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S6 E5</episode-num>
+  </programme>
+<programme start="20261201053500 -0600" stop="20261201060000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S2 E14</episode-num>
+  </programme>
+<programme start="20261201060000 -0600" stop="20261201064500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E5</episode-num>
+  </programme>
+<programme start="20261201064500 -0600" stop="20261201073000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E2</episode-num>
+  </programme>
+<programme start="20261201073000 -0600" stop="20261201081500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E3</episode-num>
+  </programme>
+<programme start="20261201081500 -0600" stop="20261201090000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E4</episode-num>
+  </programme>
+<programme start="20261201090000 -0600" stop="20261201092500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+<programme start="20261201092500 -0600" stop="20261201095000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+<programme start="20261201095000 -0600" stop="20261201101500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+<programme start="20261201101500 -0600" stop="20261201104000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+<programme start="20261201104000 -0600" stop="20261201110500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E11</episode-num>
+  </programme>
+<programme start="20261201110500 -0600" stop="20261201113000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E12</episode-num>
+  </programme>
+<programme start="20261201113000 -0600" stop="20261201115500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E13</episode-num>
+  </programme>
+<programme start="20261201115500 -0600" stop="20261201122000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+<programme start="20261201122000 -0600" stop="20261201124500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E5</episode-num>
+  </programme>
+<programme start="20261201124500 -0600" stop="20261201131000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E16</episode-num>
+  </programme>
+<programme start="20261201131000 -0600" stop="20261201133500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E12</episode-num>
+  </programme>
+<programme start="20261201133500 -0600" stop="20261201140000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E13</episode-num>
+  </programme>
+<programme start="20261201140000 -0600" stop="20261201142500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E14</episode-num>
+  </programme>
+<programme start="20261201142500 -0600" stop="20261201145000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E15</episode-num>
+  </programme>
+<programme start="20261201145000 -0600" stop="20261201151500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E16</episode-num>
+  </programme>
+<programme start="20261201151500 -0600" stop="20261201154000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E5</episode-num>
+  </programme>
+<programme start="20261201154000 -0600" stop="20261201160500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E6</episode-num>
+  </programme>
+<programme start="20261201160500 -0600" stop="20261201163000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E7</episode-num>
+  </programme>
+<programme start="20261201163000 -0600" stop="20261201165500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+<programme start="20261201165500 -0600" stop="20261201172000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+<programme start="20261201172000 -0600" stop="20261201174500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+<programme start="20261201174500 -0600" stop="20261201181000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+<programme start="20261201181000 -0600" stop="20261201183500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E17</episode-num>
+  </programme>
+<programme start="20261201183500 -0600" stop="20261201190000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E18</episode-num>
+  </programme>
+<programme start="20261201190000 -0600" stop="20261201192500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E19</episode-num>
+  </programme>
+<programme start="20261201192500 -0600" stop="20261201195000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E20</episode-num>
+  </programme>
+<programme start="20261201195000 -0600" stop="20261201201500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E21</episode-num>
+  </programme>
+<programme start="20261201201500 -0600" stop="20261201204000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E22</episode-num>
+  </programme>
+<programme start="20261201204000 -0600" stop="20261201210500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E12</episode-num>
+  </programme>
+<programme start="20261201210500 -0600" stop="20261201213000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E13</episode-num>
+  </programme>
+<programme start="20261201213000 -0600" stop="20261201220500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Colin From Accounts</title>
+    <episode-num system="onscreen">S3 E1</episode-num>
+  </programme>
+<programme start="20261201220500 -0600" stop="20261201223000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E15</episode-num>
+  </programme>
+<programme start="20261201223000 -0600" stop="20261201225500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E16</episode-num>
+  </programme>
+<programme start="20261201225500 -0600" stop="20261201232000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E5</episode-num>
+  </programme>
+<programme start="20261201232000 -0600" stop="20261201234500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E6</episode-num>
+  </programme>
+<programme start="20261201234500 -0600" stop="20261202001000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E7</episode-num>
+  </programme>
+<programme start="20261202001000 -0600" stop="20261202003500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+<programme start="20261202003500 -0600" stop="20261202010000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+<programme start="20261202010000 -0600" stop="20261202012500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+<programme start="20261202012500 -0600" stop="20261202015000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+<programme start="20261202015000 -0600" stop="20261202024000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E5</episode-num>
+  </programme>
+<programme start="20261202024000 -0600" stop="20261202033000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E2</episode-num>
+  </programme>
+<programme start="20261202033000 -0600" stop="20261202042000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E3</episode-num>
+  </programme>
+<programme start="20261202042000 -0600" stop="20261202051000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E4</episode-num>
+  </programme>
+<programme start="20261202051000 -0600" stop="20261202053500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S6 E6</episode-num>
+  </programme>
+<programme start="20261202053500 -0600" stop="20261202060000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S2 E15</episode-num>
+  </programme>
+<programme start="20261202060000 -0600" stop="20261202064500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E5</episode-num>
+  </programme>
+<programme start="20261202064500 -0600" stop="20261202073000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E6</episode-num>
+  </programme>
+<programme start="20261202073000 -0600" stop="20261202081500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E7</episode-num>
+  </programme>
+<programme start="20261202081500 -0600" stop="20261202090000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Monk</title>
+    <episode-num system="onscreen">S8 E8</episode-num>
+  </programme>
+<programme start="20261202090000 -0600" stop="20261202092500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+<programme start="20261202092500 -0600" stop="20261202095000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+<programme start="20261202095000 -0600" stop="20261202101500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+<programme start="20261202101500 -0600" stop="20261202104000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+<programme start="20261202104000 -0600" stop="20261202110500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E17</episode-num>
+  </programme>
+<programme start="20261202110500 -0600" stop="20261202113000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E18</episode-num>
+  </programme>
+<programme start="20261202113000 -0600" stop="20261202115500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E19</episode-num>
+  </programme>
+<programme start="20261202115500 -0600" stop="20261202122000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E20</episode-num>
+  </programme>
+<programme start="20261202122000 -0600" stop="20261202124500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E21</episode-num>
+  </programme>
+<programme start="20261202124500 -0600" stop="20261202131000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S1 E22</episode-num>
+  </programme>
+<programme start="20261202131000 -0600" stop="20261202133500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E17</episode-num>
+  </programme>
+<programme start="20261202133500 -0600" stop="20261202140000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E18</episode-num>
+  </programme>
+<programme start="20261202140000 -0600" stop="20261202142500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E19</episode-num>
+  </programme>
+<programme start="20261202142500 -0600" stop="20261202145000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E20</episode-num>
+  </programme>
+<programme start="20261202145000 -0600" stop="20261202151500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E21</episode-num>
+  </programme>
+<programme start="20261202151500 -0600" stop="20261202154000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E8</episode-num>
+  </programme>
+<programme start="20261202154000 -0600" stop="20261202160500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E9</episode-num>
+  </programme>
+<programme start="20261202160500 -0600" stop="20261202163000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">The office</title>
+    <episode-num system="onscreen">S5 E10</episode-num>
+  </programme>
+<programme start="20261202163000 -0600" stop="20261202165500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+<programme start="20261202165500 -0600" stop="20261202172000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Ghosts</title>
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+<programme start="20261202172000 -0600" stop="20261202174500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+<programme start="20261202174500 -0600" stop="20261202181000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">St. Denis Medical</title>
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+<programme start="20261202181000 -0600" stop="20261202183500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S2 E1</episode-num>
+  </programme>
+<programme start="20261202183500 -0600" stop="20261202190000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S2 E2</episode-num>
+  </programme>
+<programme start="20261202190000 -0600" stop="20261202192500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S2 E3</episode-num>
+  </programme>
+<programme start="20261202192500 -0600" stop="20261202195000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S2 E4</episode-num>
+  </programme>
+<programme start="20261202195000 -0600" stop="20261202201500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S2 E5</episode-num>
+  </programme>
+<programme start="20261202201500 -0600" stop="20261202204000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Brooklyn nine-nine</title>
+    <episode-num system="onscreen">S2 E6</episode-num>
+  </programme>
+<programme start="20261202204000 -0600" stop="20261202210500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E17</episode-num>
+  </programme>
+<programme start="20261202210500 -0600" stop="20261202213000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E18</episode-num>
+  </programme>
+<programme start="20261202213000 -0600" stop="20261202215500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E19</episode-num>
+  </programme>
+<programme start="20261202215500 -0600" stop="20261202222000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S5 E20</episode-num>
+  </programme>
+<programme start="20261130151000 -0600" stop="20261130160000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E7</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130160000 -0600" stop="20261130165000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S9 E15</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130165000 -0600" stop="20261130174000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S9 E16</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130174000 -0600" stop="20261130183000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E1</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130183000 -0600" stop="20261130192000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E2</episode-num>
+  </programme>
+<programme start="20261130192000 -0600" stop="20261130201000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E3</episode-num>
+  </programme>
+<programme start="20261130201000 -0600" stop="20261130210000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E4</episode-num>
+  </programme>
+<programme start="20261130210000 -0600" stop="20261130215000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Med</title>
+    <episode-num system="onscreen">S11 E19</episode-num>
+  </programme>
+<programme start="20261130215000 -0600" stop="20261130224000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S14 E19</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130224000 -0600" stop="20261130233000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S13 E19</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130233000 -0600" stop="20261201002000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E6</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201002000 -0600" stop="20261201011000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S9 E15</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201011000 -0600" stop="20261201020000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S9 E16</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201020000 -0600" stop="20261201025000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E1</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201025000 -0600" stop="20261201034000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E15</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201034000 -0600" stop="20261201043000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Med</title>
+    <episode-num system="onscreen">S8 E5</episode-num>
+  </programme>
+<programme start="20261201043000 -0600" stop="20261201051500 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Med</title>
+    <episode-num system="onscreen">S8 E6</episode-num>
+  </programme>
+<programme start="20261201051500 -0600" stop="20261201060000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S13 E19</episode-num>
+  </programme>
+<programme start="20261201060000 -0600" stop="20261201065000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S13 E20</episode-num>
+  </programme>
+<programme start="20261201065000 -0600" stop="20261201074000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Med</title>
+    <episode-num system="onscreen">S8 E7</episode-num>
+  </programme>
+<programme start="20261201074000 -0600" stop="20261201083000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Med</title>
+    <episode-num system="onscreen">S8 E8</episode-num>
+  </programme>
+<programme start="20261201083000 -0600" stop="20261201092000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E2</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201092000 -0600" stop="20261201101000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E3</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201101000 -0600" stop="20261201110000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E4</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201110000 -0600" stop="20261201115000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E2</episode-num>
+  </programme>
+<programme start="20261201115000 -0600" stop="20261201124000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E3</episode-num>
+  </programme>
+<programme start="20261201124000 -0600" stop="20261201133000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E4</episode-num>
+  </programme>
+<programme start="20261201133000 -0600" stop="20261201142000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E8</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201142000 -0600" stop="20261201151000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E9</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201151000 -0600" stop="20261201160000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E10</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201160000 -0600" stop="20261201165000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E2</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201165000 -0600" stop="20261201174000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E3</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201174000 -0600" stop="20261201183000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E4</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201183000 -0600" stop="20261201192000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E5</episode-num>
+  </programme>
+<programme start="20261201192000 -0600" stop="20261201201000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E6</episode-num>
+  </programme>
+<programme start="20261201201000 -0600" stop="20261201210000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E7</episode-num>
+  </programme>
+<programme start="20261201210000 -0600" stop="20261201215000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S27 E19</episode-num>
+  </programme>
+<programme start="20261201215000 -0600" stop="20261201224000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden</title>
+    <episode-num system="onscreen">S25 E19</episode-num>
+  </programme>
+<programme start="20261201224000 -0600" stop="20261201233000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La Ley y el Orden Crimen Orga</title>
+    <episode-num system="onscreen">E1</episode-num>
+  </programme>
+<programme start="20261201233000 -0600" stop="20261202002000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E7</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202002000 -0600" stop="20261202011000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E2</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202011000 -0600" stop="20261202020000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E3</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202020000 -0600" stop="20261202025000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E4</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202025000 -0600" stop="20261202034000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E16</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202034000 -0600" stop="20261202043000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Med</title>
+    <episode-num system="onscreen">S8 E7</episode-num>
+  </programme>
+<programme start="20261202043000 -0600" stop="20261202051500 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Med</title>
+    <episode-num system="onscreen">S8 E8</episode-num>
+  </programme>
+<programme start="20261202051500 -0600" stop="20261202060000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S13 E21</episode-num>
+  </programme>
+<programme start="20261202060000 -0600" stop="20261202065000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S13 E22</episode-num>
+  </programme>
+<programme start="20261202065000 -0600" stop="20261202074000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Med</title>
+    <episode-num system="onscreen">S8 E9</episode-num>
+  </programme>
+<programme start="20261202074000 -0600" stop="20261202083000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Med</title>
+    <episode-num system="onscreen">S8 E10</episode-num>
+  </programme>
+<programme start="20261202083000 -0600" stop="20261202092000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E5</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202092000 -0600" stop="20261202101000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E6</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202101000 -0600" stop="20261202110000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E7</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202110000 -0600" stop="20261202115000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E5</episode-num>
+  </programme>
+<programme start="20261202115000 -0600" stop="20261202124000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E6</episode-num>
+  </programme>
+<programme start="20261202124000 -0600" stop="20261202133000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E7</episode-num>
+  </programme>
+<programme start="20261202133000 -0600" stop="20261202142000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E11</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202142000 -0600" stop="20261202151000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E12</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202151000 -0600" stop="20261202160000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E13</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202160000 -0600" stop="20261202165000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E5</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202165000 -0600" stop="20261202174000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E6</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202174000 -0600" stop="20261202183000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago Fire</title>
+    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
+    <credits>
+      <actor>Jesse Spencer</actor>
+      <actor>Taylor Kinney</actor>
+      <actor>Monica Raymund</actor>
+      <actor>Lauren German</actor>
+      <actor>Charlie Barnett</actor>
+      <actor>David Eigenberg</actor>
+      <actor>Teri Reeves</actor>
+      <actor>Eamonn Walker</actor>
+      <writer>Derek Haas</writer>
+      <writer>Michael Brandt</writer>
+      <producer>John L. Roman</producer>
+      <producer>Todd Arnow</producer>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
+    <episode-num system="onscreen">S10 E7</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202183000 -0600" stop="20261202192000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E8</episode-num>
+  </programme>
+<programme start="20261202192000 -0600" stop="20261202201000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E9</episode-num>
+  </programme>
+<programme start="20261202201000 -0600" stop="20261202210000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden UVE</title>
+    <episode-num system="onscreen">S17 E10</episode-num>
+  </programme>
+<programme start="20261202210000 -0600" stop="20261202215000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">La ley y el orden</title>
+    <episode-num system="onscreen">S24 E1</episode-num>
+  </programme>
+<programme start="20261202215000 -0600" stop="20261202224000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">Chicago PD</title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <episode-num system="onscreen">S2 E8</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
   </programme>
 <programme start="20261130133000 -0600" stop="20261130160000 -0600" channel="Canal.Universo.sv">
     <title lang="es">Cagliari vs. AC Milan</title>
