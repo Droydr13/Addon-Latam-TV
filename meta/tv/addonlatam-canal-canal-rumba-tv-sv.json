@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-rumba-tv-sv",
     "type": "tv",
     "name": "Rumba TV",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-rumba-tv-sv.png?v=c8da3e2d",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-rumba-tv-sv.png?v=c8da3e2d",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=c8da3e2d",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-rumba-tv-sv.png?v=4e7157c2",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-rumba-tv-sv.png?v=4e7157c2",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=4e7157c2",
     "posterShape": "landscape",
     "genres": [
       "Musica"
