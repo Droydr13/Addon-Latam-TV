@@ -240,22 +240,22 @@ http://38.226.49.253:8000/play/a060/index.m3u8?hls
 #EXTINF:-1 tvg-id="SonyCanalNovelas.us" tvg-logo="https://yt3.googleusercontent.com/thkcxHoryUINUS3Nl2NyxlZNG3W641DspALMK1bg0psURCf_QVGMg97vUnCUNQxmvbLOACjN=s900-c-k-c0x00ffffff-no-rj" group-title="Mundo",Sony Novelas
 http://liontv.es:8080/Euphoria/Euphoria2023/1371584
 
-#EXTINF:-1 tvg-id="Canal.Star.Channel.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel
+#EXTINF:-1 tvg-id="Canal.Star.Channel.(Argentina).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8?checkedby:iptvcat.net
 
-#EXTINF:-1 tvg-id="Canal.Star.Channel.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP2
+#EXTINF:-1 tvg-id="Canal.Star.Channel.(Argentina).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP2
 http://190.60.45.197:2222/play/a02g/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Star.Channel.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP3
+#EXTINF:-1 tvg-id="Canal.Star.Channel.(Argentina).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP3
 http://38.226.49.253:8000/play/a06q/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Star.Channel.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP4
+#EXTINF:-1 tvg-id="Canal.Star.Channel.(Argentina).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP4
 http://181.119.185.32:8000/play/a016/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Star.Channel.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP5
+#EXTINF:-1 tvg-id="Canal.Star.Channel.(Argentina).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP5
 http://190.102.120.20:8000/play/a04q/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Star.Channel.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP6
+#EXTINF:-1 tvg-id="Canal.Star.Channel.(Argentina).sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" group-title="Cine",Star Channel OP6
 http://181.224.255.210:8001/play/a0oh/index.m3u8?hls
 
 
