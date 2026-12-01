@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-corrientes-tv-sv",
     "type": "tv",
     "name": "Corrientes TV Argentina",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-corrientes-tv-sv.png?v=9a5d30d6",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-corrientes-tv-sv.png?v=9a5d30d6",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=9a5d30d6",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-corrientes-tv-sv.png?v=00c9b7c1",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-corrientes-tv-sv.png?v=00c9b7c1",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=00c9b7c1",
     "posterShape": "landscape",
     "genres": [
       "General"

@@ -1,0 +1,8 @@
+{
+  "streams": [
+    {
+      "title": "Warner Channel",
+      "url": "http://38.134.250.110:8000/play/a029/index.m3u8"
+    }
+  ]
+}
