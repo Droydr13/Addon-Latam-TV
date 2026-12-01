@@ -259,11 +259,8 @@ http://190.102.120.20:8000/play/a04q/index.m3u8?hls
 http://181.224.255.210:8001/play/a0oh/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-id="Canal.Warner.Channel.mx" tvg-chno="203" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/warner-channel-logo-png-transparent.png" group-title="Cine",Warner Channel
-http://181.224.255.210:8001/play/a0od/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.Warner.Channel.mx" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/warner-channel-logo-png-transparent.png" group-title="Cine",Warner Channel
-http://38.226.49.253:8000/play/a061/index.m3u8?hls
+#EXTINF:-1 tvg-id="Canal.Warner.TV.(Panregional).sv" tvg-chno="203" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/warner-channel-logo-png-transparent.png" group-title="Cine",Warner Channel
+http://38.134.250.110:8000/play/a029/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Warner" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv-mediano.png" group-title="Cine",WARNER
 http://190.102.120.20:8000/play/a01m/index.m3u8?hls
