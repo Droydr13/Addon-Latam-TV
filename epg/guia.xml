@@ -388,6 +388,12 @@
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/rts-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
+<channel id="Canal.Star.Channel.(Argentina).sv">
+    <display-name lang="es">Canal Star Channel (Argentina)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/star_channel-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
 <channel id="Canal.Sun.Channel.sv">
     <display-name lang="es">Canal Sun Channel</display-name>
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/sun_channel-mediano.png" />
@@ -4700,11 +4706,6 @@ En Vivo</title>
 <programme start="20261202202400 -0600" stop="20261202211200 -0600" channel="Canal.Animal.Planet.(México).mx">
     <title lang="es">Guaridas con estilo</title>
     <episode-num system="onscreen">S2 E11</episode-num>
-  </programme>
-<programme start="20261130140000 -0600" stop="20261130145900 -0600" channel="Canal.National.Geographic.(México).mx">
-    <title lang="es">Primal Survivor: Mighty Mekong</title>
-    <sub-title lang="es">Tesoros naturales</sub-title>
-    <episode-num system="onscreen">S1 E3</episode-num>
   </programme>
 <programme start="20261130145900 -0600" stop="20261130155800 -0600" channel="Canal.National.Geographic.(México).mx">
     <title lang="es">Air Crash Investigation</title>
@@ -16739,6 +16740,323 @@ En Vivo</title>
   </programme>
 <programme start="20261202170000 -0600" stop="20261202180000 -0600" channel="Canal.RTS.sv">
     <title lang="es">Esposa por obligación</title>
+  </programme>
+<programme start="20261130131200 -0600" stop="20261130153300 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Yo soy Simón</title>
+    <desc lang="es">Todos merecen una gran historia de amor. Pero para Simon Spier (Nick Robinson), de diecisiete años, es un poco más complicado: todavía no le a ha dicho a su familia o amigos que es homosexual y que en realidad no conoce la identidad del compañero de clase anónimo por el que se ha enamorado en línea. Resolver ambos problemas resulta hilarante, aterrador y le cambia la vida.</desc>
+    <credits>
+      <director>Greg Berlanti</director>
+      <actor>Nick Robinson</actor>
+      <actor>Bryson Pitts</actor>
+      <actor>Nye Reynolds</actor>
+      <actor>Josh Duhamel</actor>
+      <actor>Jennifer Garner</actor>
+      <actor>Katherine Langford</actor>
+      <actor>Alexandra Shipp</actor>
+      <actor>Jorge Lendeborg Jr.</actor>
+      <producer>Marty Bowen</producer>
+      <producer>Wyck Godfrey</producer>
+      <composer>Rob Simonsen</composer>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/yo_soy_simon.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130153300 -0600" stop="20261130175600 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Duro de Matar 2</title>
+  </programme>
+<programme start="20261130175600 -0600" stop="20261130182800 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">Mypods y dinámita</sub-title>
+    <episode-num system="onscreen">S20 E7</episode-num>
+  </programme>
+<programme start="20261130182800 -0600" stop="20261130190000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">Burns y las abejas</sub-title>
+    <episode-num system="onscreen">S20 E8</episode-num>
+  </programme>
+<programme start="20261130190000 -0600" stop="20261130205300 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Búsqueda implacable 2</title>
+  </programme>
+<programme start="20261130205300 -0600" stop="20261130225100 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Aguanta la respiración</title>
+  </programme>
+<programme start="20261130225100 -0600" stop="20261201001800 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Sin rodeos</title>
+  </programme>
+<programme start="20261201001800 -0600" stop="20261201015300 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Al mejor postor</title>
+  </programme>
+<programme start="20261201015300 -0600" stop="20261201021400 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Scrubs</title>
+    <sub-title lang="es">My Cuz</sub-title>
+  </programme>
+<programme start="20261201021400 -0600" stop="20261201023600 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Scrubs</title>
+    <sub-title lang="es">My Chief Concern</sub-title>
+  </programme>
+<programme start="20261201023600 -0600" stop="20261201040000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Henry &amp; Klauss maestros de la magia</title>
+  </programme>
+<programme start="20261201040000 -0600" stop="20261201042600 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Scrubs</title>
+    <sub-title lang="es">My Cuz</sub-title>
+  </programme>
+<programme start="20261201042600 -0600" stop="20261201051500 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Scrubs</title>
+    <sub-title lang="es">My Chief Concern</sub-title>
+  </programme>
+<programme start="20261201051500 -0600" stop="20261201070500 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Sin rodeos</title>
+  </programme>
+<programme start="20261201070500 -0600" stop="20261201094300 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Alerta roja</title>
+  </programme>
+<programme start="20261201094300 -0600" stop="20261201121000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Un buen año</title>
+  </programme>
+<programme start="20261201121000 -0600" stop="20261201135300 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Animales Corporativos</title>
+  </programme>
+<programme start="20261201135300 -0600" stop="20261201160900 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">La aldea</title>
+  </programme>
+<programme start="20261201160900 -0600" stop="20261201175600 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">¡Esto es Guerra!</title>
+    <desc lang="es">Tuck (Tom Hardy) y Frank (Chris Pine) son buenos amigos y además ambos son agentes de la CIA. Pero esta amistad está por cambiar cuando ambos se dan cuenta que están saliendo con una chica llamada Lauren (Reese Witherspoon). Ahora cada uno utilizará lo aprendido en la CIA para espiar y entrometerse cuando estén saliendo con la chica que gusta a los dos buenos amigos.</desc>
+    <credits>
+      <director>Joseph McGinty "McG" Nichol</director>
+      <actor>Reese Witherspoon</actor>
+      <actor>Chris Pine</actor>
+      <actor>Tom Hardy</actor>
+      <actor>Til Schweiger</actor>
+      <actor>Chelsea Handler</actor>
+      <producer>Simon Kinberg</producer>
+      <producer>James Lassiter</producer>
+      <composer>Christophe Beck</composer>
+    </credits>
+    <date>2012</date>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/esto_es_guerra.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>6.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201175600 -0600" stop="20261201182800 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">Lisa, la reina del drama</sub-title>
+    <episode-num system="onscreen">S20 E9</episode-num>
+  </programme>
+<programme start="20261201182800 -0600" stop="20261201190000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">Robándose la primera base</sub-title>
+    <episode-num system="onscreen">S21 E15</episode-num>
+  </programme>
+<programme start="20261201190000 -0600" stop="20261201211100 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">El Archivo</title>
+  </programme>
+<programme start="20261201211100 -0600" stop="20261201230900 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Boda Sangrienta</title>
+    <desc lang="es">Sigue a una joven novia, Grace (Samara Weaving), mientras se une a la familia rica y excéntrica de su nuevo esposo, Alex Le Domas (Mark O'Brien), en una larga tradición que se convierte en un juego letal con todos luchando por su supervivencia.</desc>
+    <credits>
+      <director>Matt Bettinelli-Olpin</director>
+      <director>Tyler Gillett</director>
+      <actor>Samara Weaving</actor>
+      <actor>Adam Brody</actor>
+      <actor>Mark O'Brien</actor>
+      <actor>Henry Czerny</actor>
+      <actor>Andie MacDowell</actor>
+      <producer>Bradley J. Fischer</producer>
+      <producer>Willem Sherak</producer>
+      <composer>Brian Tyler</composer>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Terror</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Misterio</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/boda_sangrienta.jpg" />
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201230900 -0600" stop="20261202003500 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">La cacería</title>
+  </programme>
+<programme start="20261202003500 -0600" stop="20261202011800 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Valquiria</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <episode-num system="onscreen">S6 E1</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202011800 -0600" stop="20261202020000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Dreamworld</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202020000 -0600" stop="20261202040000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Henry &amp; Klauss maestros de la magia</title>
+  </programme>
+<programme start="20261202040000 -0600" stop="20261202045100 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Valquiria</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <episode-num system="onscreen">S6 E1</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202045100 -0600" stop="20261202060000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Castle</title>
+    <sub-title lang="es">Dreamworld</sub-title>
+    <desc lang="es">Un asesino en serie imita los asesinatos de las novelas de Richard Castle (Nathan Fillion), un famoso escritor de novelas de misterio. Ahora el equipo de investigaciones la policía de Nueva York con la ayuda de Castle inician una investigación sobre el asesinato basado en una de sus novelas.</desc>
+    <credits>
+      <actor>Nathan Fillion</actor>
+      <actor>Stana Katic</actor>
+      <actor>Susan Sullivan</actor>
+      <actor>Molly Quinn</actor>
+      <actor>Jon Huertas</actor>
+      <actor>Tamala Jones</actor>
+      <writer>Andrew W. Marlowe</writer>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/castle.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202060000 -0600" stop="20261202080000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Reefa</title>
+  </programme>
+<programme start="20261202080000 -0600" stop="20261202102000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Alguien, en algún lugar</title>
+  </programme>
+<programme start="20261202102000 -0600" stop="20261202123600 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Jamás Besada</title>
+  </programme>
+<programme start="20261202123600 -0600" stop="20261202150800 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Duro de Matar 2</title>
+  </programme>
+<programme start="20261202150800 -0600" stop="20261202175600 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Contracara</title>
+  </programme>
+<programme start="20261202175600 -0600" stop="20261202182700 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">Cambia mi vida, por favor</sub-title>
+    <episode-num system="onscreen">S20 E10</episode-num>
+  </programme>
+<programme start="20261202182700 -0600" stop="20261202190000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">La historia más grande jamás contada</sub-title>
+    <episode-num system="onscreen">S21 E16</episode-num>
+  </programme>
+<programme start="20261202190000 -0600" stop="20261202205800 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Boda Sangrienta</title>
+    <desc lang="es">Sigue a una joven novia, Grace (Samara Weaving), mientras se une a la familia rica y excéntrica de su nuevo esposo, Alex Le Domas (Mark O'Brien), en una larga tradición que se convierte en un juego letal con todos luchando por su supervivencia.</desc>
+    <credits>
+      <director>Matt Bettinelli-Olpin</director>
+      <director>Tyler Gillett</director>
+      <actor>Samara Weaving</actor>
+      <actor>Adam Brody</actor>
+      <actor>Mark O'Brien</actor>
+      <actor>Henry Czerny</actor>
+      <actor>Andie MacDowell</actor>
+      <producer>Bradley J. Fischer</producer>
+      <producer>Willem Sherak</producer>
+      <composer>Brian Tyler</composer>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Terror</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Misterio</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/boda_sangrienta.jpg" />
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261202205800 -0600" stop="20261202230300 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Crimen a contrarreloj</title>
   </programme>
 <programme start="20261130143000 -0600" stop="20261130150000 -0600" channel="Canal.Sun.Channel.sv">
     <title lang="es">Enclaves - Red de patrimonio historicos</title>
