@@ -9,26 +9,50 @@ const SOURCES = [
   'https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz'
 ];
 const LIST_DIR = path.join(__dirname, 'github', 'build', 'test', 'disk', 'space', '0000', 'cont', 'disk');
+const LIST_URLS = (process.env.EPG_LIST_URLS || '').split(/[\s,]+/).map(u => u.trim()).filter(u => /^https?:\/\//i.test(u));
 const M3U_HEAD = '#EXT' + 'M3U';
 const INFO_LINE = '#EXT' + 'INF';
 const OUT_FILE = path.join(__dirname, 'epg', 'guia.xml');
 const PAST_HOURS = 6;
 const FUTURE_HOURS = 48;
 
-function readWanted() {
+function addFromList(text, wanted) {
+  const before = wanted.size;
+  if (!text.replace(/^\uFEFF/, '').trimStart().startsWith(M3U_HEAD)) return 0;
+  for (const line of text.split(/\r?\n/)) {
+    if (!line.startsWith(INFO_LINE)) continue;
+    const id = (line.match(/tvg-id="([^"]*)"/) || [])[1];
+    const name2 = (line.match(/,(.*)$/) || [])[1];
+    if (id && id.trim()) wanted.add(id.trim().toLowerCase());
+    if (name2 && name2.trim()) wanted.add(name2.trim().toLowerCase());
+  }
+  return wanted.size - before;
+}
+
+async function readText(url) {
+  const res = await open(url);
+  res.setEncoding('utf8');
+  let text = '';
+  for await (const chunk of res) text += chunk;
+  return text;
+}
+
+async function readWanted() {
   const wanted = new Set();
   const files = fs.existsSync(LIST_DIR) ? fs.readdirSync(LIST_DIR) : [];
   for (const name of files) {
     const full = path.join(LIST_DIR, name);
     if (!fs.statSync(full).isFile()) continue;
-    const text = fs.readFileSync(full, 'utf8');
-    if (!text.trimStart().startsWith(M3U_HEAD)) continue;
-    for (const line of text.split(/\r?\n/)) {
-      if (!line.startsWith(INFO_LINE)) continue;
-      const id = (line.match(/tvg-id="([^"]*)"/) || [])[1];
-      const name2 = (line.match(/,(.*)$/) || [])[1];
-      if (id && id.trim()) wanted.add(id.trim().toLowerCase());
-      if (name2 && name2.trim()) wanted.add(name2.trim().toLowerCase());
+    const added = addFromList(fs.readFileSync(full, 'utf8'), wanted);
+    if (added) console.log(name + ': ' + added + ' ids and names');
+  }
+  for (let i = 0; i < LIST_URLS.length; i++) {
+    const label = 'Extra list ' + (i + 1);
+    try {
+      const added = addFromList(await readText(LIST_URLS[i]), wanted);
+      console.log(label + ': ' + added + ' new ids and names');
+    } catch (e) {
+      console.log(label + ' failed: ' + e.message.replace(LIST_URLS[i], 'URL'));
     }
   }
   return wanted;
@@ -176,8 +200,8 @@ async function readSource(url, wanted, state, from, to) {
 }
 
 async function main() {
-  const wanted = readWanted();
-  if (wanted.size === 0) throw new Error('No channels found in ' + LIST_DIR);
+  const wanted = await readWanted();
+  if (wanted.size === 0) throw new Error('No channels found in the lists');
   const now = Date.now();
   const from = now - PAST_HOURS * 3600000;
   const to = now + FUTURE_HOURS * 3600000;
