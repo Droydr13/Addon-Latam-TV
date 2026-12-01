@@ -477,6 +477,12 @@
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/via_x-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
+<channel id="Canal.Warner.TV.(Panregional).sv">
+    <display-name lang="es">Canal Warner TV (Panregional)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
 <channel id="Canal.Zona.Latina.sv">
     <display-name lang="es">Canal Zona Latina</display-name>
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/zona_latina-mediano.png" />
@@ -489,9 +495,6 @@
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/hola_tv-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.Azteca.Uno.mx">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
 <programme start="20261130150000 -0600" stop="20261130163000 -0600" channel="Canal.Azteca.Uno.mx">
     <title lang="es">Al Extremo</title>
   </programme>
@@ -1209,9 +1212,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202203000 -0600" stop="20261202223000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">Me caigo de risa</title>
-  </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.TV.Azteca.Corazón.mx">
-    <title lang="es">Rutas de la Vida</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130170000 -0600" channel="Canal.TV.Azteca.Corazón.mx">
     <title lang="es">Cosas de la vida</title>
@@ -1956,9 +1956,6 @@ En Vivo</title>
 <programme start="20261202172500 -0600" stop="20261202190500 -0600" channel="Canal.TLNovelas.(México).mx">
     <title lang="es">Enamorándome de Ramón</title>
   </programme>
-<programme start="20261130133000 -0600" stop="20261130151000 -0600" channel="Canal.Telemundo.(México).mx">
-    <title lang="es">La dona</title>
-  </programme>
 <programme start="20261130151000 -0600" stop="20261130165000 -0600" channel="Canal.Telemundo.(México).mx">
     <title lang="es">Victoria</title>
   </programme>
@@ -2049,8 +2046,8 @@ En Vivo</title>
 <programme start="20261202190000 -0600" stop="20261202210000 -0600" channel="Canal.Telemundo.(México).mx">
     <title lang="es">Caso Cerrado</title>
   </programme>
-<programme start="20261130144200 -0600" stop="20261130150400 -0600" channel="Canal.Discovery.Kids.(México).mx">
-    <title lang="es">Winx club vuelve la magia</title>
+<programme start="20261202210000 -0600" stop="20261202230000 -0600" channel="Canal.Telemundo.(México).mx">
+    <title lang="es">Juego de villanos</title>
   </programme>
 <programme start="20261130150400 -0600" stop="20261130165800 -0600" channel="Canal.Discovery.Kids.(México).mx">
     <title lang="es">Topo Gigio</title>
@@ -2255,9 +2252,6 @@ En Vivo</title>
 <programme start="20261202195000 -0600" stop="20261202213600 -0600" channel="Canal.Discovery.Kids.(México).mx">
     <title lang="es">Topo Gigio</title>
     <episode-num system="onscreen">S1</episode-num>
-  </programme>
-<programme start="20261130143000 -0600" stop="20261130150000 -0600" channel="Canal.Cartoon.Network.(México).mx">
-    <title lang="es">El submarino de Jim</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130154500 -0600" channel="Canal.Cartoon.Network.(México).mx">
     <title lang="es">Los Jóvenes Titanes En Acción</title>
@@ -3305,9 +3299,6 @@ En Vivo</title>
 <programme start="20261202203000 -0600" stop="20261202211500 -0600" channel="Canal.Cartoon.Network.(México).mx">
     <title lang="es">Summer Memories</title>
   </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.Cartoonito.(México).mx">
-    <title lang="es">Grizzy and the lemmings</title>
-  </programme>
 <programme start="20261130150000 -0600" stop="20261130153000 -0600" channel="Canal.Cartoonito.(México).mx">
     <title lang="es">Lu y sus amigos</title>
   </programme>
@@ -3875,6 +3866,9 @@ En Vivo</title>
 <programme start="20261202204500 -0600" stop="20261202210000 -0600" channel="Canal.Cartoonito.(México).mx">
     <title lang="es">Mundo Bita Imagine-se</title>
   </programme>
+<programme start="20261202210000 -0600" stop="20261202213000 -0600" channel="Canal.Cartoonito.(México).mx">
+    <title lang="es">Grizzy and the lemmings</title>
+  </programme>
 <programme start="20261130140500 -0600" stop="20261130153900 -0600" channel="Canal.History.2.(México).mx">
     <title lang="es">Escape de las torres</title>
   </programme>
@@ -4139,10 +4133,6 @@ En Vivo</title>
 <programme start="20261202205500 -0600" stop="20261202215000 -0600" channel="Canal.History.2.(México).mx">
     <title lang="es">Milagros decodificados</title>
     <episode-num system="onscreen">S2 E11</episode-num>
-  </programme>
-<programme start="20261130141000 -0600" stop="20261130150000 -0600" channel="Canal.Discovery.Channel.(México).mx">
-    <title lang="es">Ed Stafford Rituales del mundo</title>
-    <episode-num system="onscreen">E4</episode-num>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130155000 -0600" channel="Canal.Discovery.Channel.(México).mx">
     <title lang="es">Reino de la sabana</title>
@@ -4979,6 +4969,11 @@ En Vivo</title>
     <sub-title lang="es">Correo del Crimen</sub-title>
     <episode-num system="onscreen">S8 E1</episode-num>
   </programme>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.National.Geographic.(México).mx">
+    <title lang="es">Airport Security: Colombia</title>
+    <sub-title lang="es">False Bottom</sub-title>
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
 <programme start="20261130143000 -0600" stop="20261130153000 -0600" channel="Canal.María.Visión.mx">
     <title lang="es">La Divina Misericordia</title>
   </programme>
@@ -5143,6 +5138,9 @@ En Vivo</title>
   </programme>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="Canal.María.Visión.mx">
     <title lang="es">Santa misa, Basílica</title>
+  </programme>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.María.Visión.mx">
+    <title lang="es">Yo Soy el Camino</title>
   </programme>
 <programme start="20261130135200 -0600" stop="20261130160200 -0600" channel="Canal.HBO.2.Latinoamérica.mx">
     <title lang="es">Agentes 355</title>
@@ -5901,9 +5899,6 @@ En Vivo</title>
 <programme start="20261202202300 -0600" stop="20261202224600 -0600" channel="Canal.HBO.Family.Latinoamérica.mx">
     <title lang="es">Harry Potter y El Prisionero</title>
   </programme>
-<programme start="20261130130500 -0600" stop="20261130150500 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">Mortal Kombat II</title>
-  </programme>
 <programme start="20261130150500 -0600" stop="20261130165400 -0600" channel="Canal.HBO.Plus.mx">
     <title lang="es">Five Nights at Freddy's 2</title>
     <desc lang="es">Ha pasado un año desde la pesadilla sobrenatural en Freddy Fazbear's Pizza. Las historias sobre lo que ocurrió allí se han vuelto una leyenda local, que han inspirado al primer Fazfest del pueblo.El ex guardia de seguridad Mike (Josh Hutcherson) y la oficial de policía Vanessa (Elizabeth Lail) han mantenido en secreto la verdad sobre el destino de sus amigos animatrónicos a Abby (Piper Rubio), la hermana de 11 años de Mike.Pero cuando Abby se escapa para reencontrarse con Freddy, Bonnie, Chica y Foxy, desatará una aterradora cadena de eventos que revelará oscuros secretos sobre el verdadero origen de Freddy's y despertará un horror olvidado que lleva décadas oculto.</desc>
@@ -6141,9 +6136,6 @@ En Vivo</title>
   </programme>
 <programme start="20261201165100 -0600" stop="20261201190100 -0600" channel="Canal.HBO.Plus.mx">
     <title lang="es">Warcraft el primer encuentro de dos mundos</title>
-  </programme>
-<programme start="20261130115500 -0600" stop="20261130150400 -0600" channel="Canal.Golden.(México).mx">
-    <title lang="es">The Batman</title>
   </programme>
 <programme start="20261130150400 -0600" stop="20261130164600 -0600" channel="Canal.Golden.(México).mx">
     <title lang="es">Elektra</title>
@@ -6701,13 +6693,6 @@ En Vivo</title>
 <programme start="20261202195400 -0600" stop="20261202213000 -0600" channel="Canal.De.Película.mx">
     <title lang="es">El Circo de Capulina</title>
   </programme>
-<programme start="20261130130000 -0600" stop="20261130150000 -0600" channel="Canal.TUDN.(México).mx">
-    <title lang="es">Atlas vs. Toluca</title>
-    <sub-title lang="es">Fútbol Mexicano Primera División</sub-title>
-    <desc lang="es">El Atlas Fútbol Club de Guadalajara se enfrenta al Deportivo Toluca Fútbol Club.</desc>
-    <category lang="es">Deporte</category>
-    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/atlas_vs_toluca.png" />
-  </programme>
 <programme start="20261130150000 -0600" stop="20261130170000 -0600" channel="Canal.TUDN.(México).mx">
     <title lang="es">América de Cali vs. Monterrey</title>
     <sub-title lang="es">Fútbol Mexicano Primera División</sub-title>
@@ -6881,8 +6866,8 @@ En Vivo</title>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="Canal.TUDN.(México).mx">
     <title lang="es">Fútbol Central</title>
   </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.AYM.Sports.mx">
-    <title lang="es">En los deportes, vámonos de largo</title>
+<programme start="20261202210000 -0600" stop="20261202230000 -0600" channel="Canal.TUDN.(México).mx">
+    <title lang="es">Fútbol Mexicano Primera División</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130153000 -0600" channel="Canal.AYM.Sports.mx">
     <title lang="es">Alta Velocidad</title>
@@ -6991,9 +6976,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202190000 -0600" stop="20261202220000 -0600" channel="Canal.AYM.Sports.mx">
     <title lang="es">Liga de Fútbol Americano Mexicano</title>
-  </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.Milenio.TV.mx">
-    <title lang="es">Milenio Noticias Joel Valdez</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130154500 -0600" channel="Canal.Milenio.TV.mx">
     <title lang="es">Noticias Luis Carlos Ortiz</title>
@@ -7250,12 +7232,8 @@ En Vivo</title>
 <programme start="20261202204500 -0600" stop="20261202210000 -0600" channel="Canal.Milenio.TV.mx">
     <title lang="es">M2 con Susana Moscatel</title>
   </programme>
-<programme start="20261130143000 -0500" stop="20261130160000 -0500" channel="ESPN.2.mx">
-    <title lang="en">Live: SportsCenter</title>
-    <desc lang="en">El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">News</category>
-    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p186674_b_v11_ab.jpg" />
+<programme start="20261202210000 -0600" stop="20261202214500 -0600" channel="Canal.Milenio.TV.mx">
+    <title lang="es">Milenio Noticias Elisa Alanís</title>
   </programme>
 <programme start="20261130160000 -0500" stop="20261130170000 -0500" channel="ESPN.2.mx">
     <title lang="en">Live: ESPN F360</title>
@@ -7567,6 +7545,13 @@ En Vivo</title>
     <category lang="en">Soccer</category>
     <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p19044100_b_v8_ae.jpg" />
   </programme>
+<programme start="20261202220000 -0500" stop="20261202230000 -0500" channel="ESPN.2.mx">
+    <title lang="en">Live: SportsCenter</title>
+    <desc lang="en">El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p186674_b_v11_ab.jpg" />
+  </programme>
 <programme start="20261130140000 -0600" stop="20261130180000 -0600" channel="Canal.Comedy.Central.(México).mx">
     <title lang="es">Comedy Central</title>
   </programme>
@@ -7608,9 +7593,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202180000 -0600" stop="20261202220000 -0600" channel="Canal.Comedy.Central.(México).mx">
     <title lang="es">Comedy Central</title>
-  </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="ESPN.3.mx">
-    <title lang="es">NBA Today</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130170000 -0600" channel="ESPN.3.mx">
     <title lang="es">Boston College vs. Miami</title>
@@ -7934,14 +7916,8 @@ En Vivo</title>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="ESPN.3.mx">
     <title lang="es">Lo Mejor de MotoGP 2026</title>
   </programme>
-<programme start="20261130130000 -0600" stop="20261130150000 -0600" channel="ESPN.5.mx">
-    <title lang="es">Seattle Seahawks vs. San Francisco 49ers</title>
-    <sub-title lang="es">Fútbol Americano NFL</sub-title>
-    <desc lang="es">Los Seattle Seahawks y los San Francisco 49ers se enfrentan en un partido de fútbol americano.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">NFL</category>
-    <category lang="es">Fútbol Americano</category>
-    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/seattle_seahawks_vs_san_francisco_49ers.png" />
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="ESPN.3.mx">
+    <title lang="es">Futbol Picante</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="ESPN.5.mx">
     <title lang="es">Saban</title>
@@ -8521,9 +8497,6 @@ En Vivo</title>
 <programme start="20261202170000 -0600" stop="20261202190000 -0600" channel="Canal.ATV.sv">
     <title lang="es">Combate</title>
   </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.Azteca.7..(México).sv">
-    <title lang="es">Las Aventuras del Pájaro Loco</title>
-  </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.Azteca.7..(México).sv">
     <title lang="es">El show de los looney tunes</title>
   </programme>
@@ -8772,9 +8745,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202193000 -0600" stop="20261202213000 -0600" channel="Canal.Azteca.7..(México).sv">
     <title lang="es">Un Día para Vivir</title>
-  </programme>
-<programme start="20261130143000 -0600" stop="20261130150000 -0600" channel="Canal.BabyFirst.TV.sv">
-    <title lang="es">El patio de la imaginación</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130153000 -0600" channel="Canal.BabyFirst.TV.sv">
     <title lang="es">Explorando con Walter y Dude</title>
@@ -9064,8 +9034,8 @@ En Vivo</title>
 <programme start="20261202203000 -0600" stop="20261202210000 -0600" channel="Canal.BabyFirst.TV.sv">
     <title lang="es">Favoritos de Baby First</title>
   </programme>
-<programme start="20261130130000 -0600" stop="20261130150000 -0600" channel="Canal.Bandamax.sv">
-    <title lang="es">Vivo Pa'la banda</title>
+<programme start="20261202210000 -0600" stop="20261202213000 -0600" channel="Canal.BabyFirst.TV.sv">
+    <title lang="es">Favoritos de Baby First</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130153000 -0600" channel="Canal.Bandamax.sv">
     <title lang="es">Que news Bandamax</title>
@@ -9237,9 +9207,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202200000 -0600" stop="20261202213500 -0600" channel="Canal.Bandamax.sv">
     <title lang="es">Las mas sonadas</title>
-  </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.CNN.Internacional.sv">
-    <title lang="es">What We Know with Max Foster</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130154500 -0600" channel="Canal.CNN.Internacional.sv">
     <title lang="es">Quest Means Business</title>
@@ -9469,8 +9436,8 @@ En Vivo</title>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="Canal.CNN.Internacional.sv">
     <title lang="es">The Source</title>
   </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.CNN.en.Español.sv">
-    <title lang="es">Redacción con Nacho Girón</title>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.CNN.Internacional.sv">
+    <title lang="es">CNN Newsnight</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130153000 -0600" channel="Canal.CNN.en.Español.sv">
     <title lang="es">Deportes CNN</title>
@@ -9628,6 +9595,9 @@ En Vivo</title>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="Canal.CNN.en.Español.sv">
     <title lang="es">Conclusiones</title>
   </programme>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.CNN.en.Español.sv">
+    <title lang="es">Deportes CNN</title>
+  </programme>
 <programme start="20261130141000 -0600" stop="20261130154500 -0600" channel="Canal.Cine.Mexicano.sv">
     <title lang="es">Mi héroe</title>
   </programme>
@@ -9738,37 +9708,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202201500 -0600" stop="20261202220000 -0600" channel="Canal.Cine.Sony.sv">
     <title lang="es">A perfect day</title>
-  </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.CineClick.sv">
-    <title lang="es">CSI: Miami</title>
-    <desc lang="es">Investigando el espectacular accidente aéreo del "Golden Parachute". Horatio Caine (David Caruso) y su equipo de hábiles investigadores salen a las calles, playas y pantanos de Miami con un dulce Humvee y la capacidad de arrestar a sus sospechosos (un poder que sus contrapartes de Las Vegas no poseen).</desc>
-    <credits>
-      <actor>David Caruso</actor>
-      <actor>Emily Procter</actor>
-      <actor>Adam Rodriguez</actor>
-      <actor>Khandi Alexander</actor>
-      <actor>Rory Cochrane</actor>
-      <actor>Kim Delaney</actor>
-      <actor>Sofia Milos</actor>
-      <actor>Jonathan Togo</actor>
-      <writer>Anthony E. Zuiker</writer>
-      <writer>Ann Donahue</writer>
-      <producer>Marc Dube</producer>
-      <composer>Kevin Kiner</composer>
-      <composer>Jeff Cardoni</composer>
-    </credits>
-    <date>2002</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/csi_miami.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>6.0</value>
-    </star-rating>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.CineClick.sv">
     <title lang="es">The Fresh Prince of Bel-Air</title>
@@ -10071,6 +10010,30 @@ En Vivo</title>
   </programme>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="Canal.CineClick.sv">
     <title lang="es">Person of interest</title>
+  </programme>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.CineClick.sv">
+    <title lang="es">Dexter</title>
+    <desc lang="es">Dexter Morgan (Michael C. Hall) de día es un experto forense especialista en patrones de sangre que trabaja en el departamento de la policía de Miami pero Dexter en las noches lleva una vida secreta como asesino en serie de criminales que él cree han escapado la justicia.</desc>
+    <credits>
+      <actor>Michael C. Hall</actor>
+      <actor>Jennifer Carpenter</actor>
+      <actor>Lauren Vélez</actor>
+      <actor>David Zayas</actor>
+      <actor>James Remar</actor>
+      <producer>Sara Colleton</producer>
+      <producer>Charles H. Eglee</producer>
+    </credits>
+    <date>2006</date>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Misterio</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/dexter.png" />
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
   </programme>
 <programme start="20261130140000 -0600" stop="20261130153500 -0600" channel="Canal.Cinelatino.sv">
     <title lang="es">Súper familia</title>
@@ -10859,6 +10822,11 @@ En Vivo</title>
     <title lang="es">Ancient Unexplained Files</title>
     <sub-title lang="es">Legend of the Cursed Temple</sub-title>
   </programme>
+<programme start="20261202210000 -0600" stop="20261202214800 -0600" channel="Canal.Discovery.Science.(Latinoamérica).sv">
+    <title lang="es">Momias al descubierto</title>
+    <sub-title lang="es">Fuego en la tumba del rey Tut</sub-title>
+    <episode-num system="onscreen">S1 E8</episode-num>
+  </programme>
 <programme start="20261130143600 -0600" stop="20261130152400 -0600" channel="Canal.Discovery.Theater.(Latinoamérica).sv">
     <title lang="es">Clandestinos el maestro destilador</title>
     <sub-title lang="es">Bebida de desayuno</sub-title>
@@ -11359,9 +11327,10 @@ En Vivo</title>
     <sub-title lang="es">Northrich Collision</sub-title>
     <episode-num system="onscreen">S2 E3</episode-num>
   </programme>
-<programme start="20261130143600 -0600" stop="20261130150000 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
-    <title lang="es">Mi casa en la playa</title>
-    <sub-title lang="es">Millonarios en la isla</sub-title>
+<programme start="20261202211000 -0600" stop="20261202215700 -0600" channel="Canal.Discovery.Turbo.(Latinoamérica).sv">
+    <title lang="es">El dúo mecánico</title>
+    <sub-title lang="es">Estacionados en las vacaciones</sub-title>
+    <episode-num system="onscreen">S11 E1</episode-num>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130152400 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
     <title lang="es">Tocinolandia</title>
@@ -11590,10 +11559,6 @@ En Vivo</title>
 <programme start="20261201174800 -0600" stop="20261201181200 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
     <title lang="es">Mi casa en la montaña</title>
     <sub-title lang="es">Mansión en la montaña</sub-title>
-  </programme>
-<programme start="20261130143600 -0600" stop="20261130150100 -0600" channel="Canal.Disney.Channel.(Centro).sv">
-    <title lang="es">Miraculous Las aventuras de Ladybug</title>
-    <sub-title lang="es">Rebobinadora</sub-title>
   </programme>
 <programme start="20261130150100 -0600" stop="20261130153400 -0600" channel="Canal.Disney.Channel.(Centro).sv">
     <title lang="es">Los vecinos Green</title>
@@ -11890,13 +11855,6 @@ En Vivo</title>
     <title lang="es">Jessie</title>
     <sub-title lang="es">Reemplazantes delirantes</sub-title>
   </programme>
-<programme start="20261130130000 -0600" stop="20261130150000 -0600" channel="Canal.ESPN.6.(Centroamérica.y.República.Dominicana).sv">
-    <title lang="es">Fenerbahçe vs. Erzurumspor</title>
-    <sub-title lang="es">Turkish Super Lig</sub-title>
-    <desc lang="es">El Fenerbahçe Spor Kulübü de Estambul se enfrenta al Erzurumspor Futbol Kulübü.</desc>
-    <category lang="es">Deporte</category>
-    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/fenerbahce_vs_erzurumspor.png" />
-  </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.ESPN.6.(Centroamérica.y.República.Dominicana).sv">
     <title lang="es">Final Femenina</title>
     <sub-title lang="es">ESPN Compact - Premier Padel - México Major</sub-title>
@@ -12090,10 +12048,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202170000 -0600" stop="20261202210000 -0600" channel="Canal.ESPN.Premium.(Chile).sv">
     <title lang="es">ESPN Premium Chile</title>
-  </programme>
-<programme start="20261130143000 -0600" stop="20261130150000 -0600" channel="Canal.Elgourmet.sv">
-    <title lang="es">Simplemente Pia</title>
-    <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130153000 -0600" channel="Canal.Elgourmet.sv">
     <title lang="es">Abuelita linda</title>
@@ -12503,11 +12457,9 @@ En Vivo</title>
     <title lang="es">Pueblos para comerselos Méx</title>
     <episode-num system="onscreen">E1</episode-num>
   </programme>
-<programme start="20261130143500 -0600" stop="20261130150000 -0600" channel="Canal.Euronews.sv">
-    <title lang="es">News</title>
-  </programme>
-<programme start="20261130150000 -0600" stop="20261130151000 -0600" channel="Canal.Euronews.sv">
-    <title lang="es">The European debrief</title>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.Elgourmet.sv">
+    <title lang="es">Barbacoas con Jamie</title>
+    <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
 <programme start="20261130151000 -0600" stop="20261130152000 -0600" channel="Canal.Euronews.sv">
     <title lang="es">Made In Europe</title>
@@ -13139,8 +13091,8 @@ En Vivo</title>
 <programme start="20261202204200 -0600" stop="20261202210000 -0600" channel="Canal.Euronews.sv">
     <title lang="es">News</title>
   </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.Foro.TV.sv">
-    <title lang="es">Noticias MXEn Vivo</title>
+<programme start="20261202210000 -0600" stop="20261202211200 -0600" channel="Canal.Euronews.sv">
+    <title lang="es">The European debrief</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.Foro.TV.sv">
     <title lang="es">A las 3En Vivo</title>
@@ -13267,6 +13219,9 @@ En Vivo</title>
   </programme>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="Canal.Foro.TV.sv">
     <title lang="es">En 1 HoraEn Vivo</title>
+  </programme>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.Foro.TV.sv">
+    <title lang="es">Hora 21En Vivo</title>
   </programme>
 <programme start="20261130143000 -0600" stop="20261130153000 -0600" channel="Canal.Gamavisión.sv">
     <title lang="es">Puro Teatro</title>
@@ -14044,6 +13999,35 @@ En Vivo</title>
 <programme start="20261202191000 -0600" stop="20261202210000 -0600" channel="Canal.HBO.Pop.sv">
     <title lang="es">Tierra Sin Ley</title>
   </programme>
+<programme start="20261202210000 -0600" stop="20261202230000 -0600" channel="Canal.HBO.Pop.sv">
+    <title lang="es">Una Esposa de Mentira</title>
+    <desc lang="es">Un cirujano plástico trata de seducir a una maestra de escuela mucho más joven que él, para lograrlo recluta a su fiel asistente para que finja ser su ex esposa, con el fin de encubrir una mentira sin importancia. Cuando más mentiras aparecen, los hijos de su asistente se ven involucrados y todo el mundo se dirige a un fin de semana en Hawái que cambiará la vida de todos.</desc>
+    <credits>
+      <director>Dennis Dugan</director>
+      <actor>Adam Sandler</actor>
+      <actor>Jennifer Aniston</actor>
+      <actor>Nicole Kidman</actor>
+      <actor>Brooklyn Decker</actor>
+      <actor>Bailee Madison</actor>
+      <actor>Nick Swardson</actor>
+      <actor>Carol Ann Susi</actor>
+      <actor>Griffin Gluck</actor>
+      <producer>Jack Giarraputo</producer>
+      <producer>Adam Sandler</producer>
+      <composer>Rupert Gregson-Williams</composer>
+    </credits>
+    <date>2011</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/una_esposa_de_mentira.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>6.0</value>
+    </star-rating>
+  </programme>
 <programme start="20261130143700 -0600" stop="20261130154000 -0600" channel="Canal.HBO.Signature.Latinoamérica.sv">
     <title lang="es">True Detective</title>
     <desc lang="es">Dos detectives, Rustin Spencer Cohle (Matthew McConaughey) y Martin Eric Hart (Woody Harrelson), se enredan durante una búsqueda de 17 años de un asesino en serie en la ciudad de Nueva Orleans, Luisiana.</desc>
@@ -14299,6 +14283,33 @@ En Vivo</title>
     <title lang="es">Epitafios</title>
     <episode-num system="onscreen">S1 E13</episode-num>
   </programme>
+<programme start="20261202210000 -0600" stop="20261202224800 -0600" channel="Canal.HBO.Signature.Latinoamérica.sv">
+    <title lang="es">Deadwood: La película</title>
+    <desc lang="es">Estado de Dakota del Sur. Las rivalidades anteriores se reavivan, las alianzas son puestas a prueba y las viejas heridas se vuelven a abrir a medida que se deja a todos para navegar por los cambios inevitables que la modernidad y el tiempo han forjado.</desc>
+    <credits>
+      <director>Daniel Minahan</director>
+      <actor>Timothy Olyphant</actor>
+      <actor>Ian McShane</actor>
+      <actor>Molly Parker</actor>
+      <actor>Paula Malcomson</actor>
+      <actor>W. Earl Brown</actor>
+      <actor>Dayton Callie</actor>
+      <actor>Kim Dickens</actor>
+      <actor>Brad Dourif</actor>
+      <composer>Reinhold Heil</composer>
+      <composer>Johnny Klimek</composer>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Oeste</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/deadwood_the_movie.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
 <programme start="20261130141000 -0600" stop="20261130154400 -0600" channel="Canal.HBO.Xtreme.sv">
     <title lang="es">Sisu Camino a la venganza</title>
   </programme>
@@ -14497,6 +14508,9 @@ En Vivo</title>
     <title lang="es">Ciudad de Dios</title>
     <episode-num system="onscreen">S2 E4</episode-num>
   </programme>
+<programme start="20261202210000 -0600" stop="20261202222900 -0600" channel="Canal.HBO.Xtreme.sv">
+    <title lang="es">Anaconda Cursed Jungle</title>
+  </programme>
 <programme start="20261130130000 -0600" stop="20261130170000 -0600" channel="Canal.HTV.sv">
     <title lang="es">HTV</title>
   </programme>
@@ -14537,6 +14551,9 @@ En Vivo</title>
     <title lang="es">HTV</title>
   </programme>
 <programme start="20261202170000 -0600" stop="20261202210000 -0600" channel="Canal.HTV.sv">
+    <title lang="es">HTV</title>
+  </programme>
+<programme start="20261202210000 -0600" stop="20261203010000 -0600" channel="Canal.HTV.sv">
     <title lang="es">HTV</title>
   </programme>
 <programme start="20261130140000 -0600" stop="20261130160000 -0600" channel="Canal.NFL.Network.sv">
@@ -14715,6 +14732,9 @@ En Vivo</title>
     <title lang="es">Canal no disponible</title>
   </programme>
 <programme start="20261202170000 -0600" stop="20261202210000 -0600" channel="Canal.NickMusic.sv">
+    <title lang="es">Canal no disponible</title>
+  </programme>
+<programme start="20261202210000 -0600" stop="20261203010000 -0600" channel="Canal.NickMusic.sv">
     <title lang="es">Canal no disponible</title>
   </programme>
 <programme start="20261130145500 -0600" stop="20261130151500 -0600" channel="Canal.Nickelodeon.(México).sv">
@@ -16487,8 +16507,8 @@ En Vivo</title>
 <programme start="20261202203500 -0600" stop="20261202210000 -0600" channel="Canal.Nickelodeon.(México).sv">
     <title lang="es">Danger Force</title>
   </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.RCN.Novelas.sv">
-    <title lang="es">Chepe fortuna</title>
+<programme start="20261202210000 -0600" stop="20261202212500 -0600" channel="Canal.Nickelodeon.(México).sv">
+    <title lang="es">iCarly</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.RCN.Novelas.sv">
     <title lang="es">Regreso a la Guaca</title>
@@ -16570,9 +16590,6 @@ En Vivo</title>
   </programme>
 <programme start="20261201170000 -0600" stop="20261201180000 -0600" channel="Canal.RCN.Novelas.sv">
     <title lang="es">Novia para dos</title>
-  </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.RTS.sv">
-    <title lang="es">Legado de Amor</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.RTS.sv">
     <title lang="es">Cuando los ángeles caen</title>
@@ -17058,10 +17075,6 @@ En Vivo</title>
 <programme start="20261202205800 -0600" stop="20261202230300 -0600" channel="Canal.Star.Channel.(Argentina).sv">
     <title lang="es">Crimen a contrarreloj</title>
   </programme>
-<programme start="20261130143000 -0600" stop="20261130150000 -0600" channel="Canal.Sun.Channel.sv">
-    <title lang="es">Enclaves - Red de patrimonio historicos</title>
-    <sub-title lang="es">Castillos 7</sub-title>
-  </programme>
 <programme start="20261130150000 -0600" stop="20261130153000 -0600" channel="Canal.Sun.Channel.sv">
     <title lang="es">Viajo con vos</title>
     <sub-title lang="es">Las grutas</sub-title>
@@ -17244,9 +17257,6 @@ En Vivo</title>
 <programme start="20261201173000 -0600" stop="20261201180000 -0600" channel="Canal.Sun.Channel.sv">
     <title lang="es">Viajo con vos</title>
     <sub-title lang="es">Las grutas</sub-title>
-  </programme>
-<programme start="20261130132300 -0600" stop="20261130151000 -0600" channel="Canal.TNT.(México).sv">
-    <title lang="es">Rudo y cursi</title>
   </programme>
 <programme start="20261130151000 -0600" stop="20261130170300 -0600" channel="Canal.TNT.(México).sv">
     <title lang="es">Una suegra de cuidado</title>
@@ -17838,9 +17848,6 @@ En Vivo</title>
       <value>9.0</value>
     </star-rating>
   </programme>
-<programme start="20261130143000 -0600" stop="20261130150000 -0600" channel="Canal.Teleantioquia.sv">
-    <title lang="es">Videopodcast de salud consulta abierta, PAI vacunación</title>
-  </programme>
 <programme start="20261130150000 -0600" stop="20261130153000 -0600" channel="Canal.Teleantioquia.sv">
     <title lang="es">Todo deporte</title>
   </programme>
@@ -18035,9 +18042,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202175500 -0600" stop="20261202180000 -0600" channel="Canal.Teleantioquia.sv">
     <title lang="es">JFK, el valor de hacerlo juntos</title>
-  </programme>
-<programme start="20261130143000 -0600" stop="20261130150000 -0600" channel="Canal.Telecafé.sv">
-    <title lang="es">Somos Café</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130153000 -0600" channel="Canal.Telecafé.sv">
     <title lang="es">Descubriendo Telecafé</title>
@@ -18272,9 +18276,6 @@ En Vivo</title>
   </programme>
 <programme start="20261202170000 -0600" stop="20261202180000 -0600" channel="Canal.Telecafé.sv">
     <title lang="es">Conexión vital</title>
-  </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.Telecaribe.sv">
-    <title lang="es">Grandes del Vallenato</title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.Telecaribe.sv">
     <title lang="es">KC Music</title>
@@ -18960,9 +18961,6 @@ En Vivo</title>
 <programme start="20261202202000 -0600" stop="20261202211500 -0600" channel="Canal.Telehit.sv">
     <title lang="es">Double play</title>
   </programme>
-<programme start="20261130140000 -0600" stop="20261130150000 -0600" channel="Canal.Telenostalgia.sv">
-    <title lang="es">Programación videos</title>
-  </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.Telenostalgia.sv">
     <title lang="es">Programación videos</title>
   </programme>
@@ -19125,8 +19123,8 @@ En Vivo</title>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="Canal.Telenostalgia.sv">
     <title lang="es">La cantina de Sergio Zapata</title>
   </programme>
-<programme start="20261130145300 -0600" stop="20261130150500 -0600" channel="Canal.Tooncast.sv">
-    <title lang="es">Hermano de Jorel</title>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.Telenostalgia.sv">
+    <title lang="es">El mano a mano</title>
   </programme>
 <programme start="20261130150500 -0600" stop="20261130152800 -0600" channel="Canal.Tooncast.sv">
     <title lang="es">Mansión foster para amigos imaginarios</title>
@@ -20886,6 +20884,9 @@ En Vivo</title>
 <programme start="20261202205000 -0600" stop="20261202210000 -0600" channel="Canal.Tooncast.sv">
     <title lang="es">Los pequeños Looney Tunes</title>
   </programme>
+<programme start="20261202210000 -0600" stop="20261202211100 -0600" channel="Canal.Tooncast.sv">
+    <title lang="es">Los pequeños Looney Tunes</title>
+  </programme>
 <programme start="20261130133000 -0600" stop="20261130160000 -0600" channel="Canal.Universo.sv">
     <title lang="es">Cagliari vs. AC Milan</title>
     <desc lang="es">El Cagliari Calcio se enfrenta a la Associazione Calcio Milan.</desc>
@@ -21175,8 +21176,9 @@ En Vivo</title>
     <title lang="es">Caso Cerrado</title>
     <sub-title lang="es">Gordito lento / Menuda broma</sub-title>
   </programme>
-<programme start="20261130143000 -0600" stop="20261130150000 -0600" channel="Canal.Video.Rola.sv">
-    <title lang="es">Música Para Tus Ojos</title>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.Universo.sv">
+    <title lang="es">Acércate a Rocío</title>
+    <sub-title lang="es">La cuidé y se quedó con mi marido</sub-title>
   </programme>
 <programme start="20261130150000 -0600" stop="20261130160000 -0600" channel="Canal.Video.Rola.sv">
     <title lang="es">En Concierto</title>
@@ -21472,6 +21474,9 @@ En Vivo</title>
     <title lang="es">Videografía</title>
     <sub-title lang="es">Valentín Elizalde</sub-title>
   </programme>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.Video.Rola.sv">
+    <title lang="es">Beat urbano</title>
+  </programme>
 <programme start="20261130140000 -0600" stop="20261130153000 -0600" channel="Canal.Vía.X.sv">
     <title lang="es">Todo va a estar bien</title>
   </programme>
@@ -21582,6 +21587,686 @@ En Vivo</title>
   </programme>
 <programme start="20261202163000 -0600" stop="20261202180000 -0600" channel="Canal.Vía.X.sv">
     <title lang="es">Cadena nacional</title>
+  </programme>
+<programme start="20261130145700 -0600" stop="20261130163600 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Minions 2 Nace un villano</title>
+  </programme>
+<programme start="20261130163600 -0600" stop="20261130182000 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">El Rey Escorpión</title>
+  </programme>
+<programme start="20261130182000 -0600" stop="20261130210000 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">El Hombre de Acero</title>
+    <desc lang="es">(Man of Steel) Un joven reportero criado por sus padres adoptivos luego de que fuera transportado a la tierra en su infancia desde el moribundo planeta Kriptón se encuentra en sí mismo en la posición de salvar la humanidad luego de que la tierra sea atacada.</desc>
+    <credits>
+      <director>Zack Snyder</director>
+      <actor>Henry Cavill</actor>
+      <actor>Amy Adams</actor>
+      <actor>Michael Shannon</actor>
+      <actor>Kevin Costner</actor>
+      <actor>Diane Lane</actor>
+      <actor>Laurence Fishburne</actor>
+      <actor>Antje Traue</actor>
+      <actor>Ayelet Zurer</actor>
+      <producer>Christopher Nolan</producer>
+      <producer>Emma Thomas</producer>
+      <composer>Hans Zimmer</composer>
+    </credits>
+    <date>2013</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_hombre_de_acero.jpg" />
+    <country lang="es">Canadá</country>
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130210000 -0600" stop="20261130230700 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Charlie y la fábrica de chocolate</title>
+  </programme>
+<programme start="20261130230700 -0600" stop="20261130233100 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The Tangerine Factor</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130233100 -0600" stop="20261130235600 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The Bad Fish Paradigm</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261130235600 -0600" stop="20261201002000 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The Codpiece Topology</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201002000 -0600" stop="20261201004100 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The Barbarian Sublimination</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201004100 -0600" stop="20261201010400 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The Griffin Equivalency</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201010400 -0600" stop="20261201012600 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The Euclid Alternative</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201012600 -0600" stop="20261201014900 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">Always a Bridesmaid Never a Burro</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201014900 -0600" stop="20261201021100 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">And the Plot Moistens</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201021100 -0600" stop="20261201023400 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">Mi primer amor</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201023400 -0600" stop="20261201025700 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">Arguments for the Quickie</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201025700 -0600" stop="20261201032100 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">That Pistol-packin' Hermaphrodite</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201032100 -0600" stop="20261201034200 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">Working for Caligula</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201034200 -0600" stop="20261201042600 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">All American</title>
+    <sub-title lang="es">Business Is Business</sub-title>
+  </programme>
+<programme start="20261201042600 -0600" stop="20261201050000 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Cobra Kai</title>
+    <sub-title lang="es">Obstáculos</sub-title>
+  </programme>
+<programme start="20261201050000 -0600" stop="20261201053200 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Cobra Kai</title>
+    <sub-title lang="es">Feel the Night</sub-title>
+  </programme>
+<programme start="20261201053200 -0600" stop="20261201062200 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Cobra Kai</title>
+    <sub-title lang="es">December 19</sub-title>
+  </programme>
+<programme start="20261201062200 -0600" stop="20261201064400 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">La polarización de la piñata de los pantys</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201064400 -0600" stop="20261201070500 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The Lizard-Spock Expansion</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201070500 -0600" stop="20261201072800 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The White Asparagus Triangulation</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201072800 -0600" stop="20261201075100 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The Vartabedian Conundrum</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201075100 -0600" stop="20261201081200 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">The Big Bang Theory</title>
+    <sub-title lang="es">The Bath Item Gift Hypothesis</sub-title>
+    <desc lang="es">Leonard Hofstadter (Johnny Galecki) y Sheldon Cooper (Jim Parsons) son dos brillantes físicos teóricos que trabajan en Caltech en Pasadena, California. Ellos son colegas, mejores amigos y compañeros de cuarto. La vida de Leonard está por cambiar cuando Penny (Kaley Cuoco), una hermosa mujer y aspirante a actriz, se muda al mismo edificio de apartamento donde viven Leonard y Sheldon. Tras ver a esta hermosa mujer, Leonard tiene una nueva aspiración en su vida, desea que Penny sea su novia.</desc>
+    <credits>
+      <director>Mark Cendrowski</director>
+      <actor>Johnny Galecki</actor>
+      <actor>Jim Parsons</actor>
+      <actor>Kaley Cuoco</actor>
+      <actor>Simon Helberg</actor>
+      <actor>Kunal Nayyar</actor>
+      <actor>Sara Gilbert</actor>
+      <actor>Melissa Rauch</actor>
+      <actor>Mayim Bialik</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Bill Prady</writer>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_big_bang_theory.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201081200 -0600" stop="20261201083400 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">Who's Vod Kanockers</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201083400 -0600" stop="20261201085800 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">The Sea Is a Harsh Mistress</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201085800 -0600" stop="20261201092100 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">A Pot-Smoking Monkey</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201092100 -0600" stop="20261201094400 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">A Live Woman of Proven Fertility</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201094400 -0600" stop="20261201100500 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">Apologies For The Frivolity</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201100500 -0600" stop="20261201102900 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Two and a Half Men</title>
+    <sub-title lang="es">Repeated Blows to His Unformed Head</sub-title>
+    <desc lang="es">Charlie Harper (Charlie Sheen) es un soltero que vive de escribir música para comerciales lo que le permite tener una vida hedonista. Pero todo esto cambia cuando su hermano Alan (Jon Cryer) y su hijo Jake (Angus T. Jones) se mudan a vivir con él en su casa en las playas de Malibu.</desc>
+    <credits>
+      <actor>Charlie Sheen</actor>
+      <actor>Jon Cryer</actor>
+      <actor>Angus T. Jones</actor>
+      <actor>Conchata Ferrell</actor>
+      <actor>Ashton Kutcher</actor>
+      <writer>Chuck Lorre</writer>
+      <writer>Lee Aronsohn</writer>
+    </credits>
+    <date>2003</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/two_and_a_half_men.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201102900 -0600" stop="20261201110800 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Cobra Kai</title>
+    <sub-title lang="es">Taikai</sub-title>
+  </programme>
+<programme start="20261201110800 -0600" stop="20261201132100 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Black Adam</title>
+    <desc lang="es">Casi 5000 años después de que los dioses antiguos le confirieran los poderes todopoderosos y lo encarcelaran con la misma rapidez – Black Adam (Dwayne Johnson) es liberado de su tumba terrenal, listo para desatar su forma única de justicia en el mundo moderno.</desc>
+    <credits>
+      <director>Jaume Collet-Serra</director>
+      <actor>Dwayne Johnson</actor>
+      <actor>Aldis Hodge</actor>
+      <actor>Noah Centineo</actor>
+      <actor>Sarah Shahi</actor>
+      <actor>Marwan Kenzari</actor>
+      <actor>Quintessa Swindell</actor>
+      <actor>Bodhi Sabongui</actor>
+      <actor>Pierce Brosnan</actor>
+      <producer>Beau Flynn</producer>
+      <producer>Dwayne Johnson</producer>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/black_adam.jpg" />
+    <rating system="MX">
+      <value>PG-13</value>
+    </rating>
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261201132100 -0600" stop="20261201155300 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">El hombre araña 3</title>
+  </programme>
+<programme start="20261201155300 -0600" stop="20261201183300 -0600" channel="Canal.Warner.TV.(Panregional).sv">
+    <title lang="es">Minority Report sentencia previa</title>
   </programme>
 <programme start="20261130133000 -0600" stop="20261130153000 -0600" channel="Canal.Zona.Latina.sv">
     <title lang="es">Zona de Estrellas</title>
@@ -21918,5 +22603,8 @@ En Vivo</title>
   </programme>
 <programme start="20261202200000 -0600" stop="20261202210000 -0600" channel="Canal.¡HOLA!.TV.sv">
     <title lang="es">Íntimo y personal</title>
+  </programme>
+<programme start="20261202210000 -0600" stop="20261202220000 -0600" channel="Canal.¡HOLA!.TV.sv">
+    <title lang="es">Las reinas del shopping</title>
   </programme>
 </tv>
