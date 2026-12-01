@@ -2,11 +2,11 @@
   "streams": [
     {
       "title": "Star Channel",
-      "url": "http://190.60.45.197:2222/play/a02g/index.m3u8?hls"
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8?checkedby:iptvcat.net"
     },
     {
       "title": "Star Channel OP2",
-      "url": "http://181.224.255.210:8001/play/a0oh/index.m3u8?hls"
+      "url": "http://190.60.45.197:2222/play/a02g/index.m3u8?hls"
     },
     {
       "title": "Star Channel OP3",
@@ -19,6 +19,10 @@
     {
       "title": "Star Channel OP5",
       "url": "http://190.102.120.20:8000/play/a04q/index.m3u8?hls"
+    },
+    {
+      "title": "Star Channel OP6",
+      "url": "http://181.224.255.210:8001/play/a0oh/index.m3u8?hls"
     }
   ]
 }
