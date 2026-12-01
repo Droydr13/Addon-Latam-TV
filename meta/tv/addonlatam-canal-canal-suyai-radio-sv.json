@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-suyai-radio-sv",
     "type": "tv",
     "name": "Suyai Radio Chile",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-suyai-radio-sv.png?v=4e7157c2",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-suyai-radio-sv.png?v=4e7157c2",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=4e7157c2",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-suyai-radio-sv.png?v=1d44d3db",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-suyai-radio-sv.png?v=1d44d3db",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=1d44d3db",
     "posterShape": "landscape",
     "genres": [
       "Musica"
