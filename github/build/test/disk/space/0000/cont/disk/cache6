@@ -6,7 +6,7 @@
 
 
 #EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="Canal Azteca Uno" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno-mediano.png" group-title="Mundo",Azteca Uno
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/78.m3u8
+http://starlatino.tv:8880/mnwZXURMqzmh/r8KAZ3bMr2E7/534769
 
 
 #EXTINF:-1 tvg-id="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx" tvg-name="Las Estrellas" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png" group-title="Mundo",Las Estrellas
@@ -18,11 +18,8 @@ http://181.224.255.210:8001/play/a0se/index.m3u8?hls
 #EXTINF:-1 tvg-id="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx" tvg-name="Las Estrellas" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png" group-title="Mundo",Las Estrellas OP3
 http://38.226.49.253:8000/play/a07r/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx" tvg-name="Las Estrellas" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png" group-title="Mundo",Las Estrellas OP4   
-http://190.102.120.20:8000/play/a035/index.m3u8?hls
 
-
-#EXTINF:-1 tvg-id="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx" tvg-name="Las Estrellas" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png" group-title="Mundo",Las Estrellas OP5
+#EXTINF:-1 tvg-id="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx" tvg-name="Las Estrellas" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas-mediano.png" group-title="Mundo",Las Estrellas OP4
 http://190.60.45.197:2222/play/a026/index.m3u8?hls
 
 
@@ -36,15 +33,18 @@ https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8?PlaylistM3UCL
 
 #EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" tvg-name="Canal 5 de México (XHGC)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/5_de_mexico-mediano.png" tvg-country="MX" group-title="Mundo",Canal 5
-http://38.65.175.87:8000/play/a0ll/index.m3u8u?hls
+http://45.5.118.152:8000/play/a03i/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" tvg-name="Canal 5 de México (XHGC)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/5_de_mexico-mediano.png" tvg-country="MX" group-title="Mundo",Canal 5 OP2
-http://45.5.118.152:8000/play/a03i/index.m3u8
+http://45.5.118.152:8000/play/a03i/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" tvg-name="Canal 5 de México (XHGC)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/5_de_mexico-mediano.png" tvg-country="MX" group-title="Mundo",Canal 5 OP3
+http://38.65.175.87:8000/play/a0ll/index.m3u8u?hls
 
 #EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" tvg-name="Canal 5 de México (XHGC)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/5_de_mexico-mediano.png" tvg-country="MX" group-title="Mundo",Canal 5 SD
 http://38.65.175.87:8000/play/a0fl/index.m3u8u?hls
 
-#EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" tvg-name="Canal 5 de México (XHGC)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/5_de_mexico-mediano.png" tvg-country="MX" group-title="Mundo",Canal 5 OP3
+#EXTINF:-1 tvg-id="Canal.5.de.México.(XHGC).mx" tvg-name="Canal 5 de México (XHGC)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/5_de_mexico-mediano.png" tvg-country="MX" group-title="Mundo",Canal 5 OP4
 http://45.5.118.152:8000/play/a03i/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Milenio.TV.mx" tvg-name="Canal Milenio TV" tvg-logo="https://docdog.top/logo/countries/mexico/mileniotv.png" group-title="Noticias",Milenio Televisión
@@ -135,9 +135,6 @@ http://187.245.231.226:8000/play/a0uz/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Azteca.7..(México).sv" tvg-name="Canal Azteca 7 (México)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_7-mediano.png" tvg-country="MX" group-title="Mundo",Azteca 7 OP4
 http://187.245.231.226:8000/play/a0uz/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal.Azteca.7..(México).sv" tvg-name="Canal Azteca 7 (México)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_7-mediano.png" tvg-country="MX" group-title="Mundo",Azteca 7 OP5
-https://list.iptvcat.net/my_list/s/e28f7b6888ea0ea62bd7267a8febf342.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/ao2zws.png" group-title="24/7",Run Time Latino
@@ -266,29 +263,19 @@ http://38.134.250.110:8000/play/a029/index.m3u8
 http://190.102.120.20:8000/play/a01m/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-id="Canal.FX.mx" tvg-chno="205" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png" group-title="Cine",FX
-http://190.102.120.20:8000/play/a019/index.m3u8?hls
+#EXTINF:-1 tvg-id="Canal.FX.(México).sv" tvg-chno="205" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png" group-title="Cine",FX
+http://starlatino.tv:8880/mnwZXURMqzmh/r8KAZ3bMr2E7/414497
 
-#EXTINF:-1 tvg-id="Canal.FX.mx" tvg-chno="205" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png" group-title="Cine",FX OP2
-http://181.119.185.32:8000/play/a00a/index.m3u8?hls
+#EXTINF:-1 tvg-id="Canal.Universal.TV.(México).sv" tvg-chno="208" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv-mediano.png" group-title="Cine",Universal TV
+http://38.134.250.110:8000/play/a006/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.FX.mx" tvg-chno="205" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png" group-title="Cine",FX OP3
-http://38.226.49.253:8000/play/a07c/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.FX.mx" tvg-chno="205" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/fx-mediano.png" group-title="Cine",FX OP4
-http://181.224.255.210:8001/play/a0ge/index.m3u8?hls
-
-
-#EXTINF:-1 tvg-id="Canal.Universal.TV.mx" tvg-chno="208" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv-mediano.png" group-title="Cine",Universal TV
+#EXTINF:-1 tvg-id="Canal.Universal.TV.(México).sv" tvg-chno="208" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv-mediano.png" group-title="Cine",Universal TV OP2
 http://181.119.185.32:8000/play/a018/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Universal.TV.mx" tvg-chno="208" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv-mediano.png" group-title="Cine",Universal TV OP2
-http://190.102.120.20:8000/play/a01a/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.Universal.Cinema" tvg-logo="https://www.universalplus.com/files/channels/731381553.png" group-title="Cine",Universal Cinema
+#EXTINF:-1 tvg-id="Canal.Universal.Cinema.sv" tvg-logo="https://www.universalplus.com/files/channels/731381553.png" group-title="Cine",Universal Cinema
 http://38.226.49.253:8000/play/a039/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Universal.Comedy" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/universal_comedy-mediano.png" group-title="Cine",Universal Comedy
+#EXTINF:-1 tvg-id="Canal.Universal.Comedy.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/universal_comedy-mediano.png" group-title="Cine",Universal Comedy
 http://38.226.49.253:8000/play/a03a/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="Canal.Universal.Premiere" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/universal_premiere-mediano.png" group-title="Cine",Universal Premiere
@@ -604,39 +591,27 @@ http://190.102.120.20:8000/play/a05t/index.m3u8?hls
 https://azt-cz.otteravision.com/azt/cz/cz.m3u8
 
 
-#EXTINF:-1 tvg-id="Canal.TV.Azteca.Corazón.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/az_corazon-mediano.png" group-title="Mundo" tvg-shape="landscape",Azteca Corazon OP2
-http://190.102.120.20:8000/play/a05s/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.TV.Azteca.Corazón.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/az_corazon-mediano.png" group-title="Mundo" tvg-shape="landscape",Azteca Corazon OP3
-http://190.102.120.20:8000/play/a02r/index.m3u8?hls
-
-
-
-#EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas
-http://190.102.120.20:8000/play/a00n/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas OP2
+#EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas 
 http://181.119.185.32:8000/play/a00r/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas OP3
+#EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas OP2
 http://38.226.49.253:8000/play/a07f/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas OP4
+#EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas OP3
 http://181.224.255.210:8001/play/a0lv/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas OP5
+#EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas OP4
 http://190.60.45.197:2222/play/a02r/index.m3u8?hls
 
+#EXTINF:-1 tvg-id="Canal.TLNovelas.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas-mediano.png" group-title="Mundo",TLNovelas 
+http://televisa-televisa-1-it.samsung.wurl.tv/1200.m3u8
 
-#EXTINF:-1 tvg-id="Canal.TLNovelas.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas-mediano.png" group-title="Mundo",TLNovelas
+#EXTINF:-1 tvg-id="Canal.TLNovelas.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas-mediano.png" group-title="Mundo",TLNovelas OP2
 http://181.224.255.210:8001/play/a0qm/index.m3u8?hls
-
-
-#EXTINF:-1 tvg-id="Canal.TLNovelas.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas-mediano.png" group-title="Mundo",TLNovelas OP2    
-http://190.102.120.20:8000/play/a036/index.m3u8?hls
 
 
 #EXTINF:-1 tvg-id="Canal.TLNovelas.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas-mediano.png" group-title="Mundo",TLNovelas OP3
@@ -648,23 +623,17 @@ http://38.226.49.253:8000/play/a03q/index.m3u8?hls
 
 
 #EXTINF:-1 tvg-id="Canal.Telemundo.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png" group-title="Mundo",Telemundo OP2
-http://190.102.120.20:8000/play/a00z/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.Telemundo.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png" group-title="Mundo",Telemundo OP3
 http://181.119.185.32:8000/play/a01r/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Telemundo.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png" group-title="Mundo",Telemundo OP4
+#EXTINF:-1 tvg-id="Canal.Telemundo.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png" group-title="Mundo",Telemundo OP3
 http://181.224.255.210:8001/play/a0ot/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Telemundo.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png" group-title="Mundo",Telemundo OP5
+#EXTINF:-1 tvg-id="Canal.Telemundo.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/telemundo-mediano.png" group-title="Mundo",Telemundo OP4
 http://190.60.45.197:2222/play/a028/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="Canal.Univision.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/univision-mediano.png" group-title="General",Univision
 http://190.102.120.20:8000/play/a03a/index.m3u8?hls
 
-
-#EXTINF:-1 tvg-id="Canal.E!.Entertainment.Television.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/e_-mediano.png" group-title="Entretenimiento",E! Entertainment
-http://181.224.255.210:8001/play/a0q3/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="Canal.El.Pingüino.TV.sv" tvg-logo="https://www.elpinguino.com/_templates/globals/img/placeholder.png" group-title="Entretenimiento",El Pingüino TV
 http://streaming.elpinguino.com:1935/live/pinguinotv_360p/chunklist_w194650448.m3u8?MegaIPTVArgentina
@@ -763,20 +732,21 @@ http://181.119.185.32:8000/play/a01h/index.m3u8?hls
 #EXTINF:-1 tvg-id="Canal.Venus.sv" group-title="Entretenimiento",Venus OP2
 http://38.226.49.253:8000/play/a0eh/index.m3u8?hls
 
+#EXTINF:-1 tvg-id="Canal.E!.Entertainment.Television.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/e_-mediano.png" group-title="Mundo",E! Entertainment
+http://181.224.255.210:8001/play/a0q3/index.m3u8?hls
+
 #EXTINF:-1 tvg-id="Canal.E!.Entertainment.Television.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/e_-mediano.png" group-title="Mundo",E! Entertainment OP2
 http://38.226.49.253:8000/play/a03p/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.E!.Entertainment.Television.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/e_-mediano.png" group-title="Mundo",E! Entertainment OP3
-http://190.102.120.20:8000/play/a00u/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.E!.Entertainment.Television.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/e_-mediano.png" group-title="Mundo",E! Entertainment OP4
+#EXTINF:-1 tvg-id="Canal.E!.Entertainment.Television.sv" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/e_-mediano.png" group-title="Mundo",E! Entertainment OP3
 http://190.60.45.197:2222/play/a01x/index.m3u8?hls
 
 
 
 
 #EXTINF:-1 tvg-id="Canal.Unicable.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/unicable-mediano.png" group-title="Mundo",Unicable
-http://liontv.es:8080/Euphoria/Euphoria2023/388707
+http://starlatino.tv:8880/mnwZXURMqzmh/r8KAZ3bMr2E7/534783
 
 #EXTINF:-1 tvg-id="Canal.Comedy.Central.(México).mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_latinoamerica-mediano.png" group-title="Comedia",Comedy Central
 http://181.224.255.210:8001/play/a0ew/index.m3u8?hls
@@ -1345,19 +1315,9 @@ http://190.60.45.197:2222/play/a03t/index.m3u8?hls
 
 
 #EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space
-http://181.119.185.32:8000/play/a00d/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space OP2 
-http://190.102.120.20:8000/play/a00c/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space OP3
-http://181.224.255.210:8001/play/a0ma/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space OP4
 http://38.226.49.253:8000/play/a064/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space OP5
-http://190.102.120.20:8000/play/a00m/index.m3u8?hls
+
 
 
 
@@ -1785,7 +1745,7 @@ http://190.102.120.20:8000/play/a03p/index.m3u8?hls
 #EXTINF:-1 tvg-id="WinSports" tvg-name="Win Sports" tvg-logo="http://miarea.vip:8080/images/b573a8bf9d14a96e8d43cb8446b8d178.png" group-title="Deportes",Win Sports OP4
 http://190.102.120.20:8000/play/a056/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.NFL.Network.sv" tvg-name="NFL Network" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s34710_dark_360w_270h.png" group-title="TV",NFL Network
+#EXTINF:-1 tvg-id="Canal.NFL.Network.sv" tvg-name="NFL Network" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s34710_dark_360w_270h.png" group-title="Deportes",NFL Network
 https://tvsen6.aynaott.com/nfl/index.m3u8
 
 
