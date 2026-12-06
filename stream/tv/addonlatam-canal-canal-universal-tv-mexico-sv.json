@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "title": "Universal TV",
+      "url": "http://38.134.250.110:8000/play/a006/index.m3u8"
+    },
+    {
+      "title": "Universal TV OP2",
+      "url": "http://181.119.185.32:8000/play/a018/index.m3u8?hls"
+    }
+  ]
+}

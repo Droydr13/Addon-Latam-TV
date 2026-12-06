@@ -2,11 +2,11 @@
   "streams": [
     {
       "title": "TLNovelas",
-      "url": "http://181.224.255.210:8001/play/a0qm/index.m3u8?hls"
+      "url": "http://televisa-televisa-1-it.samsung.wurl.tv/1200.m3u8"
     },
     {
       "title": "TLNovelas OP2",
-      "url": "http://190.102.120.20:8000/play/a036/index.m3u8?hls"
+      "url": "http://181.224.255.210:8001/play/a0qm/index.m3u8?hls"
     },
     {
       "title": "TLNovelas OP3",

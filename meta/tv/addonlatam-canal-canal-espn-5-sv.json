@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-espn-5-sv",
     "type": "tv",
     "name": "ESPN 5",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-espn-5-sv.png?v=2d8b6018",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-espn-5-sv.png?v=2d8b6018",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=2d8b6018",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-espn-5-sv.png?v=5cc871e3",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-espn-5-sv.png?v=5cc871e3",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=5cc871e3",
     "posterShape": "landscape",
     "genres": [
       "Deportes"
