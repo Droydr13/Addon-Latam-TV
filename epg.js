@@ -5,9 +5,14 @@ const http = require('http');
 const zlib = require('zlib');
 
 const SOURCES = [
-  'https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz',
-  'https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz'
+  { url: 'https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz', names: true },
+  { url: 'https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz', names: true },
+  { url: 'https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/Latino_guide.xml.gz', names: false },
+  { url: 'https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/mx.xml.gz', names: false },
+  { url: 'https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz', names: false },
+  { url: 'https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz', names: false }
 ];
+const IDS_FILE = path.join(__dirname, 'epg-ids.json');
 const LIST_DIR = path.join(__dirname, 'github', 'build', 'test', 'disk', 'space', '0000', 'cont', 'disk');
 const LIST_URLS = (process.env.EPG_LIST_URLS || '').split(/[\s,]+/).map(u => u.trim()).filter(u => /^https?:\/\//i.test(u));
 const M3U_HEAD = '#EXT' + 'M3U';
@@ -56,6 +61,33 @@ async function readWanted() {
     }
   }
   return wanted;
+}
+
+function escapeXml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function readIds() {
+  const bySource = new Map();
+  const targets = new Set();
+  if (!fs.existsSync(IDS_FILE)) return { bySource, targets };
+  const data = JSON.parse(fs.readFileSync(IDS_FILE, 'utf8'));
+  for (const [target, source] of Object.entries(data)) {
+    const t = String(target).trim();
+    const src = String(source).trim().toLowerCase();
+    if (!t || !src) continue;
+    targets.add(t.toLowerCase());
+    if (!bySource.has(src)) bySource.set(src, []);
+    bySource.get(src).push(t);
+  }
+  console.log('epg-ids.json: ' + targets.size + ' channels');
+  return { bySource, targets };
+}
+
+function setAttr(block, name, value) {
+  const end = block.indexOf('>');
+  const head = block.slice(0, end).replace(new RegExp('\\s' + name + '\\s*=\\s*("[^"]*"|\'[^\']*\')'), ' ' + name + '="' + escapeXml(value) + '"');
+  return head + block.slice(end);
 }
 
 function unescapeXml(s) {
@@ -108,7 +140,8 @@ function open(url, redirects = 0) {
   });
 }
 
-async function readSource(url, wanted, state, from, to) {
+async function readSource(source, wanted, ids, state, from, to) {
+  const url = source.url;
   const res = await open(url);
   const stream = url.toLowerCase().split('?')[0].endsWith('.gz') ? res.pipe(zlib.createGunzip()) : res;
   stream.setEncoding('utf8');
@@ -124,14 +157,33 @@ async function readSource(url, wanted, state, from, to) {
     return wanted.has(low) ? low : '';
   }
 
+  function addMapped(block, low) {
+    for (const target of ids.bySource.get(low)) {
+      const key = target.toLowerCase();
+      if (state.owner.has(key) && state.owner.get(key) !== url) continue;
+      state.owner.set(key, url);
+      if (state.channelXml.has(key)) continue;
+      let out = setAttr(block, 'id', target);
+      const cut = out.indexOf('>') + 1;
+      out = out.slice(0, cut) + '\n    <display-name>' + escapeXml(target) + '</display-name>' + out.slice(cut);
+      state.channelXml.set(key, out);
+      channels++;
+    }
+  }
+
   function handleChannel(block) {
     const open1 = block.slice(0, block.indexOf('>') + 1);
     const id = attr(open1, 'id');
     if (!id) return;
     const low = unescapeXml(id).trim().toLowerCase();
+    if (ids.bySource.has(low)) {
+      addMapped(block, low);
+      return;
+    }
+    if (ids.targets.has(low)) return;
     let keep = wanted.has(low);
     const names = [...block.matchAll(/<display-name[^>]*>([\s\S]*?)<\/display-name>/g)].map(m => unescapeXml(m[1]).trim().toLowerCase());
-    if (!keep) {
+    if (!keep && source.names) {
       const hit = names.find(n => wanted.has(n));
       if (hit) {
         alias.set(low, low);
@@ -155,6 +207,18 @@ async function readSource(url, wanted, state, from, to) {
     const raw = attr(open1, 'channel');
     if (!raw) return;
     const low = unescapeXml(raw).trim().toLowerCase();
+    if (ids.bySource.has(low)) {
+      const stop = xmltvTime(attr(open1, 'stop'));
+      const start = xmltvTime(attr(open1, 'start'));
+      if (!(stop > from) || !(start < to)) return;
+      for (const target of ids.bySource.get(low)) {
+        if (state.owner.get(target.toLowerCase()) !== url) continue;
+        state.programmes.push(setAttr(block, 'channel', target));
+        programmes++;
+      }
+      return;
+    }
+    if (ids.targets.has(low)) return;
     if (!mine.has(low)) {
       if (!wanted.has(low) || (state.owner.has(low) && state.owner.get(low) !== url)) return;
       state.owner.set(low, url);
@@ -201,19 +265,20 @@ async function readSource(url, wanted, state, from, to) {
 
 async function main() {
   const wanted = await readWanted();
+  const ids = readIds();
   if (wanted.size === 0) throw new Error('No channels found in the lists');
   const now = Date.now();
   const from = now - PAST_HOURS * 3600000;
   const to = now + FUTURE_HOURS * 3600000;
   const state = { owner: new Map(), channelXml: new Map(), programmes: [] };
   let ok = 0;
-  for (const url of SOURCES) {
+  for (const source of SOURCES) {
     try {
-      const r = await readSource(url, wanted, state, from, to);
-      console.log(url + ': ' + r.channels + ' channels, ' + r.programmes + ' programmes');
+      const r = await readSource(source, wanted, ids, state, from, to);
+      console.log(source.url + ': ' + r.channels + ' channels, ' + r.programmes + ' programmes');
       ok++;
     } catch (e) {
-      console.log('Failed ' + url + ': ' + e.message);
+      console.log('Failed ' + source.url + ': ' + e.message);
     }
   }
   if (ok === 0) throw new Error('No guide could be downloaded');
