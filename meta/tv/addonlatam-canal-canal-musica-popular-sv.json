@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-musica-popular-sv",
     "type": "tv",
     "name": "Musica Popular",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-musica-popular-sv.png?v=5cc871e3",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-musica-popular-sv.png?v=5cc871e3",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=5cc871e3",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-musica-popular-sv.png?v=b4b2adec",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-musica-popular-sv.png?v=b4b2adec",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=b4b2adec",
     "posterShape": "landscape",
     "genres": [
       "Musica"
