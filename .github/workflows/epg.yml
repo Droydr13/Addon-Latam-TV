@@ -8,6 +8,7 @@ on:
     paths:
       - 'github/build/test/disk/space/0000/cont/disk/**'
       - 'epg.js'
+      - 'epg-ids.json'
       - '.github/workflows/epg.yml'
   workflow_dispatch: {}
 
