@@ -519,9 +519,6 @@
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/hola_tv-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.Azteca.Uno.mx">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
 <programme start="20261209150000 -0600" stop="20261209163000 -0600" channel="Canal.Azteca.Uno.mx">
     <title lang="es">Al Extremo</title>
   </programme>
@@ -693,9 +690,6 @@
 <programme start="20261211203000 -0600" stop="20261211223000 -0600" channel="Canal.Azteca.Uno.mx">
     <title lang="es">La granja VIP</title>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209153000 -0600" channel="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx">
-    <title lang="es">Contrato de Corazones</title>
-  </programme>
 <programme start="20261209153000 -0600" stop="20261209163000 -0600" channel="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx">
     <title lang="es">Piensa rápido</title>
   </programme>
@@ -865,25 +859,8 @@ En Vivo</title>
 <programme start="20261211203000 -0600" stop="20261211213000 -0600" channel="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx">
     <title lang="es">Sabor a ti</title>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209153000 -0600" channel="Canal.5.de.México.(XHGC).mx">
-    <title lang="es">Bob Esponja</title>
-    <desc lang="es">Bob Esponja, la serie animada de televisión creada por el biólogo marino Stephen Hillenburg. Donde Bob vive en la ciudad submarina “Fondo de Bikini”.La serie animada de.</desc>
-    <credits>
-      <actor>Tom Kenny</actor>
-      <actor>Bill Faberbakke</actor>
-      <actor>Rodger Bumpass</actor>
-      <writer>Stephen Hillenburg</writer>
-    </credits>
-    <date>1999</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familia</category>
-    <category lang="es">Infantil</category>
-    <category lang="es">Caricatura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/bob_esponja.png" />
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
+<programme start="20261211213000 -0600" stop="20261211223000 -0600" channel="Canal.2.de.México.(Canal.Las.Estrellas.-.XEW).mx">
+    <title lang="es">Tierra de Amor y Coraje</title>
   </programme>
 <programme start="20261209153000 -0600" stop="20261209163000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">El chavo animado</title>
@@ -1240,10 +1217,6 @@ En Vivo</title>
 <programme start="20261211203000 -0600" stop="20261211223000 -0600" channel="Canal.5.de.México.(XHGC).mx">
     <title lang="es">Me caigo de risa</title>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.TV.Azteca.Corazón.mx">
-    <title lang="es">Rutas de la Vida</title>
-    <sub-title lang="es">Duplicidad</sub-title>
-  </programme>
 <programme start="20261209150000 -0600" stop="20261209170000 -0600" channel="Canal.TV.Azteca.Corazón.mx">
     <title lang="es">Cosas de la vida</title>
   </programme>
@@ -1377,9 +1350,6 @@ En Vivo</title>
   </programme>
 <programme start="20261211170000 -0600" stop="20261211180000 -0600" channel="Canal.TV.Azteca.Corazón.mx">
     <title lang="es">La mujer de Judas</title>
-  </programme>
-<programme start="20261209142000 -0600" stop="20261209155000 -0600" channel="Canal.Unicable.(México).mx">
-    <title lang="es">Malverde</title>
   </programme>
 <programme start="20261209155000 -0600" stop="20261209172500 -0600" channel="Canal.Unicable.(México).mx">
     <title lang="es">El Cuerpo del Deseo</title>
@@ -1564,6 +1534,10 @@ En Vivo</title>
     <title lang="es">La Reina del Sur</title>
     <episode-num system="onscreen">S1</episode-num>
   </programme>
+<programme start="20261211213000 -0600" stop="20261211223000 -0600" channel="Canal.Unicable.(México).mx">
+    <title lang="es">Con permiso</title>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
 <programme start="20261209141500 -0600" stop="20261209161500 -0600" channel="Canal.Distrito.Comedia.mx">
     <title lang="es">Una familia de diez</title>
     <episode-num system="onscreen">S8</episode-num>
@@ -1741,8 +1715,9 @@ En Vivo</title>
       <value>9.0</value>
     </star-rating>
   </programme>
-<programme start="20261209140500 -0600" stop="20261209155000 -0600" channel="Canal.TLNovelas.(México).mx">
-    <title lang="es">Amar a Muerte</title>
+<programme start="20261211211500 -0600" stop="20261211223000 -0600" channel="Canal.Distrito.Comedia.mx">
+    <title lang="es">Una familia de diez</title>
+    <episode-num system="onscreen">S11</episode-num>
   </programme>
 <programme start="20261209155000 -0600" stop="20261209172500 -0600" channel="Canal.TLNovelas.(México).mx">
     <title lang="es">La fea más bella</title>
@@ -1869,9 +1844,6 @@ En Vivo</title>
   </programme>
 <programme start="20261211205000 -0600" stop="20261212000000 -0600" channel="Canal.TLNovelas.(México).mx">
     <title lang="es">El privilegio de amar</title>
-  </programme>
-<programme start="20261209134000 -0600" stop="20261209152000 -0600" channel="Canal.Telemundo.(México).mx">
-    <title lang="es">La dona</title>
   </programme>
 <programme start="20261209152000 -0600" stop="20261209165000 -0600" channel="Canal.Telemundo.(México).mx">
     <title lang="es">Victoria</title>
@@ -2054,8 +2026,30 @@ En Vivo</title>
 <programme start="20261211190000 -0600" stop="20261211210000 -0600" channel="Canal.Telemundo.(México).mx">
     <title lang="es">Caso Cerrado</title>
   </programme>
-<programme start="20261209144200 -0600" stop="20261209150400 -0600" channel="Canal.Discovery.Kids.(México).mx">
-    <title lang="es">Winx club vuelve la magia</title>
+<programme start="20261211210000 -0600" stop="20261211224000 -0600" channel="Canal.Telemundo.(México).mx">
+    <title lang="es">El Conde: Amor y Honor</title>
+    <desc lang="es">Una condena injusta cambia la vida de Alejandro Gaitán (Fernando Colunga) y lo separa de la mujer que ama, Mariana Zambrano (Ana Brenda Contreras). En la cárcel y gracias a un prisionero, logra convertirse en otra persona para regresar, 17 años más tarde, convertido en conde y listo para vengarse.</desc>
+    <credits>
+      <director>Miguel Varoni</director>
+      <director>Danny Gavidia</director>
+      <actor>Fernando Colunga</actor>
+      <actor>Marjorie de Sousa</actor>
+      <actor>Sergio Sendel</actor>
+      <actor>Chantal Andere</actor>
+      <actor>Víctor González</actor>
+      <actor>Helena Rojo</actor>
+      <actor>Omar Fierro</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/telenovelas/miniatura/el_conde_amor_y_honor.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
   </programme>
 <programme start="20261209150400 -0600" stop="20261209165300 -0600" channel="Canal.Discovery.Kids.(México).mx">
     <title lang="es">Topo Gigio</title>
@@ -2272,11 +2266,12 @@ En Vivo</title>
 <programme start="20261211205000 -0600" stop="20261211213600 -0600" channel="Canal.Discovery.Kids.(México).mx">
     <title lang="es">Peppa Las botas doradas</title>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209150000 -0600" channel="Canal.Cartoon.Network.(México).mx">
-    <title lang="es">El submarino de Jim</title>
+<programme start="20261211213600 -0600" stop="20261211215100 -0600" channel="Canal.Discovery.Kids.(México).mx">
+    <title lang="es">Mini Beat Power Rockers</title>
   </programme>
-<programme start="20261209150000 -0600" stop="20261209153000 -0600" channel="Canal.Cartoon.Network.(México).mx">
-    <title lang="es">El mundo de Craig</title>
+<programme start="20261211215100 -0600" stop="20261211231500 -0600" channel="Canal.Discovery.Kids.(México).mx">
+    <title lang="es">Shasha y Milo</title>
+    <episode-num system="onscreen">S1</episode-num>
   </programme>
 <programme start="20261209153000 -0600" stop="20261209160000 -0600" channel="Canal.Cartoon.Network.(México).mx">
     <title lang="es">Summer Memories</title>
@@ -3254,11 +3249,8 @@ En Vivo</title>
       <value>8.0</value>
     </star-rating>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.Cartoonito.(México).mx">
-    <title lang="es">Grizzy and the lemmings</title>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209153000 -0600" channel="Canal.Cartoonito.(México).mx">
-    <title lang="es">Lu y sus amigos</title>
+<programme start="20261211211500 -0600" stop="20261211220000 -0600" channel="Canal.Cartoon.Network.(México).mx">
+    <title lang="es">Hora de aventura</title>
   </programme>
 <programme start="20261209153000 -0600" stop="20261209160000 -0600" channel="Canal.Cartoonito.(México).mx">
     <title lang="es">Pocoyó</title>
@@ -3821,8 +3813,11 @@ En Vivo</title>
 <programme start="20261211204500 -0600" stop="20261211210000 -0600" channel="Canal.Cartoonito.(México).mx">
     <title lang="es">Mundo Bita - Imagine-se</title>
   </programme>
-<programme start="20261209135000 -0600" stop="20261209152500 -0600" channel="Canal.History.2.(México).mx">
-    <title lang="es">Mengele</title>
+<programme start="20261211210000 -0600" stop="20261211213000 -0600" channel="Canal.Cartoonito.(México).mx">
+    <title lang="es">Grizzy and the lemmings</title>
+  </programme>
+<programme start="20261211213000 -0600" stop="20261211220000 -0600" channel="Canal.Cartoonito.(México).mx">
+    <title lang="es">Pocoyó</title>
   </programme>
 <programme start="20261209152500 -0600" stop="20261209161500 -0600" channel="Canal.History.2.(México).mx">
     <title lang="es">Monstruos reales</title>
@@ -4092,13 +4087,9 @@ En Vivo</title>
     <title lang="es">Milagros decodificados</title>
     <episode-num system="onscreen">S1 E3</episode-num>
   </programme>
-<programme start="20261209141000 -0600" stop="20261209150000 -0600" channel="Canal.Discovery.Channel.(México).mx">
-    <title lang="es">Desolado con Ed Stafford</title>
-    <episode-num system="onscreen">S3 E5</episode-num>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209155000 -0600" channel="Canal.Discovery.Channel.(México).mx">
-    <title lang="es">México salvaje</title>
-    <episode-num system="onscreen">S1 E1</episode-num>
+<programme start="20261211214500 -0600" stop="20261211224000 -0600" channel="Canal.History.2.(México).mx">
+    <title lang="es">Guerreros</title>
+    <episode-num system="onscreen">S1 E2</episode-num>
   </programme>
 <programme start="20261209155000 -0600" stop="20261209164000 -0600" channel="Canal.Discovery.Channel.(México).mx">
     <title lang="es">Gladiadores</title>
@@ -4380,9 +4371,9 @@ En Vivo</title>
     <title lang="es">Ed Stafford al extremo</title>
     <episode-num system="onscreen">S1 E2</episode-num>
   </programme>
-<programme start="20261209144800 -0600" stop="20261209153600 -0600" channel="Canal.Animal.Planet.(México).mx">
-    <title lang="es">Alaska hombres primitivos</title>
-    <episode-num system="onscreen">S4 E8</episode-num>
+<programme start="20261211214000 -0600" stop="20261211223000 -0600" channel="Canal.Discovery.Channel.(México).mx">
+    <title lang="es">Ed Stafford al extremo</title>
+    <episode-num system="onscreen">S1 E6</episode-num>
   </programme>
 <programme start="20261209153600 -0600" stop="20261209162400 -0600" channel="Canal.Animal.Planet.(México).mx">
     <title lang="es">El último de su especie</title>
@@ -4652,10 +4643,9 @@ En Vivo</title>
     <title lang="es">Dra. Dee Veterinaria de Alas</title>
     <episode-num system="onscreen">E1</episode-num>
   </programme>
-<programme start="20261209135700 -0600" stop="20261209150000 -0600" channel="Canal.National.Geographic.(México).mx">
-    <title lang="es">Salvajemente famosos</title>
-    <sub-title lang="es">Joel McHale en los Cañones de Arizona</sub-title>
-    <episode-num system="onscreen">S5 E2</episode-num>
+<programme start="20261211211200 -0600" stop="20261211220000 -0600" channel="Canal.Animal.Planet.(México).mx">
+    <title lang="es">Dra. Dee Veterinaria de Alas</title>
+    <episode-num system="onscreen">E2</episode-num>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.National.Geographic.(México).mx">
     <title lang="es">Primal Survivor: Mighty Mekong</title>
@@ -4933,8 +4923,10 @@ En Vivo</title>
     <sub-title lang="es">Seducido en la Web</sub-title>
     <episode-num system="onscreen">S2 E1</episode-num>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209153000 -0600" channel="Canal.María.Visión.mx">
-    <title lang="es">La Divina Misericordia</title>
+<programme start="20261211210000 -0600" stop="20261211220300 -0600" channel="Canal.National.Geographic.(México).mx">
+    <title lang="es">Salvajemente famosos</title>
+    <sub-title lang="es">Joel McHale en los Cañones de Arizona</sub-title>
+    <episode-num system="onscreen">S5 E2</episode-num>
   </programme>
 <programme start="20261209153000 -0600" stop="20261209163000 -0600" channel="Canal.María.Visión.mx">
     <title lang="es">Cadena de amor</title>
@@ -5097,6 +5089,9 @@ En Vivo</title>
   </programme>
 <programme start="20261211200000 -0600" stop="20261211210000 -0600" channel="Canal.María.Visión.mx">
     <title lang="es">Santa misa, Basílica</title>
+  </programme>
+<programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="Canal.María.Visión.mx">
+    <title lang="es">Yo Soy el Camino</title>
   </programme>
 <programme start="20261209141700 -0600" stop="20261209160500 -0600" channel="Canal.HBO.2.Latinoamérica.mx">
     <title lang="es">M3gan</title>
@@ -5503,9 +5498,6 @@ En Vivo</title>
 <programme start="20261211195700 -0600" stop="20261211220000 -0600" channel="Canal.HBO.2.Latinoamérica.mx">
     <title lang="es">Hit Man</title>
   </programme>
-<programme start="20261209140100 -0600" stop="20261209154500 -0600" channel="Canal.HBO.Family.Latinoamérica.mx">
-    <title lang="es">Una navideña historia de</title>
-  </programme>
 <programme start="20261209154500 -0600" stop="20261209171700 -0600" channel="Canal.HBO.Family.Latinoamérica.mx">
     <title lang="es">Hotel Transylvania 2</title>
   </programme>
@@ -5899,32 +5891,6 @@ En Vivo</title>
   </programme>
 <programme start="20261211202800 -0600" stop="20261211224800 -0600" channel="Canal.HBO.Family.Latinoamérica.mx">
     <title lang="es">H. Potter y la Órden del</title>
-  </programme>
-<programme start="20261209132400 -0600" stop="20261209153000 -0600" channel="Canal.HBO.Plus.mx">
-    <title lang="es">El Hombre Araña</title>
-    <desc lang="es">Siendo un nerd y torpe por naturaleza, la vida de Peter Parker (Tobey Maguire) ha dado un giro inesperado cuando es mordido accidentalmente por una araña radiactiva. De la noche a la mañana Peter se transforma y es capaz de crear telarañas que son disparadas desde sus muñecas, la habilidad de adherirse a las paredes, fuerza increíble y un primordial sentido arácnido. Utilizando un traje hecho en casa, Peter está dispuesto a cambiar la vida que le rodea, sea como sea. Cuando un criminal asesina a su tío Ben, él descubre que “con un gran poder viene una gran responsabilidad”. Peter se convierte en un peleador contra el crimen conocido como El Hombre Araña.</desc>
-    <credits>
-      <director>Sam Raimi</director>
-      <actor>Tobey Maguire</actor>
-      <actor>Willem Dafoe</actor>
-      <actor>Kirsten Dunst</actor>
-      <actor>James Franco</actor>
-      <actor>Cliff Robertson</actor>
-      <actor>Rosemary Harris</actor>
-      <producer>Laura Ziskin</producer>
-      <producer>Ian Bryce</producer>
-      <composer>Danny Elfman</composer>
-    </credits>
-    <date>2002</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_hombre_arana.jpg" />
-    <rating system="MX">
-      <value>PG-13</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
   </programme>
 <programme start="20261209153000 -0600" stop="20261209170500 -0600" channel="Canal.HBO.Plus.mx">
     <title lang="es">La masacre de Texas El inicio</title>
@@ -6406,9 +6372,6 @@ En Vivo</title>
       <value>6.0</value>
     </star-rating>
   </programme>
-<programme start="20261209132200 -0600" stop="20261209151800 -0600" channel="Canal.Golden.Edge.mx">
-    <title lang="es">La última oportunidad</title>
-  </programme>
 <programme start="20261209151800 -0600" stop="20261209170700 -0600" channel="Canal.Golden.Edge.mx">
     <title lang="es">La Máscara</title>
   </programme>
@@ -6611,6 +6574,33 @@ En Vivo</title>
 <programme start="20261211192200 -0600" stop="20261211214700 -0600" channel="Canal.Golden.Edge.mx">
     <title lang="es">El justiciero</title>
   </programme>
+<programme start="20261211214700 -0600" stop="20261212000000 -0600" channel="Canal.Golden.Edge.mx">
+    <title lang="es">El Justiciero (The Equalizer)</title>
+    <desc lang="es">McCall (Denzel Washington), un hombre que ha dejado atrás su vida misteriosa en el pasado y ahora vive una nueva y tranquila vida. Pero todo esto está por cambiar cuando conoce a Teri (Chloë Grace Moretz), una chica controlada por unos mafiosos rusos, que hace que cambie de opinión sobre su vida tranquila. Armado con habilidades ocultas lo ayudaran a vengar a todo aquel que maltrate al inocente, McCall sale de su descanso para encontrar su deseo de justicia.</desc>
+    <credits>
+      <director>Antoine Fuqua</director>
+      <actor>Denzel Washington</actor>
+      <actor>Marton Csokas</actor>
+      <actor>Chloë Grace Moretz</actor>
+      <actor>David Harbour</actor>
+      <actor>Bill Pullman</actor>
+      <actor>Melissa Leo</actor>
+      <producer>Todd Black</producer>
+      <producer>Jason Blumenthal</producer>
+      <composer>Harry Gregson-Williams</composer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/el_justiciero_the_equalizer.jpg" />
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
 <programme start="20261209143100 -0600" stop="20261209155800 -0600" channel="Canal.De.Película.mx">
     <title lang="es">Santo vs. Capulina</title>
   </programme>
@@ -6706,9 +6696,6 @@ En Vivo</title>
   </programme>
 <programme start="20261211200500 -0600" stop="20261211223100 -0600" channel="Canal.De.Película.mx">
     <title lang="es">El padrecito</title>
-  </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.TUDN.(México).mx">
-    <title lang="es">Línea de cuatro</title>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209170000 -0600" channel="Canal.TUDN.(México).mx">
     <title lang="es">Monterrey vs. Pumas UNAM</title>
@@ -6871,8 +6858,8 @@ En Vivo</title>
 <programme start="20261211200000 -0600" stop="20261211210000 -0600" channel="Canal.TUDN.(México).mx">
     <title lang="es">Amigos</title>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.AYM.Sports.mx">
-    <title lang="es">Tras las cuerdas</title>
+<programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="Canal.TUDN.(México).mx">
+    <title lang="es">Contacto Deportivo</title>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209180000 -0600" channel="Canal.AYM.Sports.mx">
     <title lang="es">Pumas CU vs. Borregos Monterrey</title>
@@ -7009,11 +6996,16 @@ En Vivo</title>
     <title lang="es">Boxeo</title>
     <sub-title lang="es">Emiliano Rojo vs. Erik Humberto Castillo</sub-title>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.Milenio.TV.mx">
-    <title lang="es">Milenio Noticias Joel Valdez</title>
+<programme start="20261211210000 -0600" stop="20261211211500 -0600" channel="Canal.AYM.Sports.mx">
+    <title lang="es">Boxeo</title>
+    <sub-title lang="es">Resumen: Valeria Arizbeth Pérez vs. Kenia Danae Sánchez</sub-title>
+    <episode-num system="onscreen">S2026</episode-num>
   </programme>
-<programme start="20261209150000 -0600" stop="20261209154500 -0600" channel="Canal.Milenio.TV.mx">
-    <title lang="es">Noticias Luis Carlos Ortiz</title>
+<programme start="20261211211500 -0600" stop="20261211213000 -0600" channel="Canal.AYM.Sports.mx">
+    <title lang="es">Reel Fútbol</title>
+  </programme>
+<programme start="20261211213000 -0600" stop="20261212003000 -0600" channel="Canal.AYM.Sports.mx">
+    <title lang="es">Kickboxing</title>
   </programme>
 <programme start="20261209154500 -0600" stop="20261209160000 -0600" channel="Canal.Milenio.TV.mx">
     <title lang="es">La Afición los Entrenamientos</title>
@@ -7260,6 +7252,12 @@ En Vivo</title>
   </programme>
 <programme start="20261211204500 -0600" stop="20261211210000 -0600" channel="Canal.Milenio.TV.mx">
     <title lang="es">La afición</title>
+  </programme>
+<programme start="20261211210000 -0600" stop="20261211214500 -0600" channel="Canal.Milenio.TV.mx">
+    <title lang="es">Milenio Noticias Elisa Alanís</title>
+  </programme>
+<programme start="20261211214500 -0600" stop="20261211220000 -0600" channel="Canal.Milenio.TV.mx">
+    <title lang="es">El asalto a la razón</title>
   </programme>
 <programme start="20261209144000 -0500" stop="20261209165500 -0500" channel="ESPN.2.mx">
     <title lang="en">Live: Fútbol UEFA Champions League</title>
@@ -7572,11 +7570,12 @@ En Vivo</title>
     <category lang="en">Soccer</category>
     <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p19044100_b_v8_ae.jpg" />
   </programme>
-<programme start="20261209145000 -0600" stop="20261209151000 -0600" channel="Canal.Comedy.Central.(México).mx">
-    <title lang="es">Becker</title>
-  </programme>
-<programme start="20261209151000 -0600" stop="20261209153500 -0600" channel="Canal.Comedy.Central.(México).mx">
-    <title lang="es">Spin City</title>
+<programme start="20261211220000 -0500" stop="20261211230000 -0500" channel="ESPN.2.mx">
+    <title lang="en">Live: SportsCenter</title>
+    <desc lang="en">El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p186674_b_v11_ab.jpg" />
   </programme>
 <programme start="20261209153500 -0600" stop="20261209160000 -0600" channel="Canal.Comedy.Central.(México).mx">
     <title lang="es">Spin City</title>
@@ -8526,6 +8525,12 @@ En Vivo</title>
 <programme start="20261211205000 -0600" stop="20261211211500 -0600" channel="Canal.Comedy.Central.(México).mx">
     <title lang="es">South Park</title>
   </programme>
+<programme start="20261211211500 -0600" stop="20261211213500 -0600" channel="Canal.Comedy.Central.(México).mx">
+    <title lang="es">South Park</title>
+  </programme>
+<programme start="20261211213500 -0600" stop="20261211220000 -0600" channel="Canal.Comedy.Central.(México).mx">
+    <title lang="es">South Park</title>
+  </programme>
 <programme start="20261209123000 -0600" stop="20261209163000 -0600" channel="ESPN.3.mx">
     <title lang="es">Next Gen ATP Finals 2026</title>
   </programme>
@@ -8683,6 +8688,9 @@ En Vivo</title>
   </programme>
 <programme start="20261211193000 -0600" stop="20261211213000 -0600" channel="ESPN.3.mx">
     <title lang="es">NCAA Men's Tournament</title>
+  </programme>
+<programme start="20261211213000 -0600" stop="20261211223000 -0600" channel="ESPN.3.mx">
+    <title lang="es">PGA Tour Highlights Vidanta</title>
   </programme>
 <programme start="20261209134000 -0600" stop="20261209160000 -0600" channel="ESPN.5.mx">
     <title lang="es">PSV Eindhoven vs. Atlético de Madrid</title>
@@ -8886,9 +8894,6 @@ En Vivo</title>
     <desc lang="es">El Villarreal Club de Fútbol se enfrenta al Sabah Futbol Klubu de Masazir.</desc>
     <category lang="es">Deporte</category>
     <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/villarreal_vs_sabah_fk.png" />
-  </programme>
-<programme start="20261209132500 -0600" stop="20261209152000 -0600" channel="Canal.AMC.(México).sv">
-    <title lang="es">El Pasajero</title>
   </programme>
 <programme start="20261209152000 -0600" stop="20261209165500 -0600" channel="Canal.AMC.(México).sv">
     <title lang="es">Bestia</title>
@@ -9345,12 +9350,6 @@ En Vivo</title>
 <programme start="20261211190000 -0600" stop="20261211230000 -0600" channel="Canal.Azteca.7..(México).sv">
     <title lang="es">Azteca 7</title>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209150000 -0600" channel="Canal.BabyFirst.TV.sv">
-    <title lang="es">Mamá y yo: Cantemos</title>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209153000 -0600" channel="Canal.BabyFirst.TV.sv">
-    <title lang="es">Mamá y Yo - Preescolar</title>
-  </programme>
 <programme start="20261209153000 -0600" stop="20261209160000 -0600" channel="Canal.BabyFirst.TV.sv">
     <title lang="es">Mamá y Yo - Preescolar</title>
   </programme>
@@ -9645,12 +9644,6 @@ En Vivo</title>
 <programme start="20261211180000 -0600" stop="20261211183000 -0600" channel="Canal.BabyFirst.TV.sv">
     <title lang="es">Club de Baby First</title>
   </programme>
-<programme start="20261209130000 -0600" stop="20261209150000 -0600" channel="Canal.Bandamax.sv">
-    <title lang="es">Vivo Pa'la banda</title>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209153000 -0600" channel="Canal.Bandamax.sv">
-    <title lang="es">Que news Bandamax</title>
-  </programme>
 <programme start="20261209153000 -0600" stop="20261209160000 -0600" channel="Canal.Bandamax.sv">
     <title lang="es">Los Consagrados de Bandamax</title>
   </programme>
@@ -9819,11 +9812,8 @@ En Vivo</title>
 <programme start="20261211201000 -0600" stop="20261211213500 -0600" channel="Canal.Bandamax.sv">
     <title lang="es">Las mas sonadas</title>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.CNN.Internacional.sv">
-    <title lang="es">What We Know with Max Foster</title>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209154500 -0600" channel="Canal.CNN.Internacional.sv">
-    <title lang="es">Quest Means Business</title>
+<programme start="20261211213500 -0600" stop="20261211220000 -0600" channel="Canal.Bandamax.sv">
+    <title lang="es">Los Consagrados de Bandamax</title>
   </programme>
 <programme start="20261209154500 -0600" stop="20261209160000 -0600" channel="Canal.CNN.Internacional.sv">
     <title lang="es">African voices</title>
@@ -10050,8 +10040,8 @@ En Vivo</title>
 <programme start="20261211200000 -0600" stop="20261211210000 -0600" channel="Canal.CNN.Internacional.sv">
     <title lang="es">The Source</title>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.CNN.en.Español.sv">
-    <title lang="es">Redacción con Nacho Girón</title>
+<programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="Canal.CNN.Internacional.sv">
+    <title lang="es">CNN Newsnight</title>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.CNN.en.Español.sv">
     <title lang="es">Deportes CNN</title>
@@ -10206,6 +10196,9 @@ En Vivo</title>
 <programme start="20261211200000 -0600" stop="20261211210000 -0600" channel="Canal.CNN.en.Español.sv">
     <title lang="es">Conclusiones</title>
   </programme>
+<programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="Canal.CNN.en.Español.sv">
+    <title lang="es">Deportes CNN</title>
+  </programme>
 <programme start="20261209141000 -0600" stop="20261209155500 -0600" channel="Canal.Cine.Mexicano.sv">
     <title lang="es">Los viejos somos así</title>
   </programme>
@@ -10328,6 +10321,9 @@ En Vivo</title>
   </programme>
 <programme start="20261211203500 -0600" stop="20261211210000 -0600" channel="Canal.Cine.Mexicano.sv">
     <title lang="es">Trece Minutos Antes de Dormir</title>
+  </programme>
+<programme start="20261211210000 -0600" stop="20261211221500 -0600" channel="Canal.Cine.Mexicano.sv">
+    <title lang="es">Mi Mujer No Es Mía</title>
   </programme>
 <programme start="20261209140400 -0600" stop="20261209162000 -0600" channel="Canal.Cine.Sony.sv">
     <title lang="es">All the king's men</title>
@@ -10461,37 +10457,6 @@ En Vivo</title>
   </programme>
 <programme start="20261211162200 -0600" stop="20261211181700 -0600" channel="Canal.Cine.Sony.sv">
     <title lang="es">Jumanji</title>
-  </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.CineClick.sv">
-    <title lang="es">CSI: Miami</title>
-    <desc lang="es">Investigando el espectacular accidente aéreo del "Golden Parachute". Horatio Caine (David Caruso) y su equipo de hábiles investigadores salen a las calles, playas y pantanos de Miami con un dulce Humvee y la capacidad de arrestar a sus sospechosos (un poder que sus contrapartes de Las Vegas no poseen).</desc>
-    <credits>
-      <actor>David Caruso</actor>
-      <actor>Emily Procter</actor>
-      <actor>Adam Rodriguez</actor>
-      <actor>Khandi Alexander</actor>
-      <actor>Rory Cochrane</actor>
-      <actor>Kim Delaney</actor>
-      <actor>Sofia Milos</actor>
-      <actor>Jonathan Togo</actor>
-      <writer>Anthony E. Zuiker</writer>
-      <writer>Ann Donahue</writer>
-      <producer>Marc Dube</producer>
-      <composer>Kevin Kiner</composer>
-      <composer>Jeff Cardoni</composer>
-    </credits>
-    <date>2002</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/csi_miami.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>6.0</value>
-    </star-rating>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.CineClick.sv">
     <title lang="es">The Fresh Prince of Bel-Air</title>
@@ -10795,6 +10760,30 @@ En Vivo</title>
 <programme start="20261211200000 -0600" stop="20261211210000 -0600" channel="Canal.CineClick.sv">
     <title lang="es">Person of interest</title>
   </programme>
+<programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="Canal.CineClick.sv">
+    <title lang="es">Dexter</title>
+    <desc lang="es">Dexter Morgan (Michael C. Hall) de día es un experto forense especialista en patrones de sangre que trabaja en el departamento de la policía de Miami pero Dexter en las noches lleva una vida secreta como asesino en serie de criminales que él cree han escapado la justicia.</desc>
+    <credits>
+      <actor>Michael C. Hall</actor>
+      <actor>Jennifer Carpenter</actor>
+      <actor>Lauren Vélez</actor>
+      <actor>David Zayas</actor>
+      <actor>James Remar</actor>
+      <producer>Sara Colleton</producer>
+      <producer>Charles H. Eglee</producer>
+    </credits>
+    <date>2006</date>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Misterio</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/dexter.png" />
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
 <programme start="20261209142500 -0600" stop="20261209155500 -0600" channel="Canal.Cinelatino.sv">
     <title lang="es">Voces de la calle</title>
   </programme>
@@ -10848,9 +10837,6 @@ En Vivo</title>
   </programme>
 <programme start="20261210175500 -0600" stop="20261210193500 -0600" channel="Canal.Cinelatino.sv">
     <title lang="es">Cometa</title>
-  </programme>
-<programme start="20261209143000 -0600" stop="20261209153000 -0600" channel="Canal.City.TV.sv">
-    <title lang="es">¿Quién tiene la razón?</title>
   </programme>
 <programme start="20261209153000 -0600" stop="20261209163000 -0600" channel="Canal.City.TV.sv">
     <title lang="es">Primer impacto</title>
@@ -11149,11 +11135,6 @@ En Vivo</title>
   </programme>
 <programme start="20261211201000 -0600" stop="20261211220500 -0600" channel="Canal.DHE.sv">
     <title lang="es">Si estuvieras aquí</title>
-  </programme>
-<programme start="20261209143600 -0600" stop="20261209152400 -0600" channel="Canal.Discovery.Science.(Latinoamérica).sv">
-    <title lang="es">Megaconstrucciones</title>
-    <sub-title lang="es">Casa antihuracán</sub-title>
-    <episode-num system="onscreen">S6 E7</episode-num>
   </programme>
 <programme start="20261209152400 -0600" stop="20261209161200 -0600" channel="Canal.Discovery.Science.(Latinoamérica).sv">
     <title lang="es">La China por dentro</title>
@@ -11470,9 +11451,15 @@ En Vivo</title>
     <sub-title lang="es">Las Vegas</sub-title>
     <episode-num system="onscreen">S2 E4</episode-num>
   </programme>
-<programme start="20261209143600 -0600" stop="20261209152400 -0600" channel="Canal.Discovery.Theater.(Latinoamérica).sv">
-    <title lang="es">La peligrosa ruta del café</title>
-    <sub-title lang="es">Colombia</sub-title>
+<programme start="20261211210000 -0600" stop="20261211214800 -0600" channel="Canal.Discovery.Science.(Latinoamérica).sv">
+    <title lang="es">Momias al descubierto</title>
+    <sub-title lang="es">El rastro de las momias asesinadas</sub-title>
+    <episode-num system="onscreen">S1 E6</episode-num>
+  </programme>
+<programme start="20261211214800 -0600" stop="20261211223600 -0600" channel="Canal.Discovery.Science.(Latinoamérica).sv">
+    <title lang="es">La fiebre del oro</title>
+    <sub-title lang="es">Guerras de plantas de lavado</sub-title>
+    <episode-num system="onscreen">S10 E8</episode-num>
   </programme>
 <programme start="20261209152400 -0600" stop="20261209161200 -0600" channel="Canal.Discovery.Theater.(Latinoamérica).sv">
     <title lang="es">Historias Animales</title>
@@ -11608,11 +11595,6 @@ En Vivo</title>
 <programme start="20261210174800 -0600" stop="20261210183600 -0600" channel="Canal.Discovery.Theater.(Latinoamérica).sv">
     <title lang="es">El ferrocarril de Alaska</title>
     <sub-title lang="es">Una noche aterradora</sub-title>
-  </programme>
-<programme start="20261209143800 -0600" stop="20261209152300 -0600" channel="Canal.Discovery.Turbo.(Latinoamérica).sv">
-    <title lang="es">Te debo una: Celebridades y autos</title>
-    <sub-title lang="es">Eduardo Capetillo</sub-title>
-    <episode-num system="onscreen">S1 E1</episode-num>
   </programme>
 <programme start="20261209152300 -0600" stop="20261209161200 -0600" channel="Canal.Discovery.Turbo.(Latinoamérica).sv">
     <title lang="es">Máquinas renovadas</title>
@@ -11944,17 +11926,10 @@ En Vivo</title>
     <sub-title lang="es">Héroes y villanos</sub-title>
     <episode-num system="onscreen">S4 E3</episode-num>
   </programme>
-<programme start="20261209143600 -0600" stop="20261209150000 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
-    <title lang="es">Mi casa en la playa</title>
-    <sub-title lang="es">De isla en isla</sub-title>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209152400 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
-    <title lang="es">Tocinolandia</title>
-    <sub-title lang="es">Caballito de mar</sub-title>
-  </programme>
-<programme start="20261209152400 -0600" stop="20261209154800 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
-    <title lang="es">Buying Alaska</title>
-    <sub-title lang="es">Recorrido por las casas de árbol</sub-title>
+<programme start="20261211211000 -0600" stop="20261211215700 -0600" channel="Canal.Discovery.Turbo.(Latinoamérica).sv">
+    <title lang="es">Invasión de garajes</title>
+    <sub-title lang="es">Un Studebaker para un Studebaker</sub-title>
+    <episode-num system="onscreen">S5 E7</episode-num>
   </programme>
 <programme start="20261209154800 -0600" stop="20261209161200 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
     <title lang="es">Pantano Se vende</title>
@@ -12175,18 +12150,6 @@ En Vivo</title>
 <programme start="20261210174800 -0600" stop="20261210181200 -0600" channel="Canal.Discovery.World.Latinoamérica.sv">
     <title lang="es">Mi casa en la montaña</title>
     <sub-title lang="es">Ocho en la montaña</sub-title>
-  </programme>
-<programme start="20261209143500 -0600" stop="20261209150100 -0600" channel="Canal.Disney.Channel.(Centro).sv">
-    <title lang="es">Miraculous Las aventuras de Ladybug</title>
-    <sub-title lang="es">Clima tempestuoso</sub-title>
-  </programme>
-<programme start="20261209150100 -0600" stop="20261209153000 -0600" channel="Canal.Disney.Channel.(Centro).sv">
-    <title lang="es">Los vecinos Green</title>
-    <sub-title lang="es">Atascados / Mamá pájaro</sub-title>
-  </programme>
-<programme start="20261209153000 -0600" stop="20261209153100 -0600" channel="Canal.Disney.Channel.(Centro).sv">
-    <title lang="es">Dragon Striker estrellas del gorotama</title>
-    <sub-title lang="es">Casper Ferreiro</sub-title>
   </programme>
 <programme start="20261209153100 -0600" stop="20261209160000 -0600" channel="Canal.Disney.Channel.(Centro).sv">
     <title lang="es">Dragon Striker</title>
@@ -12689,14 +12652,6 @@ En Vivo</title>
 <programme start="20261211170000 -0600" stop="20261211190000 -0600" channel="Canal.ESPN.Premium.(Chile).sv">
     <title lang="es">Fútbol EFL Championship</title>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209150000 -0600" channel="Canal.Elgourmet.sv">
-    <title lang="es">Maestros del mole</title>
-    <episode-num system="onscreen">S1 E3</episode-num>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209153000 -0600" channel="Canal.Elgourmet.sv">
-    <title lang="es">La navidad con Diego Gera</title>
-    <episode-num system="onscreen">S1 E1</episode-num>
-  </programme>
 <programme start="20261209153000 -0600" stop="20261209160000 -0600" channel="Canal.Elgourmet.sv">
     <title lang="es">La cocina de los recuerdo</title>
     <episode-num system="onscreen">S1 E7</episode-num>
@@ -13082,17 +13037,9 @@ En Vivo</title>
     <title lang="es">Pueblos para comerselos Méx</title>
     <episode-num system="onscreen">E4</episode-num>
   </programme>
-<programme start="20261209143500 -0600" stop="20261209150000 -0600" channel="Canal.Euronews.sv">
-    <title lang="es">The Ring</title>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209151200 -0600" channel="Canal.Euronews.sv">
-    <title lang="es">The European debrief</title>
-  </programme>
-<programme start="20261209151200 -0600" stop="20261209153000 -0600" channel="Canal.Euronews.sv">
-    <title lang="es">News</title>
-  </programme>
-<programme start="20261209153000 -0600" stop="20261209153500 -0600" channel="Canal.Euronews.sv">
-    <title lang="es">The European debrief</title>
+<programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="Canal.Elgourmet.sv">
+    <title lang="es">Celebrando juntos con Jamie T</title>
+    <episode-num system="onscreen">E5</episode-num>
   </programme>
 <programme start="20261209153500 -0600" stop="20261209160000 -0600" channel="Canal.Euronews.sv">
     <title lang="es">News</title>
@@ -13676,8 +13623,17 @@ En Vivo</title>
 <programme start="20261211204200 -0600" stop="20261211210000 -0600" channel="Canal.Euronews.sv">
     <title lang="es">News</title>
   </programme>
-<programme start="20261209131600 -0600" stop="20261209151600 -0600" channel="Canal.FX.(México).sv">
-    <title lang="es">Max Payne</title>
+<programme start="20261211210000 -0600" stop="20261211211200 -0600" channel="Canal.Euronews.sv">
+    <title lang="es">Global Week-End</title>
+  </programme>
+<programme start="20261211211200 -0600" stop="20261211213000 -0600" channel="Canal.Euronews.sv">
+    <title lang="es">News</title>
+  </programme>
+<programme start="20261211213000 -0600" stop="20261211214200 -0600" channel="Canal.Euronews.sv">
+    <title lang="es">Global Week-End</title>
+  </programme>
+<programme start="20261211214200 -0600" stop="20261211220000 -0600" channel="Canal.Euronews.sv">
+    <title lang="es">News</title>
   </programme>
 <programme start="20261209151600 -0600" stop="20261209173000 -0600" channel="Canal.FX.(México).sv">
     <title lang="es">60 Segundos</title>
@@ -13973,9 +13929,6 @@ En Vivo</title>
       <value>5.0</value>
     </star-rating>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.Foro.TV.sv">
-    <title lang="es">Noticias MXEn Vivo</title>
-  </programme>
 <programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.Foro.TV.sv">
     <title lang="es">A las 3En Vivo</title>
   </programme>
@@ -14099,8 +14052,8 @@ En Vivo</title>
 <programme start="20261211200000 -0600" stop="20261211210000 -0600" channel="Canal.Foro.TV.sv">
     <title lang="es">En 1 HoraEn Vivo</title>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209153000 -0600" channel="Canal.Gamavisión.sv">
-    <title lang="es">Puro Teatro</title>
+<programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="Canal.Foro.TV.sv">
+    <title lang="es">Hora 21En Vivo</title>
   </programme>
 <programme start="20261209153000 -0600" stop="20261209180000 -0600" channel="Canal.Gamavisión.sv">
     <title lang="es">Gamavisión - La revista</title>
@@ -14446,9 +14399,6 @@ En Vivo</title>
       <value>8.0</value>
     </star-rating>
   </programme>
-<programme start="20261209135500 -0600" stop="20261209154500 -0600" channel="Canal.HBO.Pop.sv">
-    <title lang="es">¿Y dónde están las rubias?</title>
-  </programme>
 <programme start="20261209154500 -0600" stop="20261209173000 -0600" channel="Canal.HBO.Pop.sv">
     <title lang="es">Mal Ejemplo</title>
   </programme>
@@ -14711,9 +14661,11 @@ En Vivo</title>
 <programme start="20261211191500 -0600" stop="20261211210000 -0600" channel="Canal.HBO.Pop.sv">
     <title lang="es">¿Qué pasó ayer? - Parte 2</title>
   </programme>
-<programme start="20261209145100 -0600" stop="20261209155100 -0600" channel="Canal.HBO.Signature.Latinoamérica.sv">
-    <title lang="es">Industry</title>
-    <episode-num system="onscreen">S4 E3</episode-num>
+<programme start="20261211210000 -0600" stop="20261211213000 -0600" channel="Canal.HBO.Pop.sv">
+    <title lang="es">HBO Movies</title>
+  </programme>
+<programme start="20261211213000 -0600" stop="20261211233000 -0600" channel="Canal.HBO.Pop.sv">
+    <title lang="es">Mi gran boda griega 2</title>
   </programme>
 <programme start="20261209155100 -0600" stop="20261209165100 -0600" channel="Canal.HBO.Signature.Latinoamérica.sv">
     <title lang="es">Industry</title>
@@ -15134,6 +15086,9 @@ En Vivo</title>
       <value>8.0</value>
     </star-rating>
   </programme>
+<programme start="20261211210000 -0600" stop="20261211230800 -0600" channel="Canal.HBO.Signature.Latinoamérica.sv">
+    <title lang="es">Detrás del candelabro</title>
+  </programme>
 <programme start="20261209140000 -0600" stop="20261209161100 -0600" channel="Canal.HBO.Xtreme.sv">
     <title lang="es">Rápidos y Furiosos: 5in Control</title>
     <desc lang="es">El fugitivo Dom Toretto (Vin Diesel) se asocia con el ex policía Brian O'Conner (Paul Walker) en el lado opuesto de la ley en la exótica ciudad de Rio de Janeiro, Brasil. Allí, son perseguidos por una poderosa fuerza de ataque estadounidense dirigida por Hobbs (Dwayne Johnson) y un ejército de policías corruptos que trabajan para un jefe de drogas despiadado. Para ganar su libertad y ganar esta carrera de velocidad máxima deben hacer un último trabajo – un ataque de locura de 100 millones de dólares.</desc>
@@ -15527,6 +15482,38 @@ En Vivo</title>
 <programme start="20261211190300 -0600" stop="20261211210000 -0600" channel="Canal.HBO.Xtreme.sv">
     <title lang="es">Venom</title>
   </programme>
+<programme start="20261211210000 -0600" stop="20261211233100 -0600" channel="Canal.HBO.Xtreme.sv">
+    <title lang="es">Furiosa: De la Saga Mad Max</title>
+    <desc lang="es">Mientras el mundo caía, la joven Furiosa (Anya Taylor-Joy) es arrebatada del Lugar Verde de Muchas Madres y cae en manos de una gran Horda de Motociclistas liderada por el Señor de la Guerra Dementus (Chris Hemsworth). Navegando por Wasteland, se encuentran con la Ciudadela presidida por el Immortan Joe (Lachy Hulme). Mientras los dos Tiranos luchan por el dominio, Furiosa debe sobrevivir a muchas pruebas mientras reúne los medios para encontrar el camino a casa.</desc>
+    <credits>
+      <director>George Miller</director>
+      <actor>Anya Taylor-Joy</actor>
+      <actor>Alyla Browne</actor>
+      <actor>Chris Hemsworth</actor>
+      <actor>Tom Burke</actor>
+      <actor>Lachy Hulme</actor>
+      <actor>Goran D. Kleut</actor>
+      <actor>Nathan Jones</actor>
+      <actor>Josh Helman</actor>
+      <producer>Doug Mitchell</producer>
+      <producer>George Miller</producer>
+      <composer>Tom Holkenborg</composer>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventura</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Película</category>
+    <icon src="https://imagenes.gatotv.com/categorias/peliculas/miniatura/furiosa_de_la_saga_mad_max.jpg" />
+    <country lang="es">Estados Unidos</country>
+    <rating system="MX">
+      <value>R</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
 <programme start="20261209130000 -0600" stop="20261209170000 -0600" channel="Canal.HTV.sv">
     <title lang="es">HTV</title>
   </programme>
@@ -15567,6 +15554,9 @@ En Vivo</title>
     <title lang="es">HTV</title>
   </programme>
 <programme start="20261211170000 -0600" stop="20261211210000 -0600" channel="Canal.HTV.sv">
+    <title lang="es">HTV</title>
+  </programme>
+<programme start="20261211210000 -0600" stop="20261212010000 -0600" channel="Canal.HTV.sv">
     <title lang="es">HTV</title>
   </programme>
 <programme start="20261209130000 -0600" stop="20261209160000 -0600" channel="Canal.NFL.Network.sv">
@@ -15747,50 +15737,8 @@ En Vivo</title>
 <programme start="20261211170000 -0600" stop="20261211210000 -0600" channel="Canal.NickMusic.sv">
     <title lang="es">Canal no disponible</title>
   </programme>
-<programme start="20261209145500 -0600" stop="20261209151500 -0600" channel="Canal.Nickelodeon.(México).sv">
-    <title lang="es">Bob Esponja</title>
-    <desc lang="es">Bob Esponja, la serie animada de televisión creada por el biólogo marino Stephen Hillenburg. Donde Bob vive en la ciudad submarina “Fondo de Bikini”.La serie animada de.</desc>
-    <credits>
-      <actor>Tom Kenny</actor>
-      <actor>Bill Faberbakke</actor>
-      <actor>Rodger Bumpass</actor>
-      <writer>Stephen Hillenburg</writer>
-    </credits>
-    <date>1999</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familia</category>
-    <category lang="es">Infantil</category>
-    <category lang="es">Caricatura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/bob_esponja.png" />
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
-  </programme>
-<programme start="20261209151500 -0600" stop="20261209154000 -0600" channel="Canal.Nickelodeon.(México).sv">
-    <title lang="es">The Loud House</title>
-    <desc lang="es">¿Alguna vez te has preguntado cómo es crecer en una gran familia? Lincoln Loud, de 11 años, ofrece a los espectadores una mirada interna sobre cómo sobrevivir al caos de una gran familia, ¡especialmente como el único niño con diez hermanas!</desc>
-    <credits>
-      <director>Chris Savino</director>
-      <director>Kyle Marshall</director>
-      <writer>Chris Savino</writer>
-      <producer>Karen Malach</producer>
-    </credits>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Corto</category>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventura</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familia</category>
-    <category lang="es">Caricatura</category>
-    <icon src="https://imagenes.gatotv.com/categorias/caricaturas/miniatura/the_loud_house.jpg" />
-    <rating system="MX">
-      <value>TV-PG</value>
-    </rating>
-    <star-rating system="MX">
-      <value>7.0</value>
-    </star-rating>
+<programme start="20261211210000 -0600" stop="20261212010000 -0600" channel="Canal.NickMusic.sv">
+    <title lang="es">Canal no disponible</title>
   </programme>
 <programme start="20261209154000 -0600" stop="20261209155500 -0600" channel="Canal.Nickelodeon.(México).sv">
     <title lang="es">The Loud House</title>
@@ -17625,8 +17573,32 @@ En Vivo</title>
 <programme start="20261211203500 -0600" stop="20261211210000 -0600" channel="Canal.Nickelodeon.(México).sv">
     <title lang="es">That Girl Lay Lay</title>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.RCN.Novelas.sv">
-    <title lang="es">Chepe fortuna</title>
+<programme start="20261211210000 -0600" stop="20261211212500 -0600" channel="Canal.Nickelodeon.(México).sv">
+    <title lang="es">iCarly</title>
+  </programme>
+<programme start="20261211212500 -0600" stop="20261211215000 -0600" channel="Canal.Nickelodeon.(México).sv">
+    <title lang="es">iCarly</title>
+  </programme>
+<programme start="20261211215000 -0600" stop="20261211221500 -0600" channel="Canal.Nickelodeon.(México).sv">
+    <title lang="es">Victorious</title>
+    <desc lang="es">Una serie para chicos de Nickelodeon donde muestra la vida de dos hermanas en una escuela de arte.El caos se aproxima a la vida de Tori Vega (Victoria Justice). La chica de 16 años está comenzando en un nuevo colegio pero no un colegio cualquiera. Está en Hollywood Arts, una escuela de actuación y canto donde estudiantes talentosos pero alocados aprenden cómo convertirse en verdaderos artistas… Hasta ahora, Tori no cree que tiene mucho talento de por sí, y además de esto ella vive bajo las sobras de su hermana mayor, Trina (Daniella Monet). Pero todo eso está por cambiar si Tori puede ver en ella misma una luz, incluso una pequeña chispa, Pero esta escuela a pesar de ser Hollywood Arts es todavía un colegio o una escuela, como quieras llamarle, y Tori es la chica nueva. Ella tendrá que buscar nuevos amigos para hacer sus tareas, y todo lo que hacen los chicos de su edad.</desc>
+    <credits>
+      <actor>Victoria Justice</actor>
+      <writer>Dan Schneider</writer>
+      <producer>Robin Weiner</producer>
+      <producer>Joe Catania</producer>
+      <composer>Michael Corcoran</composer>
+      <composer>Dr. Luke</composer>
+    </credits>
+    <date>2010</date>
+    <category lang="es">Comedia</category>
+    <category lang="es">Serie</category>
+    <category lang="es">Juvenil</category>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/victorious.png" />
+    <star-rating system="MX">
+      <value>7.0</value>
+    </star-rating>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.RCN.Novelas.sv">
     <title lang="es">Regreso a la Guaca</title>
@@ -17708,9 +17680,6 @@ En Vivo</title>
   </programme>
 <programme start="20261210170000 -0600" stop="20261210180000 -0600" channel="Canal.RCN.Novelas.sv">
     <title lang="es">Novia para dos</title>
-  </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.RTS.sv">
-    <title lang="es">Legado de Amor</title>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.RTS.sv">
     <title lang="es">Cuando los ángeles caen</title>
@@ -18303,9 +18272,8 @@ En Vivo</title>
 <programme start="20261211190000 -0600" stop="20261211212600 -0600" channel="Canal.Star.Channel.(Argentina).sv">
     <title lang="es">Swiped</title>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209150000 -0600" channel="Canal.Sun.Channel.sv">
-    <title lang="es">Enclaves - Red de patrimonio historicos</title>
-    <sub-title lang="es">Castillos 1</sub-title>
+<programme start="20261211212600 -0600" stop="20261211233000 -0600" channel="Canal.Star.Channel.(Argentina).sv">
+    <title lang="es">Hada por accidente</title>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.Sun.Channel.sv">
     <title lang="es">Todo deporte</title>
@@ -18809,9 +18777,6 @@ En Vivo</title>
       <value>6.0</value>
     </star-rating>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209153000 -0600" channel="Canal.Teleamazonas.sv">
-    <title lang="es">Mi corazón es tuyo</title>
-  </programme>
 <programme start="20261209153000 -0600" stop="20261209170000 -0600" channel="Canal.Teleamazonas.sv">
     <title lang="es">Porque El Amor Manda</title>
   </programme>
@@ -19102,12 +19067,6 @@ En Vivo</title>
     <star-rating system="MX">
       <value>9.0</value>
     </star-rating>
-  </programme>
-<programme start="20261209143000 -0600" stop="20261209150000 -0600" channel="Canal.Teleantioquia.sv">
-    <title lang="es">Italiana Magazine</title>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209153000 -0600" channel="Canal.Teleantioquia.sv">
-    <title lang="es">Eco Latinoamérica</title>
   </programme>
 <programme start="20261209153000 -0600" stop="20261209160000 -0600" channel="Canal.Teleantioquia.sv">
     <title lang="es">Antioquia asombrosa</title>
@@ -19535,9 +19494,6 @@ En Vivo</title>
 <programme start="20261211170000 -0600" stop="20261211180000 -0600" channel="Canal.Telecafé.sv">
     <title lang="es">Conexión vital</title>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209150000 -0600" channel="Canal.Telecaribe.sv">
-    <title lang="es">Innovadores TIC</title>
-  </programme>
 <programme start="20261209150000 -0600" stop="20261209180000 -0600" channel="Canal.Telecaribe.sv">
     <title lang="es">Béisbol MLB</title>
   </programme>
@@ -19844,9 +19800,6 @@ En Vivo</title>
 <programme start="20261211173000 -0600" stop="20261211180000 -0600" channel="Canal.Telecaribe.sv">
     <title lang="es">CV Noticias</title>
   </programme>
-<programme start="20261209144500 -0600" stop="20261209154000 -0600" channel="Canal.Telehit.Música.sv">
-    <title lang="es">Telehitazos</title>
-  </programme>
 <programme start="20261209154000 -0600" stop="20261209163500 -0600" channel="Canal.Telehit.Música.sv">
     <title lang="es">Musicología</title>
   </programme>
@@ -20036,8 +19989,8 @@ En Vivo</title>
 <programme start="20261211204500 -0600" stop="20261211214000 -0600" channel="Canal.Telehit.Música.sv">
     <title lang="es">Turbo Fiesta</title>
   </programme>
-<programme start="20261209144500 -0600" stop="20261209154000 -0600" channel="Canal.Telehit.sv">
-    <title lang="es">Double play</title>
+<programme start="20261211214000 -0600" stop="20261211223500 -0600" channel="Canal.Telehit.Música.sv">
+    <title lang="es">Super Hits</title>
   </programme>
 <programme start="20261209154000 -0600" stop="20261209163500 -0600" channel="Canal.Telehit.sv">
     <title lang="es">Dale play</title>
@@ -20255,8 +20208,8 @@ En Vivo</title>
 <programme start="20261211204500 -0600" stop="20261211214000 -0600" channel="Canal.Telehit.sv">
     <title lang="es">Dale play</title>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.Telenostalgia.sv">
-    <title lang="es">Programación videos</title>
+<programme start="20261211214000 -0600" stop="20261211223500 -0600" channel="Canal.Telehit.sv">
+    <title lang="es">Double play</title>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.Telenostalgia.sv">
     <title lang="es">Programación videos</title>
@@ -20420,15 +20373,8 @@ En Vivo</title>
 <programme start="20261211200000 -0600" stop="20261211210000 -0600" channel="Canal.Telenostalgia.sv">
     <title lang="es">La cantina de Sergio Zapata</title>
   </programme>
-<programme start="20261209145300 -0600" stop="20261209150500 -0600" channel="Canal.Tooncast.sv">
-    <title lang="es">Hermano de Jorel</title>
-    <episode-num system="onscreen">S5 E9</episode-num>
-  </programme>
-<programme start="20261209150500 -0600" stop="20261209152800 -0600" channel="Canal.Tooncast.sv">
-    <title lang="es">Mansión foster para amigos imaginarios</title>
-  </programme>
-<programme start="20261209152800 -0600" stop="20261209155000 -0600" channel="Canal.Tooncast.sv">
-    <title lang="es">Mansión foster para amigos imaginarios</title>
+<programme start="20261211210000 -0600" stop="20261211220000 -0600" channel="Canal.Telenostalgia.sv">
+    <title lang="es">Programación de videos populares</title>
   </programme>
 <programme start="20261209155000 -0600" stop="20261209161400 -0600" channel="Canal.Tooncast.sv">
     <title lang="es">Mansión foster para amigos imaginarios</title>
@@ -22173,6 +22119,15 @@ En Vivo</title>
 <programme start="20261211205700 -0600" stop="20261211210800 -0600" channel="Canal.Tooncast.sv">
     <title lang="es">Los pequeños Looney Tunes</title>
   </programme>
+<programme start="20261211210800 -0600" stop="20261211211800 -0600" channel="Canal.Tooncast.sv">
+    <title lang="es">Los pequeños Looney Tunes</title>
+  </programme>
+<programme start="20261211211800 -0600" stop="20261211213100 -0600" channel="Canal.Tooncast.sv">
+    <title lang="es">Los pequeños Looney Tunes</title>
+  </programme>
+<programme start="20261211213100 -0600" stop="20261211215500 -0600" channel="Canal.Tooncast.sv">
+    <title lang="es">¿Scooby Doo, dónde estás?</title>
+  </programme>
 <programme start="20261209142500 -0600" stop="20261209161000 -0600" channel="Canal.Universal.Cinema.sv">
     <title lang="es">1408</title>
   </programme>
@@ -22622,14 +22577,6 @@ En Vivo</title>
     <star-rating system="MX">
       <value>6.0</value>
     </star-rating>
-  </programme>
-<programme start="20261209145500 -0600" stop="20261209152000 -0600" channel="Canal.Universal.Comedy.sv">
-    <title lang="es">The office</title>
-    <episode-num system="onscreen">S5 E25</episode-num>
-  </programme>
-<programme start="20261209152000 -0600" stop="20261209154500 -0600" channel="Canal.Universal.Comedy.sv">
-    <title lang="es">The office</title>
-    <episode-num system="onscreen">S5 E26</episode-num>
   </programme>
 <programme start="20261209154500 -0600" stop="20261209161000 -0600" channel="Canal.Universal.Comedy.sv">
     <title lang="es">The office</title>
@@ -23095,39 +23042,13 @@ En Vivo</title>
     <title lang="es">Parks and Recreation</title>
     <episode-num system="onscreen">S7 E8</episode-num>
   </programme>
-<programme start="20261209142000 -0600" stop="20261209151000 -0600" channel="Canal.Universal.TV.(México).sv">
-    <title lang="es">Chicago PD</title>
-    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
-    <credits>
-      <director>Derek Haas</director>
-      <director>Michael Brandt</director>
-      <actor>Jason Beghe</actor>
-      <actor>Jon Seda</actor>
-      <actor>Sophia Bush</actor>
-      <actor>Jesse Lee Soffer</actor>
-      <actor>Patrick Flueger</actor>
-      <actor>Marina Squerciati</actor>
-      <actor>LaRoyce Hawkins</actor>
-      <actor>Archie Kao</actor>
-      <writer>Dick Wolf</writer>
-      <writer>Matt Olmstead</writer>
-      <producer>Terry Miller</producer>
-      <producer>Jamie Pachino</producer>
-    </credits>
-    <date>2014</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
-    <episode-num system="onscreen">S3 E4</episode-num>
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
+<programme start="20261211212000 -0600" stop="20261211214500 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S7 E9</episode-num>
+  </programme>
+<programme start="20261211214500 -0600" stop="20261211221000 -0600" channel="Canal.Universal.Comedy.sv">
+    <title lang="es">Parks and Recreation</title>
+    <episode-num system="onscreen">S7 E10</episode-num>
   </programme>
 <programme start="20261209151000 -0600" stop="20261209160000 -0600" channel="Canal.Universal.TV.(México).sv">
     <title lang="es">Chicago PD</title>
@@ -24378,20 +24299,31 @@ En Vivo</title>
     <title lang="es">La ley y el orden UVE</title>
     <episode-num system="onscreen">S18 E8</episode-num>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.Universo.sv">
-    <title lang="es">Lo que callamos las mujeres</title>
-    <sub-title lang="es">Lucía: No paro de llorar</sub-title>
-    <desc lang="es">Un programa donde las televidentes pueden enviar sus historias y estas son llevadas en forma de un programa donde tratan de resolverles el problema. El programa trata sobre todo a esos casos de Silencio ya que de ahí se origina el nombre de la serie, y trata estos casos que en mayor parte no son aceptados por la sociedad.Entre los problemas que se tratan de resolver están celos, violencia familiar, suicidio, niños de la calle, embarazos no deseados, delincuencia, drogas, pornografía, entre otros.Al final de cada episodio se da un listado para que el televidente pueda pedir ayuda en caso de tener un problema similar al dramatizado por ese capítulo.</desc>
+<programme start="20261211211000 -0600" stop="20261211220000 -0600" channel="Canal.Universal.TV.(México).sv">
+    <title lang="es">The Irrational</title>
+    <desc lang="es">Jesse L. Marti interpreta a Alec Mercer, un experto en comportamiento humano que ha convertido la resolución de crímenes en una ciencia en el nuevo e inteligente drama The Irrational.</desc>
     <credits>
-      <director>Alberto Cervantes</director>
-      <director>Carlos Guerra</director>
-      <producer>Genoveva Martínez</producer>
-      <producer>María Eva Hernández</producer>
+      <actor>Jesse L. Martin</actor>
+      <actor>Maahra Hill</actor>
+      <actor>Arash DeMaxi</actor>
+      <actor>Molly Kunz</actor>
+      <actor>Travina Springer</actor>
+      <actor>Brian King</actor>
+      <writer>Arika Mittman</writer>
+      <producer>Jesse L. Martin</producer>
     </credits>
-    <date>2001</date>
+    <date>2023</date>
     <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
     <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/lo_que_callamos_las_mujeres.png" />
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/the_irrational.jpg" />
+    <episode-num system="onscreen">S2 E16</episode-num>
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
   </programme>
 <programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.Universo.sv">
     <title lang="es">Lo que callamos las mujeres</title>
@@ -24683,12 +24615,6 @@ En Vivo</title>
     <title lang="es">Acércate a Rocío</title>
     <sub-title lang="es">La novia de mi hijo es una conchuda</sub-title>
   </programme>
-<programme start="20261209143000 -0600" stop="20261209150000 -0600" channel="Canal.Video.Rola.sv">
-    <title lang="es">Música Para Tus Ojos</title>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209153000 -0600" channel="Canal.Video.Rola.sv">
-    <title lang="es">Música Para Tus Ojos</title>
-  </programme>
 <programme start="20261209153000 -0600" stop="20261209160000 -0600" channel="Canal.Video.Rola.sv">
     <title lang="es">Música Para Tus Ojos</title>
   </programme>
@@ -24960,9 +24886,6 @@ En Vivo</title>
 <programme start="20261211180000 -0600" stop="20261211183000 -0600" channel="Canal.Video.Rola.sv">
     <title lang="es">Música Para Tus Ojos</title>
   </programme>
-<programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="Canal.Vía.X.sv">
-    <title lang="es">Vivir Para Contarlo</title>
-  </programme>
 <programme start="20261209150000 -0600" stop="20261209163000 -0600" channel="Canal.Vía.X.sv">
     <title lang="es">Todo va a estar bien</title>
   </programme>
@@ -25070,9 +24993,6 @@ En Vivo</title>
   </programme>
 <programme start="20261211163000 -0600" stop="20261211180000 -0600" channel="Canal.Vía.X.sv">
     <title lang="es">Cadena nacional</title>
-  </programme>
-<programme start="20261209125200 -0600" stop="20261209150900 -0600" channel="Canal.Warner.TV.(Panregional).sv">
-    <title lang="es">Batman y Robin</title>
   </programme>
 <programme start="20261209150900 -0600" stop="20261209170000 -0600" channel="Canal.Warner.TV.(Panregional).sv">
     <title lang="es">El Grinch</title>
@@ -25678,9 +25598,6 @@ En Vivo</title>
 <programme start="20261210164700 -0600" stop="20261210185400 -0600" channel="Canal.Warner.TV.(Panregional).sv">
     <title lang="es">GI Joe el origen de Cobra</title>
   </programme>
-<programme start="20261209133000 -0600" stop="20261209153000 -0600" channel="Canal.Zona.Latina.sv">
-    <title lang="es">Zona de Estrellas</title>
-  </programme>
 <programme start="20261209153000 -0600" stop="20261209163000 -0600" channel="Canal.Zona.Latina.sv">
     <title lang="es">Encantadas</title>
   </programme>
@@ -25788,12 +25705,6 @@ En Vivo</title>
   </programme>
 <programme start="20261211163000 -0600" stop="20261211183000 -0600" channel="Canal.Zona.Latina.sv">
     <title lang="es">Que te lo digo</title>
-  </programme>
-<programme start="20261209143000 -0600" stop="20261209150000 -0600" channel="Canal.¡HOLA!.TV.sv">
-    <title lang="es">Espléndida</title>
-  </programme>
-<programme start="20261209150000 -0600" stop="20261209153000 -0600" channel="Canal.¡HOLA!.TV.sv">
-    <title lang="es">Vidas Reales</title>
   </programme>
 <programme start="20261209153000 -0600" stop="20261209160000 -0600" channel="Canal.¡HOLA!.TV.sv">
     <title lang="es">El álbum de las celebridades</title>
