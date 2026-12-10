@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-plenitud-tv-sv",
     "type": "tv",
     "name": "Plenitud TV Chile",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-plenitud-tv-sv.png?v=b4b2adec",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-plenitud-tv-sv.png?v=b4b2adec",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=b4b2adec",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-plenitud-tv-sv.png?v=bcebcfe2",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-plenitud-tv-sv.png?v=bcebcfe2",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=bcebcfe2",
     "posterShape": "landscape",
     "genres": [
       "Religion"

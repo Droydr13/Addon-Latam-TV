@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-la-100-sv",
     "type": "tv",
     "name": "La 100 Argentina",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-la-100-sv.png?v=b4b2adec",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-la-100-sv.png?v=b4b2adec",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=b4b2adec",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-la-100-sv.png?v=bcebcfe2",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-la-100-sv.png?v=bcebcfe2",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=bcebcfe2",
     "posterShape": "landscape",
     "genres": [
       "General"

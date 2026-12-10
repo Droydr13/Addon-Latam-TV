@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-film-arts-sv",
     "type": "tv",
     "name": "Film&Arts",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-film-arts-sv.png?v=b4b2adec",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-film-arts-sv.png?v=b4b2adec",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=b4b2adec",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-film-arts-sv.png?v=bcebcfe2",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-film-arts-sv.png?v=bcebcfe2",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=bcebcfe2",
     "posterShape": "landscape",
     "genres": [
       "Cine"
