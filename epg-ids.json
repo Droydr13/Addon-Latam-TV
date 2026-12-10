@@ -24,7 +24,7 @@
   "Canal.A&E.sv": "I7.87004.schedulesdirect.org",
   "Canal.ID.(Investigation.Discovery).sv": "I430.25793.schedulesdirect.org",
   "Canal.Nick.Jr..(México).sv": "I516.60295.schedulesdirect.org",
-  "Canal.Disney.Junior.(México).sv": "I231.61311.schedulesdirect.org",
+  "Canal.Disney.Junior.(México).sv": "Canal.Disney.Junior.(Sur).sv",
   "Canal.TNT.Series.mx": "I706.106709.schedulesdirect.org",
   "Canal.Cinecanal.mx": "I163.70424.schedulesdirect.org",
   "Canal.Cinemax.mx": "I173.101730.schedulesdirect.org",
@@ -41,5 +41,6 @@
   "DSports": "DSPORTS.(COL).(DTSC).co",
   "Canal.Directv.Sports": "DSPORTS.(COL).(DTSC).co",
   "Canal.Movistar.Deportes": "M.DEPORTES.(M.Deportes).pe",
-  "Canal.MTV.sv": "I478.12712.schedulesdirect.org"
+  "Canal.MTV.sv": "I478.12712.schedulesdirect.org",
+  "Canal.Baby.TV.sv": "Canal.Baby.TV.(Latinoamérica).sv"
 }
