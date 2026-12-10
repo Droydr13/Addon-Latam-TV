@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-atacama-noticias-tv-sv",
     "type": "tv",
     "name": "Atacama Noticias TV",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-atacama-noticias-tv-sv.png?v=bcebcfe2",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-atacama-noticias-tv-sv.png?v=bcebcfe2",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=bcebcfe2",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-atacama-noticias-tv-sv.png?v=6b94453e",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-atacama-noticias-tv-sv.png?v=6b94453e",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=6b94453e",
     "posterShape": "landscape",
     "genres": [
       "Noticias"

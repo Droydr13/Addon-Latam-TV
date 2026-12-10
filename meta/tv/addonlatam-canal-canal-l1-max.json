@@ -3,9 +3,9 @@
     "id": "addonlatam-canal-canal-l1-max",
     "type": "tv",
     "name": "L1 MAX",
-    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-l1-max.png?v=bcebcfe2",
-    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-l1-max.png?v=bcebcfe2",
-    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=bcebcfe2",
+    "poster": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-l1-max.png?v=6b94453e",
+    "logo": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/logos/addonlatam-canal-canal-l1-max.png?v=6b94453e",
+    "background": "https://raw.githubusercontent.com/Droydr13/Addon-Latam-TV/main/fondo/fondo-canales.png?v=6b94453e",
     "posterShape": "landscape",
     "genres": [
       "Deportes"
